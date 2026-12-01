@@ -29,3 +29,5 @@ python -m http.server 8000
 ## 캐릭터 그림 출처
 
 `images/pets/`의 움직이는 그림은 [heelee912/chiikawa-dots-pets](https://github.com/heelee912/chiikawa-dots-pets)의 팬 제작 모션입니다. 비공식 팬 제작물이며, 치이카와 캐릭터와 이름의 권리는 원작자 나가노(ナガノ)와 각 권리자에게 있습니다. 상업적으로 쓰지 않으며, 권리자나 제작자의 요청이 있으면 바로 내립니다.
+
+`images/pets/furuhonya/hq-*.webp` 5장(카니)은 사이트 주인이 사용 허락을 받아 제공한 그림입니다.

@@ -25,7 +25,7 @@
   function blank(s) { return s.replace("-------", '<span class="blank"></span>'); }
   function keyHtml(t) { return t.replace(/\(([^)]+)\)/, "<em>($1)</em>"); }
 
-  // 문제 은행을 한 줄로 편다: 항목마다 선생님 퀴즈 1개 + 토익형 예문
+  // 문제 은행을 한 줄로 편다: 항목마다 데일리 퀴즈 1개 + 토익형 예문
   var ALL = [];
   D.forEach(function (d, i) {
     ALL.push({ id: i + "q", quiz: true, cat: d.c, text: d.q, o: d.o, expl: d.e, key: d.t, part: P[i] });
@@ -109,7 +109,7 @@
     var s = CHARA.art(id);
     document.getElementById("deco").innerHTML =
       '<div class="d1" data-gaze>' + CHARA.art(id, { look: true }) + '</div><div class="d2" data-gaze>' + CHARA.art(id, { motion: "waving" }) + '</div>' +
-      '<div class="d3" data-gaze>' + CHARA.art(id, { motion: "waiting" }) + '</div><div class="d4" data-gaze>' + s + '</div>' +
+      '<div class="d3" data-gaze>' + CHARA.art(id, { motion: "waiting" }) + '</div><div class="d4" data-gaze>' + CHARA.art(id, { motion: "running" }) + '</div>' +
       '<div class="walk"><div class="walk-in"><span class="wr">' + CHARA.art(id, { body: true, motion: "running-right" }) + '</span>' +
       '<span class="wl">' + CHARA.art(id, { body: true, motion: "running-left" }) + '</span></div></div>';
     TIMER.setChara(id);
@@ -180,10 +180,10 @@
       '<div class="opts"><label><input type="radio" name="mode" value="study"' + (pref.mode === "study" ? " checked" : "") + '> 연습 (고르면 바로 해설)</label>' +
       '<label><input type="radio" name="mode" value="exam"' + (pref.mode === "exam" ? " checked" : "") + '> 실전 (다 풀고 채점)</label>' +
       '<label><input type="checkbox" id="shuf"' + (pref.shuffle ? " checked" : "") + '> 문제 순서 섞기</label></div>' +
-      '<h2>단계별</h2><div class="rows">' +
-      rowHtml("quiz", "1단계 · 선생님 퀴즈", "카톡방 퀴즈 내용 그대로 암기 확인", setList("quiz")) +
-      rowHtml("ex", "2단계 · 토익형 예문", "빈칸 4지선다, Part 5 형식", setList("ex")) +
-      '<button class="row" data-set="rand"><span><b>3단계 · 랜덤 20문제</b><small>예문에서 20개를 뽑아 섞음. 목표 10분</small></span><span></span><span class="num">20</span></button>' +
+      '<div class="rows" style="margin-top:20px">' +
+      rowHtml("quiz", "데일리 퀴즈", "", setList("quiz")) +
+      rowHtml("ex", "토익형 예문", "", setList("ex")) +
+      '<button class="row" data-set="rand"><span><b>랜덤 20문제</b></span><span></span><span class="num">20</span></button>' +
       '</div><h2>분류별 (퀴즈 + 예문)</h2><div class="rows">';
     CATS.forEach(function (name, i) { h += rowHtml("cat" + i, name, "", setList("cat" + i)); });
     h += '</div><h2>복습</h2><div class="rows">' +
@@ -288,7 +288,7 @@
   // ---------- 결과 ----------
   function reviewItem(q, a) {
     var right = q.opts ? q.opts[q.right].t : q.o[0];
-    return '<div class="item"><span class="lbl">' + (q.quiz ? "선생님 퀴즈" : "Part 5 형식") + ' · ' + q.cat + '</span>' +
+    return '<div class="item"><span class="lbl">' + (q.quiz ? "데일리 퀴즈" : "Part 5 형식") + ' · ' + q.cat + '</span>' +
       '<p class="s' + (q.quiz ? " ko" : "") + '">' + blank(q.text) + '</p>' +
       '<p class="a">' + (a === undefined ? "" : '<span class="mine">내 답: ' + (a == null ? "안 풂" : q.opts[a].t) + '</span> → ') + '<span class="right">정답: ' + right + '</span></p>' +
       '<p class="a">' + q.expl + '</p><p class="key a">핵심: ' + keyHtml(q.key) + '</p><p class="sub">출제 예상: ' + q.part + '</p></div>';

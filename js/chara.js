@@ -119,7 +119,9 @@ var CHARA = (function () {
   }
   // 사용자가 넣은 그림이 있으면 그 그림을, 없으면 직접 그린 SVG 를 쓴다
   var custom = {};
-  var GIF = { chii: "chiikawa", hachi: "hachiware", usagi: "usagi", momo: "momonga", shisa: "shisa", kuri: "kurimanju", rakko: "rakko" };
+  var GIF = { chii: "chiikawa", hachi: "hachiware", usagi: "usagi", momo: "momonga", shisa: "shisa", kuri: "kurimanju", rakko: "rakko", kani: "furuhonya" };
+  // 고해상도 정지 그림이 있는 모션은 그 그림을 먼저 쓴다 (카니: 인사·훌라·잠·독서·아이스크림)
+  var HQ = { kani: { idle: "hq-wave", waving: "hq-hula", waiting: "hq-sleep", running: "hq-read", jumping: "hq-icecream" } };
   var MOTION = { idle: "idle", happy: "jumping", sad: "failed" };
   function art(id, opt) {
     opt = opt || {};
@@ -127,8 +129,10 @@ var CHARA = (function () {
     if (u) return '<img class="art" src="' + u + '" alt="" draggable="false">';
     // 움직이는 그림(GIF)이 있는 캐릭터는 상태에 맞는 모션을 쓴다
     if (GIF[id]) {
+      var mo = opt.motion || MOTION[opt.mood || "idle"];
+      if (HQ[id] && HQ[id][mo]) return '<img class="art gif hq" src="images/pets/' + GIF[id] + '/' + HQ[id][mo] + '.webp" alt="" draggable="false">';
       // look: 16방향 시선 그림 한 줄. 커서 방향에 맞는 칸을 보여 준다 (app.js 의 gaze)
-      if (opt.look) return '<span class="art gif look" style="background-image:url(images/pets/' + GIF[id] + '/look.webp)"></span>';
+      if (opt.look && !HQ[id]) return '<span class="art gif look" style="background-image:url(images/pets/' + GIF[id] + '/look.webp)"></span>';
       return '<img class="art gif" src="images/pets/' + GIF[id] + '/' + (opt.motion || MOTION[opt.mood || "idle"]) + '.webp" alt="" draggable="false">';
     }
     return svg(id, opt);
