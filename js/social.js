@@ -16,6 +16,8 @@ var SOCIAL = (function () {
     uid = "u" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
     try { localStorage.setItem(K_UID, uid); } catch (e) { }
   }
+  // 공부 시간은 닉네임으로 묶는다: 폰과 맥북에서 같은 닉네임을 쓰면 한 줄로 합쳐진다
+  function sid() { return "n_" + nick.replace(/[\/.#$\[\]]/g, "_"); }
   function keep() { try { localStorage.setItem(K_PEND, pending); } catch (e) { } }
 
   // 다른 사람이 쓴 글이 그대로 화면에 들어가므로 반드시 이 함수를 거친다
@@ -80,7 +82,7 @@ var SOCIAL = (function () {
     var p = pending, F = firebase.firestore.FieldValue, days = {};
     pending = 0; keep();
     days[day()] = F.increment(p);
-    db.collection("study").doc(uid).set({ nick: nick, chara: myChara(), total: F.increment(p), days: days, updated: F.serverTimestamp() }, { merge: true })
+    db.collection("study").doc(sid()).set({ nick: nick, chara: myChara(), total: F.increment(p), days: days, updated: F.serverTimestamp() }, { merge: true })
       .catch(function () { pending += p; keep(); });
   }
 
@@ -100,7 +102,7 @@ var SOCIAL = (function () {
     return '<p class="whoami">' + avatar(myChara()) + '<b>' + esc(nick) + '</b><button class="link" id="nick-change">닉네임 바꾸기</button></p>';
   }
   function bookHtml() {
-    var h = '<h1>방명록</h1><p class="sub">어떻게 공부했는지 한마디 남기거나, 퀴즈를 내 보세요. 올리면 모두에게 바로 보입니다. 글을 우클릭하면 지울 수 있습니다.</p>' + nickBox();
+    var h = '<h1>방명록</h1>' + nickBox();
     if (nick && !editing && state === "on") {
       h += '<div class="paper composer"><textarea id="book-text" maxlength="400" rows="3" placeholder="한마디 또는 퀴즈 문제" aria-label="내용"></textarea>' +
         '<label class="qtoggle"><input type="checkbox" id="book-quiz"> 퀴즈로 내기</label><div id="quiz-fields" hidden>';
@@ -156,16 +158,17 @@ var SOCIAL = (function () {
     if (!el) return;
     var rows = study.map(function (u) { return { id: u.id, nick: u.nick, chara: u.chara, s: secs(u) }; });
     // 아직 올라가지 않은 내 시간도 바로 보이게 더한다
-    var me = rows.filter(function (r) { return r.id === uid; })[0];
+    var mine = nick ? sid() : uid;
+    var me = rows.filter(function (r) { return r.id === mine; })[0];
     if (pending > 0 || state !== "on") {
-      if (me) me.s += pending; else if (pending > 0) rows.push({ id: uid, nick: nick || "나", chara: myChara(), s: pending });
+      if (me) me.s += pending; else if (pending > 0) rows.push({ id: mine, nick: nick || "나", chara: myChara(), s: pending });
     }
     rows = rows.filter(function (r) { return r.s > 0; }).sort(function (a, b) { return b.s - a.s; });
     var note = state === "on" ? "" : statusNote();
     if (!rows.length) { el.innerHTML = note || '<p class="empty">아직 기록이 없습니다. 타이머로 첫 기록을 남겨 보세요.</p>'; return; }
     var top = rows[0].s;
     el.innerHTML = '<div class="rows">' + rows.map(function (r, i) {
-      return '<div class="row rank' + (r.id === uid ? " me" : "") + '"><span class="who"><span class="rk">' + (i + 1) + '</span>' + avatar(r.chara) + '<b>' + esc(r.nick) + '</b></span>' +
+      return '<div class="row rank' + (r.id === mine ? " me" : "") + '"><span class="who"><span class="rk">' + (i + 1) + '</span>' + avatar(r.chara) + '<b>' + esc(r.nick) + '</b></span>' +
         '<span class="gauge"><i style="width:' + (r.s / top * 100) + '%"></i></span><span class="num">' + dur(r.s) + '</span></div>';
     }).join("") + '</div>' + note;
   }
