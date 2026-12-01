@@ -1,0 +1,267 @@
+// 토익 Part 5 퀴즈 CBT — 홈 · 풀이 · 결과 · 오답노트 · 정리 노트
+(function () {
+  "use strict";
+  var KEY = "toeic-study-v1";
+  var LET = ["A", "B", "C", "D"];
+  var app = document.getElementById("app");
+  var prog = load();      // { 문제id: { n: 푼 횟수, ok: 마지막에 맞혔는지 } }
+  var S = null;           // 진행 중인 풀이
+  var view = "home";
+  var pref = { mode: "study", shuffle: false };
+
+  function load() {
+    try { return JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { return {}; }
+  }
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(prog)); } catch (e) { /* 저장 못 해도 풀이는 계속 */ }
+  }
+  function shuffle(a) {
+    a = a.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function blank(s) { return s.replace("-------", '<span class="blank"></span>'); }
+  function keyHtml(t) { return t.replace(/\(([^)]+)\)/, "<em>($1)</em>"); }
+
+  // 문제 은행을 한 줄로 편다: 항목마다 선생님 퀴즈 1개 + 토익형 예문
+  var ALL = [];
+  D.forEach(function (d, i) {
+    ALL.push({ id: i + "q", quiz: true, cat: d.c, text: d.q, o: d.o, expl: d.e, key: d.t, part: P[i] });
+    d.x.forEach(function (x, k) {
+      ALL.push({ id: i + "x" + k, quiz: false, cat: d.c, text: x[0], o: x[1], expl: x[2], key: d.t, part: P[i] });
+    });
+  });
+  var CATS = [];
+  ALL.forEach(function (q) { if (CATS.indexOf(q.cat) < 0) CATS.push(q.cat); });
+
+  function wrongList() { return ALL.filter(function (q) { return prog[q.id] && !prog[q.id].ok; }); }
+  function count(list) {
+    var ok = 0, no = 0;
+    list.forEach(function (q) { var p = prog[q.id]; if (p) { if (p.ok) ok++; else no++; } });
+    return { ok: ok, no: no, n: list.length };
+  }
+
+  // ---------- 공통 틀 ----------
+  function shell(body) {
+    var w = wrongList().length;
+    app.innerHTML =
+      '<div class="top"><button class="brand" data-nav="home"><i>P5</i>토익 Part 5 퀴즈 CBT</button>' +
+      '<div class="nav">' +
+      '<button data-nav="home" class="' + (view === "home" || view === "solve" || view === "result" ? "on" : "") + '">문제 풀기</button>' +
+      '<button data-nav="wrong" class="' + (view === "wrong" ? "on" : "") + '">오답노트<span class="cnt">' + w + '</span></button>' +
+      '<button data-nav="notes" class="' + (view === "notes" ? "on" : "") + '">정리 노트</button>' +
+      '</div></div>' + body;
+    app.querySelectorAll("[data-nav]").forEach(function (b) {
+      b.onclick = function () { go(b.dataset.nav); };
+    });
+  }
+  function go(v) {
+    if (v === "home" && S && !S.done) v = "solve";   // 풀던 문제가 있으면 이어서
+    view = v;
+    if (v === "home") home(); else if (v === "solve") solve();
+    else if (v === "wrong") wrong(); else if (v === "notes") notes();
+    window.scrollTo(0, 0);
+  }
+
+  // ---------- 홈 ----------
+  function rowHtml(set, title, desc, list) {
+    var c = count(list), n = c.n || 1;
+    return '<button class="row" data-set="' + set + '"' + (c.n ? "" : " disabled") + '>' +
+      '<span><b>' + title + '</b><small>' + desc + '</small></span>' +
+      '<span class="gauge"><i style="width:' + (c.ok / n * 100) + '%"></i><u style="width:' + (c.no / n * 100) + '%"></u></span>' +
+      '<span class="num">' + c.ok + ' / ' + c.n + '</span></button>';
+  }
+  function setList(set) {
+    if (set === "quiz") return ALL.filter(function (q) { return q.quiz; });
+    if (set === "ex") return ALL.filter(function (q) { return !q.quiz; });
+    if (set === "new") return ALL.filter(function (q) { return !prog[q.id]; });
+    if (set === "wrong") return wrongList();
+    if (set === "rand") return shuffle(ALL.filter(function (q) { return !q.quiz; })).slice(0, 20);
+    if (set.indexOf("cat") === 0) { var c = CATS[+set.slice(3)]; return ALL.filter(function (q) { return q.cat === c; }); }
+    return ALL;
+  }
+  function home() {
+    S = null;
+    var c = count(ALL), tried = c.ok + c.no;
+    var h = '<h1>박혜원 선생님 카톡방 퀴즈</h1>' +
+      '<p class="sub">퀴즈 ' + D.length + '개와, 같은 내용을 토익 Part 5 형식으로 바꾼 예문 ' + (ALL.length - D.length) + '개. 기록은 이 기기의 브라우저에 저장됩니다.</p>' +
+      '<div class="stats"><div><b>' + tried + ' / ' + ALL.length + '</b><span>풀어 본 문제</span></div>' +
+      '<div><b>' + (tried ? Math.round(c.ok / tried * 100) + "%" : "–") + '</b><span>정답률 (마지막 풀이 기준)</span></div>' +
+      '<div><b>' + c.no + '</b><span>오답노트</span></div></div>' +
+      '<div class="opts"><label><input type="radio" name="mode" value="study"' + (pref.mode === "study" ? " checked" : "") + '> 연습 (고르면 바로 해설)</label>' +
+      '<label><input type="radio" name="mode" value="exam"' + (pref.mode === "exam" ? " checked" : "") + '> 실전 (다 풀고 채점)</label>' +
+      '<label><input type="checkbox" id="shuf"' + (pref.shuffle ? " checked" : "") + '> 문제 순서 섞기</label></div>' +
+      '<h2>단계별</h2><div class="rows">' +
+      rowHtml("quiz", "1단계 · 선생님 퀴즈", "카톡방 퀴즈 내용 그대로 암기 확인", setList("quiz")) +
+      rowHtml("ex", "2단계 · 토익형 예문", "빈칸 4지선다, Part 5 형식", setList("ex")) +
+      '<button class="row" data-set="rand"><span><b>3단계 · 랜덤 20문제</b><small>예문에서 20개를 뽑아 섞음. 목표 10분</small></span><span></span><span class="num">20</span></button>' +
+      '</div><h2>분류별 (퀴즈 + 예문)</h2><div class="rows">';
+    CATS.forEach(function (name, i) { h += rowHtml("cat" + i, name, "", setList("cat" + i)); });
+    h += '</div><h2>복습</h2><div class="rows">' +
+      rowHtml("new", "아직 안 푼 문제", "한 번도 풀지 않은 문제만", setList("new")).replace(/<span class="gauge">.*?<\/span><span class="num">\d+ \/ /, '<span></span><span class="num">') +
+      rowHtml("wrong", "오답 다시 풀기", "맞히면 오답노트에서 빠집니다", setList("wrong")).replace(/<span class="gauge">.*?<\/span><span class="num">\d+ \/ /, '<span></span><span class="num">') +
+      '</div><p style="margin-top:20px" id="reset-box"><button class="link" id="reset">풀이 기록 초기화</button></p>';
+    shell(h);
+    app.querySelectorAll('input[name="mode"]').forEach(function (r) { r.onchange = function () { pref.mode = r.value; }; });
+    document.getElementById("shuf").onchange = function (e) { pref.shuffle = e.target.checked; };
+    app.querySelectorAll(".row").forEach(function (b) { b.onclick = function () { start(setList(b.dataset.set), b.dataset.set === "rand"); }; });
+    document.getElementById("reset").onclick = function () {
+      document.getElementById("reset-box").innerHTML = '<span class="confirm">기록을 모두 지울까요? <button class="link" id="yes">지우기</button><button class="link" id="no">취소</button></span>';
+      document.getElementById("yes").onclick = function () { prog = {}; try { localStorage.removeItem(KEY); } catch (e) { } home(); };
+      document.getElementById("no").onclick = home;
+    };
+  }
+
+  // ---------- 풀이 ----------
+  function start(list, already) {
+    if (!list.length) return;
+    if (pref.shuffle && !already) list = shuffle(list);
+    list = list.map(function (q) {
+      var c = Object.create(q);
+      c.opts = shuffle(q.o.map(function (t, i) { return { t: t, ok: i === 0 }; }));
+      c.right = c.opts.findIndex(function (o) { return o.ok; });
+      return c;
+    });
+    S = { list: list, i: 0, ans: {}, mode: pref.mode, done: false };
+    view = "solve"; solve(); window.scrollTo(0, 0);
+  }
+  function record(q, a) { var p = prog[q.id] || { n: 0 }; p.n++; p.ok = a === q.right; prog[q.id] = p; save(); }
+  function pick(k) {
+    var q = S.list[S.i];
+    if (k >= q.opts.length) return;
+    if (S.mode === "study") { if (S.ans[q.id] != null) return; S.ans[q.id] = k; record(q, k); }
+    else S.ans[q.id] = k;
+    solve();
+  }
+  function move(d) {
+    var n = S.i + d;
+    if (n < 0) return;
+    if (n >= S.list.length) { if (S.mode === "study") finish(); return; }
+    S.i = n; solve();
+  }
+  function solve() {
+    var q = S.list[S.i], a = S.ans[q.id], n = S.list.length;
+    var show = S.mode === "study" && a != null, last = S.i === n - 1;
+    var en = q.quiz ? "" : " en";
+    var h = '<div class="solve"><section class="paper"><div class="bar">' +
+      '<span class="lbl">' + (q.quiz ? "선생님 퀴즈" : "Part 5 형식") + ' · ' + q.cat + '</span>' +
+      '<span class="lbl">' + (S.i + 1) + ' / ' + n + '</span></div>' +
+      '<p class="qtext' + en + '">' + blank(q.text) + '</p><div class="choices">';
+    q.opts.forEach(function (o, k) {
+      var c = "ch" + en;
+      if (show) { if (o.ok) c += " ok"; else if (k === a) c += " no"; } else if (k === a) c += " sel";
+      h += '<button class="' + c + '" data-k="' + k + '"' + (show ? " disabled" : "") + '><span class="bub">' + LET[k] + '</span><span>' + o.t + '</span></button>';
+    });
+    h += '</div>';
+    if (show) {
+      h += '<div class="expl"><p class="verdict ' + (a === q.right ? "ok" : "no") + '">' + (a === q.right ? "정답" : "오답") +
+        ' · 정답은 (' + LET[q.right] + ') ' + q.opts[q.right].t + '</p>' +
+        '<p>' + q.expl + '</p><p class="key">핵심: ' + keyHtml(q.key) + '</p><p class="sub">출제 예상: ' + q.part + '</p></div>';
+    }
+    h += '<div class="btns"><button class="btn" id="prev"' + (S.i ? "" : " disabled") + '>이전</button><span style="display:flex;gap:8px">' +
+      '<button class="btn" id="quit">그만 풀기</button>' +
+      (last ? '<button class="btn pri" id="fin">' + (S.mode === "exam" ? "제출하고 채점" : "결과 보기") + '</button>' : '<button class="btn pri" id="next">다음</button>') +
+      '</span></div><p class="hint"><kbd>1</kbd>–<kbd>4</kbd> 보기 선택 · <kbd>Enter</kbd> 다음 · <kbd>←</kbd> <kbd>→</kbd> 이동</p></section>' +
+      '<aside class="paper sheet"><span class="lbl">Answer sheet</span><div class="grid">';
+    var ok = 0, no = 0, done = 0;
+    S.list.forEach(function (x, k) {
+      var c = "cell", v = S.ans[x.id];
+      if (v != null) {
+        done++;
+        if (S.mode === "study") { if (v === x.right) { c += " ok"; ok++; } else { c += " no"; no++; } } else c += " done";
+      }
+      if (k === S.i) c += " cur";
+      h += '<button class="' + c + '" data-go="' + k + '" aria-label="' + (k + 1) + '번">' + (k + 1) + '</button>';
+    });
+    h += '</div><div class="tally">' + (S.mode === "study" ? '<span class="o">O ' + ok + '</span><span class="x">X ' + no + '</span>' : '<span>표기 ' + done + '</span>') +
+      '<span>남음 ' + (n - done) + '</span></div></aside></div>';
+    shell(h);
+    app.querySelectorAll(".ch").forEach(function (b) { b.onclick = function () { pick(+b.dataset.k); }; });
+    app.querySelectorAll(".cell").forEach(function (b) { b.onclick = function () { S.i = +b.dataset.go; solve(); }; });
+    document.getElementById("prev").onclick = function () { move(-1); };
+    document.getElementById("quit").onclick = function () { if (Object.keys(S.ans).length) finish(); else { S = null; go("home"); } };
+    var nx = document.getElementById("next"); if (nx) nx.onclick = function () { move(1); };
+    var fn = document.getElementById("fin"); if (fn) fn.onclick = finish;
+  }
+  function finish() {
+    if (S.mode === "exam") S.list.forEach(function (q) { if (S.ans[q.id] != null) record(q, S.ans[q.id]); });
+    S.done = true; view = "result"; result(); window.scrollTo(0, 0);
+  }
+
+  // ---------- 결과 ----------
+  function reviewItem(q, a) {
+    var right = q.opts ? q.opts[q.right].t : q.o[0];
+    return '<div class="item"><span class="lbl">' + (q.quiz ? "선생님 퀴즈" : "Part 5 형식") + ' · ' + q.cat + '</span>' +
+      '<p class="s' + (q.quiz ? " ko" : "") + '">' + blank(q.text) + '</p>' +
+      '<p class="a">' + (a === undefined ? "" : '<span class="mine">내 답: ' + (a == null ? "안 풂" : q.opts[a].t) + '</span> → ') + '<span class="right">정답: ' + right + '</span></p>' +
+      '<p class="a">' + q.expl + '</p><p class="key a">핵심: ' + keyHtml(q.key) + '</p><p class="sub">출제 예상: ' + q.part + '</p></div>';
+  }
+  function result() {
+    var ok = 0, miss = [], skipped = 0;
+    S.list.forEach(function (q) {
+      var a = S.ans[q.id];
+      if (a == null) { skipped++; miss.push(q); } else if (a === q.right) ok++; else miss.push(q);
+    });
+    var n = S.list.length;
+    var h = '<div class="paper"><span class="lbl">Result</span><div class="score">' + ok + ' / ' + n + '</div>' +
+      '<p class="sub">정답률 ' + Math.round(ok / n * 100) + '%' + (skipped ? ' · 안 푼 문제 ' + skipped + '개는 기록에 넣지 않았습니다' : '') + '</p>' +
+      '<div class="btns"><span></span><span style="display:flex;gap:8px"><button class="btn" id="home">처음으로</button>' +
+      (miss.length ? '<button class="btn pri" id="again">틀린 문제 다시 풀기</button>' : '') + '</span></div></div>';
+    if (miss.length) {
+      h += '<div class="list">';
+      miss.forEach(function (q) { h += reviewItem(q, S.ans[q.id] == null ? null : S.ans[q.id]); });
+      h += '</div>';
+    }
+    shell(h);
+    document.getElementById("home").onclick = function () { S = null; go("home"); };
+    var ag = document.getElementById("again");
+    if (ag) ag.onclick = function () {
+      var ids = miss.map(function (q) { return q.id; });
+      pref.mode = "study";
+      start(ALL.filter(function (q) { return ids.indexOf(q.id) >= 0; }), true);
+    };
+  }
+
+  // ---------- 오답노트 ----------
+  function wrong() {
+    var list = wrongList();
+    var h = '<h1>오답노트</h1><p class="sub">마지막 풀이에서 틀린 문제입니다. 다시 풀어 맞히면 여기서 빠집니다.</p>';
+    if (!list.length) h += '<p class="empty">틀린 문제가 없습니다.</p>';
+    else {
+      h += '<p style="margin-top:14px"><button class="btn pri" id="redo">' + list.length + '문제 다시 풀기</button></p><div class="list">';
+      list.forEach(function (q) { h += reviewItem(q); });
+      h += '</div>';
+    }
+    shell(h);
+    var r = document.getElementById("redo");
+    if (r) r.onclick = function () { pref.mode = "study"; start(shuffle(list), true); };
+  }
+
+  // ---------- 정리 노트 ----------
+  function notes() {
+    var h = '<h1>정리 노트</h1><p class="sub">괄호 안이 답입니다. 예문은 펼쳐서 볼 수 있습니다.</p>', cat = "";
+    D.forEach(function (d, i) {
+      if (d.c !== cat) { cat = d.c; h += '<h2 class="cat">' + cat + '</h2><div class="list" style="margin-top:0">'; }
+      h += '<div class="item"><h3>' + keyHtml(d.t) + '</h3><p class="a">' + d.e + '</p><p class="sub">출제 예상: ' + P[i] + '</p>' +
+        '<details><summary>토익형 예문 ' + d.x.length + '개</summary><ol>';
+      d.x.forEach(function (x) {
+        h += '<li>' + blank(x[0]) + '<div class="o">' + x[1].slice().sort().map(function (t, k) { return "(" + LET[k] + ") " + t; }).join("  ") +
+          '</div><div class="e"><b>정답 ' + x[1][0] + '</b> · ' + x[2] + '</div></li>';
+      });
+      h += '</ol></details></div>';
+      if (!D[i + 1] || D[i + 1].c !== cat) h += '</div>';
+    });
+    shell(h);
+  }
+
+  document.addEventListener("keydown", function (e) {
+    if (view !== "solve" || !S || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.key >= "1" && e.key <= "4") pick(+e.key - 1);
+    else if (e.key === "Enter" || e.key === "ArrowRight") { e.preventDefault(); move(1); }
+    else if (e.key === "ArrowLeft") move(-1);
+  });
+
+  home();
+})();
