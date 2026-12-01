@@ -146,7 +146,6 @@
     var show = S.mode === "study" && a != null, last = S.i === n - 1;
     var en = q.quiz ? "" : " en";
     var h = '<div class="solve"><section class="paper"><div class="bar">' +
-      '<span class="lbl">' + (q.quiz ? "선생님 퀴즈" : "Part 5 형식") + ' · ' + q.cat + '</span>' +
       '<span class="lbl">' + (S.i + 1) + ' / ' + n + '</span></div>' +
       '<p class="qtext' + en + '">' + blank(q.text) + '</p><div class="choices">';
     q.opts.forEach(function (o, k) {
@@ -163,7 +162,7 @@
     h += '<div class="btns"><button class="btn" id="prev"' + (S.i ? "" : " disabled") + '>이전</button><span style="display:flex;gap:8px">' +
       '<button class="btn" id="quit">그만 풀기</button>' +
       (last ? '<button class="btn pri" id="fin">' + (S.mode === "exam" ? "제출하고 채점" : "결과 보기") + '</button>' : '<button class="btn pri" id="next">다음</button>') +
-      '</span></div><p class="hint"><kbd>1</kbd>–<kbd>4</kbd> 보기 선택 · <kbd>Enter</kbd> 다음 · <kbd>←</kbd> <kbd>→</kbd> 이동</p></section>' +
+      '</span></div></section>' +
       '<aside class="paper sheet"><span class="lbl">Answer sheet</span><div class="grid">';
     var ok = 0, no = 0, done = 0;
     S.list.forEach(function (x, k) {
@@ -175,8 +174,15 @@
       if (k === S.i) c += " cur";
       h += '<button class="' + c + '" data-go="' + k + '" aria-label="' + (k + 1) + '번">' + (k + 1) + '</button>';
     });
-    h += '</div><div class="tally">' + (S.mode === "study" ? '<span class="o">O ' + ok + '</span><span class="x">X ' + no + '</span>' : '<span>표기 ' + done + '</span>') +
-      '<span>남음 ' + (n - done) + '</span></div></aside></div>';
+    var study = S.mode === "study";
+    h += '</div><div class="tally"><div class="tbar">' +
+      (study ? '<i class="o" style="width:' + (ok / n * 100) + '%"></i><i class="x" style="width:' + (no / n * 100) + '%"></i>'
+             : '<i class="d" style="width:' + (done / n * 100) + '%"></i>') + '</div><div class="tnums">' +
+      (study ? '<div class="o"><b>' + ok + '</b><span>정답</span></div><div class="x"><b>' + no + '</b><span>오답</span></div>'
+             : '<div class="d"><b>' + done + '</b><span>표기</span></div>') +
+      '<div><b>' + (n - done) + '</b><span>남음</span></div></div>' +
+      (study && done ? '<p class="trate">지금까지 정답률 <b>' + Math.round(ok / done * 100) + '%</b></p>' : '') +
+      '</div></aside></div>';
     shell(h);
     app.querySelectorAll(".ch").forEach(function (b) { b.onclick = function () { pick(+b.dataset.k); }; });
     app.querySelectorAll(".cell").forEach(function (b) { b.onclick = function () { S.i = +b.dataset.go; solve(); }; });

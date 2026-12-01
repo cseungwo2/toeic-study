@@ -131,8 +131,6 @@ input { accent-color: var(--omr); }
 .btn { border: 1px solid var(--line); background: var(--paper); border-radius: 6px; padding: 8px 18px; font-weight: 600; }
 .btn.pri { background: var(--omr); border-color: var(--omr); color: var(--paper); }
 .btn:disabled { opacity: .4; cursor: not-allowed; }
-.hint { margin-top: 10px; font-size: .8rem; color: var(--sub); }
-.hint kbd { font-family: var(--mono); border: 1px solid var(--line); border-radius: 3px; padding: 0 5px; background: var(--paper); }
 
 /* 답안 표기란 */
 .sheet { position: sticky; top: 12px; }
@@ -142,9 +140,25 @@ input { accent-color: var(--omr); }
 .cell.ok { background: var(--ok); color: var(--paper); border-color: var(--ok); }
 .cell.no { background: var(--no); color: var(--paper); border-color: var(--no); }
 .cell.cur { outline: 2px solid var(--omr); outline-offset: 1px; }
-.tally { display: flex; gap: 14px; font-family: var(--mono); font-size: .85rem; margin-top: 12px; }
-.tally .o { color: var(--ok); }
-.tally .x { color: var(--no); }
+.tally { margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--line); display: flex; flex-direction: column; gap: 10px; }
+.tbar { display: flex; height: 8px; border-radius: 4px; overflow: hidden; background: var(--line); }
+.tbar i { display: block; height: 100%; }
+.tbar .o { background: var(--ok); }
+.tbar .x { background: var(--no); }
+.tbar .d { background: var(--ink); }
+.tnums { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; }
+.tnums div { display: flex; flex-direction: column; align-items: center; gap: 2px; border-left: 1px solid var(--line); }
+.tnums div:first-child { border-left: 0; }
+.tnums b { font-family: var(--mono); font-size: 1.45rem; font-weight: 600; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.tnums span { font-size: .74rem; color: var(--sub); display: flex; align-items: center; gap: 5px; }
+.tnums span::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--line); }
+.tnums .o b { color: var(--ok); }
+.tnums .x b { color: var(--no); }
+.tnums .o span::before { background: var(--ok); }
+.tnums .x span::before { background: var(--no); }
+.tnums .d span::before { background: var(--ink); }
+.trate { text-align: center; font-size: .82rem; color: var(--sub); background: var(--bg); border-radius: 4px; padding: 5px 8px; }
+.trate b { font-family: var(--mono); color: var(--ink); }
 
 /* 결과·오답노트·정리 노트 */
 .score { font-family: var(--mono); font-size: 2.6rem; font-weight: 600; color: var(--omr); line-height: 1.1; }
@@ -173,9 +187,8 @@ details .e b { color: var(--ok); }
   .grid { grid-template-columns: repeat(auto-fill, minmax(38px, 1fr)); max-height: none; }
   .row { grid-template-columns: minmax(0, 1fr) auto; }
   .row .gauge { grid-column: 1 / -1; order: 3; }
-  .hint { display: none; }
   .stats div { padding: 10px; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .gauge i, .gauge u { transition: width .2s; }
+  .gauge i, .gauge u, .tbar i { transition: width .2s; }
 }
