@@ -31,3 +31,11 @@ python -m http.server 8000
 `images/pets/`의 움직이는 그림은 [heelee912/chiikawa-dots-pets](https://github.com/heelee912/chiikawa-dots-pets)의 팬 제작 모션입니다. 비공식 팬 제작물이며, 치이카와 캐릭터와 이름의 권리는 원작자 나가노(ナガノ)와 각 권리자에게 있습니다. 상업적으로 쓰지 않으며, 권리자나 제작자의 요청이 있으면 바로 내립니다.
 
 `images/pets/furuhonya/hq-*.webp` 5장(카니)은 사이트 주인이 사용 허락을 받아 제공한 그림입니다.
+
+## 방명록 · 공부 순위 연결 (Firebase)
+
+1. [Firebase 콘솔](https://console.firebase.google.com)에서 프로젝트를 만들고 **Firestore Database**를 만든다.
+2. Firestore **규칙** 탭에 `firestore.rules` 내용을 붙여 넣고 게시한다.
+3. 프로젝트 설정 → 내 앱 → 웹 앱을 추가하고, 나오는 `firebaseConfig`를 `js/config.js`의 `FIREBASE_CONFIG`에 넣는다.
+
+`FIREBASE_CONFIG`가 `null`이면 두 화면에는 "연결 전" 안내만 나온다. 공부 시간은 집중 타이머가 센 시간(초)이다.

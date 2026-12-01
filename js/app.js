@@ -56,6 +56,8 @@
       '<button data-nav="home" class="' + (view === "home" || view === "solve" || view === "result" ? "on" : "") + '">문제 풀기</button>' +
       '<button data-nav="wrong" class="' + (view === "wrong" ? "on" : "") + '">오답노트<span class="cnt">' + w + '</span></button>' +
       '<button data-nav="notes" class="' + (view === "notes" ? "on" : "") + '">정리 노트</button>' +
+      '<button data-nav="book" class="' + (view === "book" ? "on" : "") + '">방명록</button>' +
+      '<button data-nav="rank" class="' + (view === "rank" ? "on" : "") + '">공부 순위</button>' +
       '</div></div>' + body;
     app.querySelectorAll("[data-nav]").forEach(function (b) {
       b.onclick = function () { go(b.dataset.nav); };
@@ -80,8 +82,12 @@
   }
   function rerender() {
     if (view === "solve") solve(); else if (view === "result") result();
-    else if (view === "wrong") wrong(); else if (view === "notes") notes(); else home();
+    else if (view === "wrong") wrong(); else if (view === "notes") notes();
+    else if (view === "book") book(); else if (view === "rank") rank(); else home();
   }
+  // 방명록 · 공부 순위 (내용은 js/social.js)
+  function book() { shell(SOCIAL.bookHtml()); SOCIAL.bind(rerender); }
+  function rank() { shell(SOCIAL.rankHtml()); SOCIAL.bind(rerender); }
 
   // ---------- 내 그림 넣기 ----------
   var artOpen = false, artMsg = "";
@@ -151,6 +157,7 @@
     view = v;
     if (v === "home") home(); else if (v === "solve") solve();
     else if (v === "wrong") wrong(); else if (v === "notes") notes();
+    else if (v === "book") book(); else if (v === "rank") rank();
     window.scrollTo(0, 0);
   }
 

@@ -416,3 +416,49 @@ img.art { display: block; width: 100%; height: auto; object-fit: contain; user-s
 .pick img.hq { transform: none; object-fit: contain; }
 .pet:has(img.hq) { width: 112px; top: -96px; }
 #deco .d1:has(img.hq) { width: clamp(170px, 18vw, 280px); }
+
+
+/* ----------------------------------------------------------------------
+   타이머가 도는 동안: 캐릭터가 커지고, 세이렌이 원을 따라 한 바퀴 돈다
+   ---------------------------------------------------------------------- */
+.t-ring { transform: scaleX(-1); }   /* 남은 시간이 시계 방향으로 줄어들게 */
+#timer.run .t-pet, #timer.pause .t-pet, #timer.done .t-pet { width: 136px; height: 136px; }
+#timer.run .t-time, #timer.pause .t-time { font-size: 1.15rem; padding: 1px 14px; }
+.t-pet { transition: width .25s, height .25s; }
+.t-orb { position: absolute; inset: 0; transform: rotate(var(--a, 0deg)); transition: transform .5s linear; pointer-events: none; }
+.t-orb img { position: absolute; left: 50%; top: 0; width: 44px; transform: translate(-50%, -55%) rotate(calc(-1 * var(--a, 0deg))); transition: transform .5s linear; }
+#timer.pause .t-live { opacity: .45; }
+@media (max-width: 760px) {
+  #timer.run .t-pet, #timer.pause .t-pet, #timer.done .t-pet { width: 96px; height: 96px; }
+  .t-orb img { width: 32px; }
+}
+
+/* ----------------------------------------------------------------------
+   방명록 · 공부 순위
+   ---------------------------------------------------------------------- */
+.nav { flex-wrap: wrap; justify-content: center; border-radius: 24px; }
+.nickbox, .composer { margin-top: 16px; display: flex; flex-direction: column; gap: 10px; }
+.nickbox input, .composer textarea, .composer input[type="text"] {
+  font: inherit; color: var(--ink); background: var(--paper); border: 1.5px solid var(--line); border-radius: 12px; padding: 8px 12px; min-width: 0; width: 100%;
+}
+.nickbox .t-row input { flex: 1; width: auto; }
+.nickbox .t-row .btn { flex: none; }
+.composer textarea { resize: vertical; }
+.qtoggle { display: flex; gap: 6px; align-items: center; font-size: .92rem; }
+#quiz-fields { display: flex; flex-direction: column; gap: 8px; }
+.qopt { display: flex; gap: 8px; align-items: center; }
+.composer .btns { margin-top: 0; align-items: center; }
+.whoami { display: flex; align-items: center; gap: 8px; margin-top: 14px; }
+.pava { flex: none; width: 40px; height: 40px; display: grid; place-items: center; overflow: hidden; }
+.pava img, .pava svg { width: 100%; height: 100%; object-fit: contain; }
+.phead { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.phead b, .whoami b, .rank b { font-family: var(--cute); font-weight: 400; font-size: 1.05rem; }
+.ptext { white-space: pre-wrap; overflow-wrap: anywhere; }
+.rtabs { display: inline-flex; margin: 16px 0 12px; }
+.row.rank { cursor: default; }
+.row.rank:hover { background: none; }
+.row.rank.me { background: var(--omr-soft); }
+.who { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.who b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rk { flex: none; width: 26px; text-align: center; font-family: var(--mono); font-weight: 600; color: var(--omr); }
+.row.rank .gauge i { background: var(--omr); }

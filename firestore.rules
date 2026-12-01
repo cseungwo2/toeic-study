@@ -1,0 +1,22 @@
+rules_version = '2';
+// 방명록(posts)과 공부 시간(study) 규칙. Firebase 콘솔 → Firestore Database → 규칙 에 붙여 넣는다.
+// 로그인 없이 쓰는 사이트라 누구나 읽고 쓸 수 있되, 글 길이와 모양만 제한한다.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /posts/{id} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['uid', 'nick', 'chara', 'text', 'quiz', 'ts'])
+        && request.resource.data.nick is string && request.resource.data.nick.size() >= 1 && request.resource.data.nick.size() <= 10
+        && request.resource.data.text is string && request.resource.data.text.size() >= 1 && request.resource.data.text.size() <= 400
+        && request.resource.data.ts == request.time;
+      allow update, delete: if false;
+    }
+    match /study/{uid} {
+      allow read: if true;
+      allow create, update: if request.resource.data.keys().hasOnly(['nick', 'chara', 'total', 'days', 'updated'])
+        && request.resource.data.nick is string && request.resource.data.nick.size() >= 1 && request.resource.data.nick.size() <= 10
+        && request.resource.data.total is number;
+      allow delete: if false;
+    }
+  }
+}

@@ -10,7 +10,8 @@ var TIMER = (function () {
   function load() { try { return JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { return {}; } }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(log)); } catch (e) { /* 기록만 못 남김 */ } }
   function today() { var d = new Date(); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
-  function addFocus(sec) { log[today()] = (log[today()] || 0) + sec; save(); }
+  function addFocus(sec) { log[today()] = (log[today()] || 0) + sec; save(); if (window.SOCIAL) SOCIAL.addFocus(sec); }
+  function sync() { if (window.SOCIAL) SOCIAL.flush(); }
   function fmt(s) { s = Math.max(0, Math.ceil(s)); var m = Math.floor(s / 60), r = s % 60; return m + ":" + (r < 10 ? "0" : "") + r; }
 
   function chime() {
@@ -33,17 +34,19 @@ var TIMER = (function () {
   function tick() {
     var now = (endAt - Date.now()) / 1000, passed = left - now;
     if (passed >= 1) { addFocus(Math.floor(passed)); left -= Math.floor(passed); }
-    if (now <= 0) { clearInterval(timer); left = 0; state = "done"; open = false; chime(); draw(); return; }
+    if (now <= 0) { clearInterval(timer); left = 0; state = "done"; open = false; chime(); sync(); draw(); return; }
     update();
   }
-  function pause() { clearInterval(timer); state = "pause"; draw(); }
+  function pause() { clearInterval(timer); state = "pause"; sync(); draw(); }
   function resume() { endAt = Date.now() + left * 1000; state = "run"; timer = setInterval(tick, 500); draw(); }
-  function stop() { clearInterval(timer); state = "idle"; total = left = 0; open = false; draw(); }
+  function stop() { clearInterval(timer); state = "idle"; total = left = 0; open = false; sync(); draw(); }
 
   function update() {
     var t = el.querySelector(".t-time"), ring = el.querySelector(".t-live");
     if (t) t.textContent = fmt(left);
     if (ring) ring.style.strokeDashoffset = (C * (1 - left / total)).toFixed(1);
+    var orb = el.querySelector(".t-orb");
+    if (orb) orb.style.setProperty("--a", (360 * (1 - left / total)).toFixed(1) + "deg");
     el.classList.toggle("late", total > 0 && left / total <= 0.1);
   }
   function draw() {
@@ -53,6 +56,7 @@ var TIMER = (function () {
     var h = '<button class="t-pet" id="t-pet" aria-label="집중 타이머" aria-expanded="' + open + '">' +
       '<svg class="t-ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="' + R + '"/>' +
       '<circle class="t-live" cx="50" cy="50" r="' + R + '" stroke-dasharray="' + C.toFixed(1) + '" transform="rotate(-90 50 50)"/></svg>' +
+      (state === "run" || state === "pause" ? '<span class="t-orb"><img src="images/pets/siren/idle.webp" alt=""></span>' : '') +
       '<span class="t-ch" data-gaze>' + CHARA.art(chara, { mood: mood, motion: motion }) + '</span></button>';
     if (state === "run" || state === "pause") h += '<div class="t-time">' + fmt(left) + '</div>';
     else if (state === "done") h += '<div class="t-time done">' + Math.round(total / 60) + '분 집중 끝!</div>';
@@ -74,6 +78,8 @@ var TIMER = (function () {
     el.innerHTML = h;
     el.querySelector(".t-live").style.strokeDashoffset = total ? (C * (1 - left / total)).toFixed(1) : C.toFixed(1);
     el.classList.toggle("late", state !== "done" && total > 0 && left / total <= 0.1);
+    var orb0 = el.querySelector(".t-orb");
+    if (orb0) orb0.style.setProperty("--a", (360 * (1 - left / total)).toFixed(1) + "deg");
 
     document.getElementById("t-pet").onclick = function () {
       if (state === "done") { state = "idle"; total = left = 0; }
