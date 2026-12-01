@@ -9,7 +9,8 @@ service cloud.firestore {
         && request.resource.data.nick is string && request.resource.data.nick.size() >= 1 && request.resource.data.nick.size() <= 10
         && request.resource.data.text is string && request.resource.data.text.size() >= 1 && request.resource.data.text.size() <= 400
         && request.resource.data.ts == request.time;
-      allow update, delete: if false;
+      allow update: if false;
+      allow delete: if true;   // 방명록 글은 누구나 지울 수 있다 (우클릭)
     }
     match /study/{uid} {
       allow read: if true;

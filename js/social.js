@@ -5,7 +5,7 @@ var SOCIAL = (function () {
   var K_NICK = "toeic-study-nick", K_UID = "toeic-study-uid", K_PEND = "toeic-study-pending";
   var SDK = "https://www.gstatic.com/firebasejs/10.12.2/";
   var db = null, state = FIREBASE_CONFIG ? "loading" : "off";   // off | loading | on | error
-  var posts = [], study = [], picked = {}, mode = "today";
+  var posts = [], study = [], picked = {}, mode = "today", delAsk = "";
   var nick = "", uid = "", pending = 0, editing = false, onRedraw = function () { };
 
   try {
@@ -100,7 +100,7 @@ var SOCIAL = (function () {
     return '<p class="whoami">' + avatar(myChara()) + '<b>' + esc(nick) + '</b><button class="link" id="nick-change">닉네임 바꾸기</button></p>';
   }
   function bookHtml() {
-    var h = '<h1>방명록</h1><p class="sub">어떻게 공부했는지 한마디 남기거나, 퀴즈를 내 보세요. 올리면 모두에게 바로 보입니다.</p>' + nickBox();
+    var h = '<h1>방명록</h1><p class="sub">어떻게 공부했는지 한마디 남기거나, 퀴즈를 내 보세요. 올리면 모두에게 바로 보입니다. 글을 우클릭하면 지울 수 있습니다.</p>' + nickBox();
     if (nick && !editing && state === "on") {
       h += '<div class="paper composer"><textarea id="book-text" maxlength="400" rows="3" placeholder="한마디 또는 퀴즈 문제" aria-label="내용"></textarea>' +
         '<label class="qtoggle"><input type="checkbox" id="book-quiz"> 퀴즈로 내기</label><div id="quiz-fields" hidden>';
@@ -127,7 +127,7 @@ var SOCIAL = (function () {
     if (state !== "on") { el.innerHTML = statusNote(); return; }
     if (!posts.length) { el.innerHTML = '<p class="empty">첫 글을 남겨 보세요.</p>'; return; }
     el.innerHTML = posts.map(function (p) {
-      var h = '<div class="item post"><div class="phead">' + avatar(p.chara) + '<b>' + esc(p.nick) + '</b><span class="sub">' + ago(p.ts) + '</span>' +
+      var h = '<div class="item post" data-id="' + esc(p.id) + '"><div class="phead">' + avatar(p.chara) + '<b>' + esc(p.nick) + '</b><span class="sub">' + ago(p.ts) + '</span>' +
         (p.quiz ? '<span class="lbl">퀴즈</span>' : '') + '</div><p class="ptext">' + esc(p.text) + '</p>';
       var q = p.quiz;
       if (q && Array.isArray(q.opts) && q.opts.length >= 2) {
@@ -138,6 +138,9 @@ var SOCIAL = (function () {
           return '<button class="' + c + '" data-post="' + esc(p.id) + '" data-k="' + k + '"' + (shown ? " disabled" : "") + '><span class="bub">' + "ABCD"[k] + '</span><span>' + esc(o) + '</span></button>';
         }).join("") + '</div>';
         if (shown) h += '<p class="verdict ' + (a === q.ans ? "ok" : "no") + '">' + (a === q.ans ? "정답" : "오답") + (q.expl ? ' · ' + esc(q.expl) : '') + '</p>';
+      }
+      if (delAsk === p.id) {
+        h += '<p class="delask">이 글을 지울까요? <button class="btn" data-del-yes="' + esc(p.id) + '">지우기</button><button class="btn" data-del-no="1">취소</button></p>';
       }
       return h + '</div>';
     }).join("");
@@ -203,8 +206,20 @@ var SOCIAL = (function () {
     var sd = document.getElementById("book-send"); if (sd) sd.onclick = send;
     var bl = document.getElementById("book-list");
     if (bl) bl.onclick = function (e) {
-      var b = e.target.closest ? e.target.closest("[data-post]") : null;
-      if (b) { picked[b.dataset.post] = +b.dataset.k; drawBook(); }
+      var t = e.target.closest ? e.target : null;
+      if (!t) return;
+      var yes = t.closest("[data-del-yes]"), no = t.closest("[data-del-no]"), b = t.closest("[data-post]");
+      if (yes) {
+        var id = yes.dataset.delYes; delAsk = "";
+        db.collection("posts").doc(id).delete().catch(function () { drawBook(); });
+      } else if (no) { delAsk = ""; drawBook(); }
+      else if (b) { picked[b.dataset.post] = +b.dataset.k; drawBook(); }
+    };
+    // 글을 우클릭(폰은 길게 누르기)하면 지울지 묻는다. 누구나 지울 수 있다.
+    if (bl) bl.oncontextmenu = function (e) {
+      var post = e.target.closest ? e.target.closest(".post") : null;
+      if (!post || state !== "on") return;
+      e.preventDefault(); delAsk = post.dataset.id; drawBook();
     };
     document.querySelectorAll("[data-mode]").forEach(function (b) {
       b.onclick = function () {

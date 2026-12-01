@@ -462,3 +462,6 @@ img.art { display: block; width: 100%; height: auto; object-fit: contain; user-s
 .who b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .rk { flex: none; width: 26px; text-align: center; font-family: var(--mono); font-weight: 600; color: var(--omr); }
 .row.rank .gauge i { background: var(--omr); }
+
+.delask { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; border-top: 1px dashed var(--line); padding-top: 10px; color: var(--no); font-size: .92rem; }
+.delask .btn { padding: 3px 14px; color: var(--ink); }
