@@ -192,3 +192,78 @@ details .e b { color: var(--ok); }
 @media (prefers-reduced-motion: no-preference) {
   .gauge i, .gauge u, .tbar i { transition: width .2s; }
 }
+
+/* ----------------------------------------------------------------------
+   캐릭터 테마 — 테마마다 강조색·바탕색만 바뀌고, 배경에 그 캐릭터가 나온다.
+   L = 밝은 화면 값, D = 어두운 화면 값.
+   ---------------------------------------------------------------------- */
+:root, [data-chara="chii"] { --aL: #d6457a; --bgL: #fdf2f6; --softL: #fde3ec; --aD: #ff8fb3; --bgD: #1c1518; --softD: #3d2330; }
+[data-chara="hachi"] { --aL: #2f6fca; --bgL: #f0f6fd; --softL: #dde9fb; --aD: #7fb2ff; --bgD: #131820; --softD: #1f2f48; }
+[data-chara="usagi"] { --aL: #a87400; --bgL: #fff9e3; --softL: #fdedb5; --aD: #ffcf4d; --bgD: #1b1810; --softD: #3a3115; }
+[data-chara="momo"]  { --aL: #7a5fc0; --bgL: #f6f3fd; --softL: #e8e0fa; --aD: #b9a4ff; --bgD: #17151f; --softD: #2c2547; }
+[data-chara="shisa"] { --aL: #cb5a14; --bgL: #fff5ea; --softL: #fde2ca; --aD: #ffa366; --bgD: #1c1611; --softD: #40291a; }
+[data-chara="kuri"]  { --aL: #8a5a2b; --bgL: #faf3e9; --softL: #f0dfc8; --aD: #d9a56c; --bgD: #1a1612; --softD: #3a2c1d; }
+[data-chara="rakko"] { --aL: #1b8380; --bgL: #edf8f6; --softL: #d3efec; --aD: #63d0cc; --bgD: #111a1a; --softD: #1b3534; }
+[data-chara="kani"]  { --aL: #cf3b2e; --bgL: #fff2ef; --softL: #fbdbd6; --aD: #ff8376; --bgD: #1d1413; --softD: #42211d; }
+:root { --omr: var(--aL); --bg: var(--bgL); --omr-soft: var(--softL); --line: color-mix(in srgb, var(--aL) 16%, #e6e2e4); --cute: "Jua", var(--sans); }
+@media (prefers-color-scheme: dark) {
+  :root { --omr: var(--aD); --bg: var(--bgD); --omr-soft: var(--softD); --line: color-mix(in srgb, var(--aD) 14%, #38343c); }
+}
+
+body {
+  background-color: var(--bg);
+  background-image: radial-gradient(var(--omr-soft) 2.5px, transparent 3px);
+  background-size: 28px 28px;
+  background-attachment: fixed;
+  transition: background-color .25s;
+}
+#app { position: relative; z-index: 1; }
+
+/* 배경 캐릭터: 넓은 화면에서는 본문 양옆 여백에, 좁은 화면에서는 맨 아래 한 명만 */
+#deco { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+#deco div { position: absolute; }
+#deco svg { display: block; width: 100%; height: auto; }
+#deco .d1 { width: clamp(180px, 19vw, 300px); right: -34px; bottom: -40px; transform: rotate(-8deg); }
+#deco .d2 { width: clamp(120px, 12vw, 190px); left: -22px; bottom: 12%; transform: rotate(14deg); }
+#deco .d3 { width: clamp(80px, 8vw, 120px); left: 5%; top: 16%; transform: rotate(-12deg); opacity: .75; }
+#deco .d4 { width: clamp(70px, 7vw, 105px); right: 6%; top: 24%; transform: rotate(10deg); opacity: .6; }
+@media (max-width: 1180px) { #deco .d3, #deco .d4 { display: none; } #deco .d2 { opacity: .5; } }
+@media (max-width: 760px) {
+  #deco .d2 { display: none; }
+  #deco .d1 { width: 130px; right: -18px; bottom: -22px; opacity: .5; }
+  #app { padding-bottom: 120px; }
+}
+@media (prefers-color-scheme: dark) { #deco { opacity: .8; } }
+@media (prefers-reduced-motion: no-preference) {
+  #deco .d1 { animation: bob 5s ease-in-out infinite; }
+  #deco .d2 { animation: bob 6s ease-in-out -2s infinite; }
+  @keyframes bob { 50% { translate: 0 -8px; } }
+}
+
+/* 둥글고 말랑한 모양 */
+.paper, .stats, .rows, .item { border-radius: 18px; border-width: 1.5px; }
+.ch, .btn { border-radius: 14px; border-width: 1.5px; }
+.cell { border-radius: 8px; }
+.paper, .stats, .rows, .item { box-shadow: 0 3px 0 var(--omr-soft); }
+.btn.pri { box-shadow: 0 3px 0 color-mix(in srgb, var(--omr) 65%, #000); }
+.btn.pri:active { translate: 0 2px; box-shadow: 0 1px 0 color-mix(in srgb, var(--omr) 65%, #000); }
+.top { border-bottom: 0; flex-direction: column; align-items: center; gap: 12px; padding-top: 18px; margin-bottom: 18px; }
+.nav { background: var(--paper); border: 1.5px solid var(--line); border-radius: 999px; padding: 4px; }
+.nav button, h1, h2, .row b, .lbl, .verdict, .btn { font-family: var(--cute); font-weight: 400; }
+.nav button { font-size: 1rem; padding: 5px 16px; }
+h2 { font-size: 1.1rem; color: var(--omr); }
+.row b { font-size: 1.05rem; }
+.lbl { font-size: .9rem; letter-spacing: .02em; }
+.btn { font-size: 1rem; }
+.verdict { font-size: 1.1rem; }
+
+/* 캐릭터 고르기 */
+.pick { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.pick button {
+  width: 46px; height: 46px; padding: 3px; border-radius: 50%;
+  background: var(--paper); border: 2px solid var(--line); transition: transform .15s;
+}
+.pick button svg { display: block; width: 100%; height: 100%; }
+.pick button:hover { transform: translateY(-3px) rotate(-6deg); }
+.pick button[aria-pressed="true"] { border-color: var(--omr); box-shadow: 0 0 0 3px var(--omr-soft); transform: scale(1.12); }
+@media (max-width: 420px) { .pick button { width: 38px; height: 38px; } }

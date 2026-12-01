@@ -47,7 +47,10 @@
   function shell(body) {
     var w = wrongList().length;
     app.innerHTML =
-      '<div class="top"><div class="nav">' +
+      '<div class="top"><div class="pick" role="group" aria-label="캐릭터 테마">' +
+      CHARA.list.map(function (c) {
+        return '<button data-chara="' + c.id + '" title="' + c.name + '" aria-label="' + c.name + ' 테마" aria-pressed="' + (c.id === theme) + '">' + CHARA.svg(c.id) + '</button>';
+      }).join("") + '</div><div class="nav">' +
       '<button data-nav="home" class="' + (view === "home" || view === "solve" || view === "result" ? "on" : "") + '">문제 풀기</button>' +
       '<button data-nav="wrong" class="' + (view === "wrong" ? "on" : "") + '">오답노트<span class="cnt">' + w + '</span></button>' +
       '<button data-nav="notes" class="' + (view === "notes" ? "on" : "") + '">정리 노트</button>' +
@@ -55,7 +58,27 @@
     app.querySelectorAll("[data-nav]").forEach(function (b) {
       b.onclick = function () { go(b.dataset.nav); };
     });
+    app.querySelectorAll("[data-chara]").forEach(function (b) {
+      b.onclick = function () {
+        setTheme(b.dataset.chara);
+        app.querySelectorAll("[data-chara]").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+      };
+    });
   }
+
+  // ---------- 캐릭터 테마 ----------
+  var THEME_KEY = "toeic-study-theme";
+  var theme = "chii";
+  try { theme = localStorage.getItem(THEME_KEY) || "chii"; } catch (e) { /* 기본 테마 */ }
+  function setTheme(id) {
+    theme = id;
+    document.documentElement.setAttribute("data-chara", id);
+    var s = CHARA.svg(id);
+    document.getElementById("deco").innerHTML =
+      '<div class="d1">' + s + '</div><div class="d2">' + s + '</div><div class="d3">' + s + '</div><div class="d4">' + s + '</div>';
+    try { localStorage.setItem(THEME_KEY, id); } catch (e) { /* 저장 못 해도 적용은 됨 */ }
+  }
+  setTheme(theme);
   function go(v) {
     if (v === "home" && S && !S.done) v = "solve";   // 풀던 문제가 있으면 이어서
     view = v;
