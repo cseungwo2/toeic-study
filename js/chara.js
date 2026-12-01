@@ -1,4 +1,4 @@
-// 캐릭터 테마 — 그림은 이 파일에서 직접 그린 단순 SVG (공식 이미지 아님)
+// 캐릭터 테마 — 움직이는 그림은 images/pets/ 의 WebP (출처는 README), 없는 캐릭터는 이 파일에서 그린 SVG
 // CHARA.svg(id, { mood: "idle" | "happy" | "sad", body: true | false })
 var CHARA = (function () {
   "use strict";
@@ -119,10 +119,19 @@ var CHARA = (function () {
   }
   // 사용자가 넣은 그림이 있으면 그 그림을, 없으면 직접 그린 SVG 를 쓴다
   var custom = {};
+  var GIF = { chii: "chiikawa", hachi: "hachiware", usagi: "usagi", momo: "momonga", shisa: "shisa", kuri: "kurimanju", rakko: "rakko" };
+  var MOTION = { idle: "idle", happy: "jumping", sad: "failed" };
   function art(id, opt) {
     opt = opt || {};
     var u = custom[id + ":" + (opt.mood || "idle")] || custom[id + ":idle"];
-    return u ? '<img class="art" src="' + u + '" alt="" draggable="false">' : svg(id, opt);
+    if (u) return '<img class="art" src="' + u + '" alt="" draggable="false">';
+    // 움직이는 그림(GIF)이 있는 캐릭터는 상태에 맞는 모션을 쓴다
+    if (GIF[id]) {
+      // look: 16방향 시선 그림 한 줄. 커서 방향에 맞는 칸을 보여 준다 (app.js 의 gaze)
+      if (opt.look) return '<span class="art gif look" style="background-image:url(images/pets/' + GIF[id] + '/look.webp)"></span>';
+      return '<img class="art gif" src="images/pets/' + GIF[id] + '/' + (opt.motion || MOTION[opt.mood || "idle"]) + '.webp" alt="" draggable="false">';
+    }
+    return svg(id, opt);
   }
   function has(id, mood) { return !!custom[id + ":" + mood]; }
   function say(id, ok) {

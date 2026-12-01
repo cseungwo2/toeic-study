@@ -88,11 +88,11 @@
   var SLOTS = [["idle", "기본"], ["happy", "정답일 때"], ["sad", "오답일 때"]];
   function artBox() {
     var h = '<div class="paper artbox"><p class="t-h">' + CHARA.find(theme).name + ' 그림 넣기</p>' +
-      '<p class="sub">내 기기에 있는 그림이나 움짤(GIF, PNG, JPG, WebP)을 고르면 배경·펫·타이머가 그 그림으로 바뀝니다. 그림은 이 브라우저에만 저장되고 사이트에는 올라가지 않습니다.</p><div class="slots">';
+      '<p class="sub">다른 그림으로 바꾸고 싶으면 내 기기에 있는 그림이나 움짤(GIF, PNG, JPG, WebP)을 고르세요. 고른 그림은 이 브라우저에만 저장됩니다.</p><div class="slots">';
     SLOTS.forEach(function (s) {
       h += '<div class="slot"><div class="thumb">' + CHARA.art(theme, { mood: s[0], body: true }) + '</div><b>' + s[1] + '</b>' +
         '<label class="btn">고르기<input type="file" accept="image/*" hidden data-slot="' + s[0] + '" id="art-' + s[0] + '"></label>' +
-        (CHARA.has(theme, s[0]) ? '<button class="link" data-del="' + s[0] + '">지우기</button>' : '<span class="sub">직접 그린 그림</span>') + '</div>';
+        (CHARA.has(theme, s[0]) ? '<button class="link" data-del="' + s[0] + '">지우기</button>' : '<span class="sub">기본 그림</span>') + '</div>';
     });
     return h + '</div>' + (artMsg ? '<p class="art-err">' + artMsg + '</p>' : '') + '</div>';
   }
@@ -108,8 +108,10 @@
     document.documentElement.setAttribute("data-chara", id);
     var s = CHARA.art(id);
     document.getElementById("deco").innerHTML =
-      '<div class="d1" data-gaze>' + s + '</div><div class="d2" data-gaze>' + s + '</div><div class="d3" data-gaze>' + s + '</div><div class="d4" data-gaze>' + s + '</div>' +
-      '<div class="walk"><div class="walk-in">' + CHARA.art(id, { body: true }) + '</div></div>';
+      '<div class="d1" data-gaze>' + CHARA.art(id, { look: true }) + '</div><div class="d2" data-gaze>' + CHARA.art(id, { motion: "waving" }) + '</div>' +
+      '<div class="d3" data-gaze>' + CHARA.art(id, { motion: "waiting" }) + '</div><div class="d4" data-gaze>' + s + '</div>' +
+      '<div class="walk"><div class="walk-in"><span class="wr">' + CHARA.art(id, { body: true, motion: "running-right" }) + '</span>' +
+      '<span class="wl">' + CHARA.art(id, { body: true, motion: "running-left" }) + '</span></div></div>';
     TIMER.setChara(id);
     try { localStorage.setItem(THEME_KEY, id); } catch (e) { /* 저장 못 해도 적용은 됨 */ }
   }
@@ -117,13 +119,21 @@
 
   // 펫: 문제 카드 위에 앉아 있다가 정답이면 뛰고 오답이면 운다
   function petHtml(mood, text) {
-    return '<div class="pet ' + mood + '" data-gaze>' + CHARA.art(theme, { mood: mood, body: true }) + '</div>' +
+    return '<div class="pet ' + mood + '" data-gaze>' + CHARA.art(theme, { mood: mood, body: true, look: mood === "idle" }) + '</div>' +
       (text ? '<div class="say ' + mood + '">' + text + '</div>' : '');
   }
   // 눈이 커서를 따라간다
   var gx = 0, gy = 0, raf = 0;
   function gaze() {
     raf = 0;
+    document.querySelectorAll(".look").forEach(function (s) {
+      var r = s.getBoundingClientRect();
+      if (!r.width) return;
+      var dx = gx - (r.left + r.width / 2), dy = gy - (r.top + r.height / 2);
+      // 12시 방향이 0번, 시계 방향으로 16칸
+      var i = (Math.round(Math.atan2(dx, -dy) / (Math.PI / 8)) + 16) % 16;
+      s.style.backgroundPosition = (i / 15 * 100) + "% 0";
+    });
     document.querySelectorAll("[data-gaze] svg").forEach(function (s) {
       var e = s.querySelector(".eyes"), r = s.getBoundingClientRect();
       if (!e || !r.width) return;

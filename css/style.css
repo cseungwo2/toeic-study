@@ -384,3 +384,31 @@ img.art { display: block; width: 100%; height: auto; object-fit: contain; user-s
 .thumb svg { width: 100%; height: 100%; }
 .art-err { color: var(--no); font-size: .9rem; }
 @media (max-width: 420px) { .pick-add { width: 38px; height: 38px; } .thumb { width: 64px; height: 82px; } }
+
+/* ----------------------------------------------------------------------
+   움직이는 그림(GIF) — 그림 자체가 움직이므로 CSS 로 주던 움직임은 끈다
+   ---------------------------------------------------------------------- */
+#deco .d1 { width: clamp(150px, 15vw, 230px); right: -10px; bottom: -14px; transform: rotate(-4deg); }
+#deco .d1:has(img.gif), #deco .d2:has(img.gif) { animation: none; }
+.pet:has(img.gif), .pet:has(img.gif) *, #timer .t-pet:has(img.gif), #timer .t-ch:has(img.gif) { animation: none !important; }
+.pet:has(img.gif) { width: 104px; top: -92px; }
+.pick img.gif { border-radius: 0; object-fit: cover; transform: scale(1.15); }
+.t-ch:has(img.gif) { inset: 6px; }
+/* 걷는 펫: 오른쪽으로 갈 때와 왼쪽으로 돌아올 때 그림을 바꾼다 */
+.walk-in { position: relative; }
+.walk-in .wr, .walk-in .wl { display: block; }
+.walk-in .wl { position: absolute; inset: 0; opacity: 0; }
+#deco .walk { width: 72px; }
+.walk-in:has(img.gif) { animation: none !important; }
+@media (prefers-reduced-motion: no-preference) {
+  .walk-in .wr { animation: faceR 46s linear infinite; }
+  .walk-in .wl { animation: faceL 46s linear infinite; }
+  @keyframes faceR { 0%, 49.99% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  @keyframes faceL { 0%, 49.99% { opacity: 0; } 50%, 100% { opacity: 1; } }
+}
+@media (max-width: 760px) {
+  .pet:has(img.gif) { width: 84px; top: -74px; }
+  #deco .walk { width: 54px; }
+}
+/* 16방향 시선 그림: 16칸짜리 한 줄에서 한 칸만 보여 준다 */
+.art.look { display: block; width: 100%; aspect-ratio: 192 / 208; background-size: 1600% 100%; background-position: 53.33% 0; background-repeat: no-repeat; }

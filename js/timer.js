@@ -48,11 +48,12 @@ var TIMER = (function () {
   }
   function draw() {
     var mood = state === "done" ? "happy" : "idle";
+    var motion = { run: "running", pause: "waiting", done: "jumping" }[state] || "idle";
     var mins = Math.floor((log[today()] || 0) / 60);
     var h = '<button class="t-pet" id="t-pet" aria-label="집중 타이머" aria-expanded="' + open + '">' +
       '<svg class="t-ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="' + R + '"/>' +
       '<circle class="t-live" cx="50" cy="50" r="' + R + '" stroke-dasharray="' + C.toFixed(1) + '" transform="rotate(-90 50 50)"/></svg>' +
-      '<span class="t-ch" data-gaze>' + CHARA.art(chara, { mood: mood }) + '</span></button>';
+      '<span class="t-ch" data-gaze>' + CHARA.art(chara, { mood: mood, motion: motion }) + '</span></button>';
     if (state === "run" || state === "pause") h += '<div class="t-time">' + fmt(left) + '</div>';
     else if (state === "done") h += '<div class="t-time done">' + Math.round(total / 60) + '분 집중 끝!</div>';
     else h += '<div class="t-time hint">집중 타이머</div>';
