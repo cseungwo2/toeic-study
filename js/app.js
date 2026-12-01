@@ -47,8 +47,7 @@
   function shell(body) {
     var w = wrongList().length;
     app.innerHTML =
-      '<div class="top"><button class="brand" data-nav="home"><i>P5</i>토익 Part 5 퀴즈 CBT</button>' +
-      '<div class="nav">' +
+      '<div class="top"><div class="nav">' +
       '<button data-nav="home" class="' + (view === "home" || view === "solve" || view === "result" ? "on" : "") + '">문제 풀기</button>' +
       '<button data-nav="wrong" class="' + (view === "wrong" ? "on" : "") + '">오답노트<span class="cnt">' + w + '</span></button>' +
       '<button data-nav="notes" class="' + (view === "notes" ? "on" : "") + '">정리 노트</button>' +
@@ -85,9 +84,7 @@
   function home() {
     S = null;
     var c = count(ALL), tried = c.ok + c.no;
-    var h = '<h1>박혜원 선생님 카톡방 퀴즈</h1>' +
-      '<p class="sub">퀴즈 ' + D.length + '개와, 같은 내용을 토익 Part 5 형식으로 바꾼 예문 ' + (ALL.length - D.length) + '개. 기록은 이 기기의 브라우저에 저장됩니다.</p>' +
-      '<div class="stats"><div><b>' + tried + ' / ' + ALL.length + '</b><span>풀어 본 문제</span></div>' +
+    var h = '<div class="stats" style="margin-top:0"><div><b>' + tried + ' / ' + ALL.length + '</b><span>풀어 본 문제</span></div>' +
       '<div><b>' + (tried ? Math.round(c.ok / tried * 100) + "%" : "–") + '</b><span>정답률 (마지막 풀이 기준)</span></div>' +
       '<div><b>' + c.no + '</b><span>오답노트</span></div></div>' +
       '<div class="opts"><label><input type="radio" name="mode" value="study"' + (pref.mode === "study" ? " checked" : "") + '> 연습 (고르면 바로 해설)</label>' +
