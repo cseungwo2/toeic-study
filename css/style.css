@@ -267,3 +267,120 @@ h2 { font-size: 1.1rem; color: var(--omr); }
 .pick button:hover { transform: translateY(-3px) rotate(-6deg); }
 .pick button[aria-pressed="true"] { border-color: var(--omr); box-shadow: 0 0 0 3px var(--omr-soft); transform: scale(1.12); }
 @media (max-width: 420px) { .pick button { width: 38px; height: 38px; } }
+
+/* ----------------------------------------------------------------------
+   펫 — 문제 카드 오른쪽 위에 걸터앉아 반응한다 (대기 · 정답 · 오답)
+   ---------------------------------------------------------------------- */
+.solve { margin-top: 74px; }
+.paper.has-pet { position: relative; }
+.paper.result { margin-top: 74px; }
+.pet { position: absolute; right: 18px; top: -86px; width: 88px; pointer-events: none; transform-origin: 50% 100%; }
+.pet svg { display: block; width: 100%; height: auto; overflow: visible; }
+.say {
+  position: absolute; right: 112px; top: -52px; max-width: calc(100% - 130px);
+  background: var(--paper); border: 1.5px solid var(--line); border-radius: 16px; padding: 4px 14px;
+  font-family: var(--cute); font-size: 1rem; box-shadow: 0 3px 0 var(--omr-soft);
+}
+.say::after {
+  content: ""; position: absolute; right: -7px; top: 50%; width: 11px; height: 11px; margin-top: -6px;
+  background: var(--paper); border-right: 1.5px solid var(--line); border-top: 1.5px solid var(--line); transform: rotate(45deg);
+}
+.say.happy { color: var(--ok); }
+.say.sad { color: var(--no); }
+.pet .armL, .pet .armR, .walk .armL, .walk .armR { transform-box: fill-box; transform-origin: 50% 50%; }
+
+/* 걸어다니는 펫 (풀이 중에는 숨김) */
+#deco .walk { left: 0; bottom: 0; width: 58px; }
+#deco.solving .walk { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .pet.idle { animation: breathe 3.2s ease-in-out infinite; }
+  .pet.happy { animation: hop .55s cubic-bezier(.3, 1.6, .6, 1) 3; }
+  .pet.happy .armL { animation: cheerL .28s ease-in-out 6 alternate; }
+  .pet.happy .armR { animation: cheerR .28s ease-in-out 6 alternate; }
+  .pet.sad { animation: shake .45s ease-in-out 1, droop 2.4s ease-in-out .45s infinite; }
+  .say { animation: pop .3s cubic-bezier(.3, 1.6, .6, 1); }
+  #deco .walk { animation: walk 46s linear infinite; }
+  #deco .walk-in { animation: step .42s ease-in-out infinite alternate; }
+  #deco .walk .armL { animation: cheerL .42s ease-in-out infinite alternate; }
+  #deco .walk .armR { animation: cheerR .42s ease-in-out infinite alternate; }
+  @keyframes breathe { 50% { transform: scale(1.03, .97); } }
+  @keyframes hop { 0%, 100% { transform: translateY(0) scale(1, 1); } 15% { transform: scale(1.08, .9); } 50% { transform: translateY(-26px) scale(.96, 1.05); } }
+  @keyframes shake { 20% { transform: translateX(-5px) rotate(-4deg); } 50% { transform: translateX(5px) rotate(4deg); } 80% { transform: translateX(-3px) rotate(-2deg); } }
+  @keyframes droop { 50% { transform: scale(1.02, .95); } }
+  @keyframes cheerL { to { transform: translate(-5px, -14px) rotate(-30deg); } }
+  @keyframes cheerR { to { transform: translate(5px, -14px) rotate(30deg); } }
+  @keyframes pop { from { transform: scale(.6); opacity: 0; } }
+  @keyframes walk { 0% { transform: translateX(-70px); } 50% { transform: translateX(calc(100vw + 10px)); } 100% { transform: translateX(-70px); } }
+  @keyframes step { to { transform: translateY(-5px) rotate(4deg); } }
+}
+@media (prefers-reduced-motion: reduce) { #deco .walk { display: none; } }
+@media (max-width: 760px) {
+  .solve, .paper.result { margin-top: 62px; }
+  .pet { width: 70px; top: -70px; right: 12px; }
+  .say { right: 88px; top: -44px; font-size: .92rem; max-width: calc(100% - 100px); }
+  #deco .walk { width: 44px; }
+}
+
+/* ----------------------------------------------------------------------
+   집중 타이머 — 왼쪽 아래 캐릭터. 원이 한 바퀴 줄어드는 동안 집중.
+   ---------------------------------------------------------------------- */
+#timer { position: fixed; left: max(14px, env(safe-area-inset-left, 0px)); bottom: 14px; z-index: 5; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.t-pet { position: relative; width: 84px; height: 84px; padding: 0; border: 0; border-radius: 50%; background: var(--paper); box-shadow: 0 3px 0 var(--omr-soft); }
+.t-ring { position: absolute; inset: 0; width: 100%; height: 100%; }
+.t-ring circle { fill: none; stroke: var(--line); stroke-width: 5; }
+.t-ring .t-live { stroke: var(--omr); stroke-linecap: round; transition: stroke-dashoffset .5s linear, stroke .3s; }
+#timer.idle .t-live { stroke: transparent; }
+#timer.late .t-live { stroke: var(--no); }
+#timer.done .t-live { stroke: var(--ok); }
+.t-ch { position: absolute; inset: 11px; display: block; }
+.t-ch svg { display: block; width: 100%; height: 100%; }
+.t-time { font-family: var(--mono); font-weight: 600; font-size: .95rem; background: var(--paper); border: 1.5px solid var(--line); border-radius: 999px; padding: 0 10px; font-variant-numeric: tabular-nums; }
+.t-time.hint, .t-time.done { font-family: var(--cute); font-weight: 400; font-size: .85rem; color: var(--sub); }
+.t-time.done { color: var(--ok); }
+#timer.late .t-time { color: var(--no); border-color: var(--no); }
+.t-pop {
+  position: absolute; left: 0; bottom: calc(100% + 10px); width: 236px;
+  background: var(--paper); border: 1.5px solid var(--line); border-radius: 18px; padding: 14px;
+  box-shadow: 0 3px 0 var(--omr-soft), 0 10px 30px rgba(0, 0, 0, .12); display: flex; flex-direction: column; gap: 10px;
+}
+.t-h { font-family: var(--cute); font-size: 1.05rem; }
+.t-row { display: flex; gap: 6px; align-items: center; }
+.t-row .btn { flex: 1; padding: 6px 8px; }
+.t-row input { width: 64px; font: inherit; padding: 6px 8px; border: 1.5px solid var(--line); border-radius: 12px; background: var(--paper); color: var(--ink); }
+.t-log { font-size: .85rem; color: var(--sub); border-top: 1px dashed var(--line); padding-top: 8px; }
+.t-log b { font-family: var(--mono); color: var(--ink); }
+@media (prefers-reduced-motion: no-preference) {
+  #timer.done .t-pet { animation: hop .55s cubic-bezier(.3, 1.6, .6, 1) 4; }
+  #timer.run .t-ch { animation: breathe 3.2s ease-in-out infinite; }
+}
+@media (max-width: 760px) {
+  .t-pet { width: 60px; height: 60px; }
+  .t-ch { inset: 8px; }
+  .t-time { font-size: .8rem; }
+  .t-time.hint { display: none; }
+}
+/* 타이머가 왼쪽 아래를 쓰므로 배경 캐릭터 한 명은 위로 올린다 */
+#deco .d2 { bottom: 26%; }
+
+/* ----------------------------------------------------------------------
+   내 그림 넣기 — 사용자가 넣은 그림(img)도 SVG 와 같은 자리에 같은 크기로
+   ---------------------------------------------------------------------- */
+img.art { display: block; width: 100%; height: auto; object-fit: contain; user-select: none; }
+.pick img.art, .t-ch img.art, .thumb img.art { height: 100%; }
+.pick img.art { border-radius: 50%; }
+.pick-add {
+  width: 46px; height: 46px; border-radius: 50%; border: 2px dashed var(--line); background: none;
+  font-size: 1.3rem; line-height: 1; color: var(--sub);
+}
+.pick-add:hover, .pick-add[aria-expanded="true"] { border-color: var(--omr); color: var(--omr); }
+.artbox { width: 100%; display: flex; flex-direction: column; gap: 10px; }
+.slots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.slot { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px 8px; border: 1.5px dashed var(--line); border-radius: 14px; text-align: center; }
+.slot b { font-family: var(--cute); font-weight: 400; }
+.slot .btn { padding: 4px 14px; cursor: pointer; }
+.slot .sub { font-size: .78rem; }
+.thumb { width: 84px; height: 106px; display: grid; place-items: center; }
+.thumb svg { width: 100%; height: 100%; }
+.art-err { color: var(--no); font-size: .9rem; }
+@media (max-width: 420px) { .pick-add { width: 38px; height: 38px; } .thumb { width: 64px; height: 82px; } }

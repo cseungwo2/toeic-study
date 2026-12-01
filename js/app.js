@@ -46,11 +46,13 @@
   // ---------- 공통 틀 ----------
   function shell(body) {
     var w = wrongList().length;
+    document.getElementById("deco").classList.toggle("solving", view === "solve");
     app.innerHTML =
       '<div class="top"><div class="pick" role="group" aria-label="캐릭터 테마">' +
       CHARA.list.map(function (c) {
-        return '<button data-chara="' + c.id + '" title="' + c.name + '" aria-label="' + c.name + ' 테마" aria-pressed="' + (c.id === theme) + '">' + CHARA.svg(c.id) + '</button>';
-      }).join("") + '</div><div class="nav">' +
+        return '<button data-chara="' + c.id + '" title="' + c.name + '" aria-label="' + c.name + ' 테마" aria-pressed="' + (c.id === theme) + '">' + CHARA.art(c.id) + '</button>';
+      }).join("") + '<button class="pick-add" id="art-btn" title="내 그림 넣기" aria-label="내 그림 넣기" aria-expanded="' + artOpen + '">＋</button></div>' +
+      (artOpen ? artBox() : "") + '<div class="nav">' +
       '<button data-nav="home" class="' + (view === "home" || view === "solve" || view === "result" ? "on" : "") + '">문제 풀기</button>' +
       '<button data-nav="wrong" class="' + (view === "wrong" ? "on" : "") + '">오답노트<span class="cnt">' + w + '</span></button>' +
       '<button data-nav="notes" class="' + (view === "notes" ? "on" : "") + '">정리 노트</button>' +
@@ -61,10 +63,41 @@
     app.querySelectorAll("[data-chara]").forEach(function (b) {
       b.onclick = function () {
         setTheme(b.dataset.chara);
-        app.querySelectorAll("[data-chara]").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+        rerender();
       };
     });
+    document.getElementById("art-btn").onclick = function () { artOpen = !artOpen; artMsg = ""; rerender(); };
+    app.querySelectorAll("[data-slot]").forEach(function (inp) {
+      inp.onchange = function () {
+        if (!inp.files[0]) return;
+        ART.put(theme + ":" + inp.dataset.slot, inp.files[0]).then(function () { artMsg = ""; refreshArt(); },
+          function (err) { artMsg = err.message || "그림을 저장하지 못했습니다. 다른 파일로 다시 해 보세요."; rerender(); });
+      };
+    });
+    app.querySelectorAll("[data-del]").forEach(function (b) {
+      b.onclick = function () { ART.del(theme + ":" + b.dataset.del).then(refreshArt, refreshArt); };
+    });
   }
+  function rerender() {
+    if (view === "solve") solve(); else if (view === "result") result();
+    else if (view === "wrong") wrong(); else if (view === "notes") notes(); else home();
+  }
+
+  // ---------- 내 그림 넣기 ----------
+  var artOpen = false, artMsg = "";
+  var SLOTS = [["idle", "기본"], ["happy", "정답일 때"], ["sad", "오답일 때"]];
+  function artBox() {
+    var h = '<div class="paper artbox"><p class="t-h">' + CHARA.find(theme).name + ' 그림 넣기</p>' +
+      '<p class="sub">내 기기에 있는 그림이나 움짤(GIF, PNG, JPG, WebP)을 고르면 배경·펫·타이머가 그 그림으로 바뀝니다. 그림은 이 브라우저에만 저장되고 사이트에는 올라가지 않습니다.</p><div class="slots">';
+    SLOTS.forEach(function (s) {
+      h += '<div class="slot"><div class="thumb">' + CHARA.art(theme, { mood: s[0], body: true }) + '</div><b>' + s[1] + '</b>' +
+        '<label class="btn">고르기<input type="file" accept="image/*" hidden data-slot="' + s[0] + '" id="art-' + s[0] + '"></label>' +
+        (CHARA.has(theme, s[0]) ? '<button class="link" data-del="' + s[0] + '">지우기</button>' : '<span class="sub">직접 그린 그림</span>') + '</div>';
+    });
+    return h + '</div>' + (artMsg ? '<p class="art-err">' + artMsg + '</p>' : '') + '</div>';
+  }
+  function refreshArt() { setTheme(theme); rerender(); }
+  ART.loadAll().then(function (n) { if (n) refreshArt(); });
 
   // ---------- 캐릭터 테마 ----------
   var THEME_KEY = "toeic-study-theme";
@@ -73,12 +106,36 @@
   function setTheme(id) {
     theme = id;
     document.documentElement.setAttribute("data-chara", id);
-    var s = CHARA.svg(id);
+    var s = CHARA.art(id);
     document.getElementById("deco").innerHTML =
-      '<div class="d1">' + s + '</div><div class="d2">' + s + '</div><div class="d3">' + s + '</div><div class="d4">' + s + '</div>';
+      '<div class="d1" data-gaze>' + s + '</div><div class="d2" data-gaze>' + s + '</div><div class="d3" data-gaze>' + s + '</div><div class="d4" data-gaze>' + s + '</div>' +
+      '<div class="walk"><div class="walk-in">' + CHARA.art(id, { body: true }) + '</div></div>';
+    TIMER.setChara(id);
     try { localStorage.setItem(THEME_KEY, id); } catch (e) { /* 저장 못 해도 적용은 됨 */ }
   }
   setTheme(theme);
+
+  // 펫: 문제 카드 위에 앉아 있다가 정답이면 뛰고 오답이면 운다
+  function petHtml(mood, text) {
+    return '<div class="pet ' + mood + '" data-gaze>' + CHARA.art(theme, { mood: mood, body: true }) + '</div>' +
+      (text ? '<div class="say ' + mood + '">' + text + '</div>' : '');
+  }
+  // 눈이 커서를 따라간다
+  var gx = 0, gy = 0, raf = 0;
+  function gaze() {
+    raf = 0;
+    document.querySelectorAll("[data-gaze] svg").forEach(function (s) {
+      var e = s.querySelector(".eyes"), r = s.getBoundingClientRect();
+      if (!e || !r.width) return;
+      var dx = gx - (r.left + r.width / 2), dy = gy - (r.top + r.height * 0.4), d = Math.sqrt(dx * dx + dy * dy) || 1;
+      var k = Math.min(1, d / 260) * 2.8;
+      e.setAttribute("transform", "translate(" + (dx / d * k).toFixed(2) + " " + (dy / d * k).toFixed(2) + ")");
+    });
+  }
+  document.addEventListener("pointermove", function (e) {
+    gx = e.clientX; gy = e.clientY;
+    if (!raf) raf = requestAnimationFrame(gaze);
+  });
   function go(v) {
     if (v === "home" && S && !S.done) v = "solve";   // 풀던 문제가 있으면 이어서
     view = v;
@@ -165,7 +222,9 @@
     var q = S.list[S.i], a = S.ans[q.id], n = S.list.length;
     var show = S.mode === "study" && a != null, last = S.i === n - 1;
     var en = q.quiz ? "" : " en";
-    var h = '<div class="solve"><section class="paper"><div class="bar">' +
+    var mood = show ? (a === q.right ? "happy" : "sad") : "idle";
+    if (show && S.said !== q.id) { S.said = q.id; S.line = CHARA.say(theme, a === q.right); }
+    var h = '<div class="solve"><section class="paper has-pet">' + petHtml(mood, show && S.said === q.id ? S.line : "") + '<div class="bar">' +
       '<span class="lbl">' + (S.i + 1) + ' / ' + n + '</span></div>' +
       '<p class="qtext' + en + '">' + blank(q.text) + '</p><div class="choices">';
     q.opts.forEach(function (o, k) {
@@ -231,7 +290,9 @@
       if (a == null) { skipped++; miss.push(q); } else if (a === q.right) ok++; else miss.push(q);
     });
     var n = S.list.length;
-    var h = '<div class="paper"><span class="lbl">Result</span><div class="score">' + ok + ' / ' + n + '</div>' +
+    var good = ok / n >= 0.7;
+    if (!S.endLine) S.endLine = CHARA.say(theme, good);
+    var h = '<div class="paper has-pet result">' + petHtml(good ? "happy" : "sad", S.endLine) + '<span class="lbl">Result</span><div class="score">' + ok + ' / ' + n + '</div>' +
       '<p class="sub">정답률 ' + Math.round(ok / n * 100) + '%' + (skipped ? ' · 안 푼 문제 ' + skipped + '개는 기록에 넣지 않았습니다' : '') + '</p>' +
       '<div class="btns"><span></span><span style="display:flex;gap:8px"><button class="btn" id="home">처음으로</button>' +
       (miss.length ? '<button class="btn pri" id="again">틀린 문제 다시 풀기</button>' : '') + '</span></div></div>';
