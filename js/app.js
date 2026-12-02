@@ -56,6 +56,7 @@
       '<button data-nav="home" class="' + (view === "home" || view === "solve" || view === "result" ? "on" : "") + '">문제 풀기</button>' +
       '<button data-nav="wrong" class="' + (view === "wrong" ? "on" : "") + '">오답노트<span class="cnt">' + w + '</span></button>' +
       '<button data-nav="notes" class="' + (view === "notes" ? "on" : "") + '">정리 노트</button>' +
+      '<button data-nav="words" class="' + (view === "words" ? "on" : "") + '">단어 암기</button>' +
       '<button data-nav="book" class="' + (view === "book" ? "on" : "") + '">방명록</button>' +
       '<button data-nav="rank" class="' + (view === "rank" ? "on" : "") + '">공부 순위</button>' +
       '</div></div>' + body;
@@ -82,7 +83,7 @@
   }
   function rerender() {
     if (view === "solve") solve(); else if (view === "result") result();
-    else if (view === "wrong") wrong(); else if (view === "notes") notes();
+    else if (view === "wrong") wrong(); else if (view === "notes") notes(); else if (view === "words") words();
     else if (view === "book") book(); else if (view === "rank") rank(); else home();
   }
   // 방명록 · 공부 순위 (내용은 js/social.js)
@@ -156,7 +157,7 @@
     if (v === "home" && S && !S.done) v = "solve";   // 풀던 문제가 있으면 이어서
     view = v;
     if (v === "home") home(); else if (v === "solve") solve();
-    else if (v === "wrong") wrong(); else if (v === "notes") notes();
+    else if (v === "wrong") wrong(); else if (v === "notes") notes(); else if (v === "words") words();
     else if (v === "book") book(); else if (v === "rank") rank();
     window.scrollTo(0, 0);
   }
@@ -359,6 +360,70 @@
     });
     shell(h);
   }
+
+  // ---------- 단어 암기 ----------
+  // 외우기: 번호 순서대로 단어와 뜻을 같이 본다. 랜덤: 섞어서 단어만 보고, 모르는 단어는 뒤에 다시 나온다.
+  var V = null;           // 진행 중인 단어 카드 { day, rand, q: 남은 단어 번호, i, open }
+  function wid(day, k) { return "w:" + day + ":" + k; }
+  function wordStart(day, rand) {
+    var q = W[day].map(function (_, k) { return k; });
+    V = { day: day, rand: rand, q: rand ? shuffle(q) : q, i: 0, open: !rand };
+    words(); window.scrollTo(0, 0);
+  }
+  function wordMove(d) {
+    var n = V.i + d;
+    if (n < 0) return;
+    if (n >= V.q.length) { V = null; words(); return; }
+    V.i = n; V.open = !V.rand; words();
+  }
+  function wordMark(ok) {
+    var k = V.q[V.i], id = wid(V.day, k), p = prog[id] || { n: 0 };
+    p.n++; p.ok = ok; prog[id] = p; save();
+    if (!ok) V.q.push(k);
+    wordMove(1);
+  }
+  function words() {
+    var h;
+    if (!V) {
+      h = '<h1>단어 암기</h1><div class="list">';
+      Object.keys(W).forEach(function (day) {
+        var ok = W[day].filter(function (_, k) { var p = prog[wid(day, k)]; return p && p.ok; }).length;
+        h += '<div class="item wday"><h3>' + day + '</h3><span class="num">' + ok + ' / ' + W[day].length + '</span>' +
+          '<button class="btn" data-day="' + day + '">외우기</button><button class="btn pri" data-day="' + day + '" data-rand="1">랜덤</button></div>';
+      });
+      shell(h + '</div>');
+      app.querySelectorAll("[data-day]").forEach(function (b) { b.onclick = function () { wordStart(b.dataset.day, !!b.dataset.rand); }; });
+      return;
+    }
+    var w = W[V.day][V.q[V.i]];
+    h = '<section class="paper wcard"><div class="bar"><span class="lbl">' + V.day + ' · ' + (V.rand ? "랜덤" : "외우기") + '</span>' +
+      '<span class="lbl">' + (V.rand ? "남은 단어 " + (V.q.length - V.i) : (V.i + 1) + " / " + V.q.length) + '</span></div>' +
+      '<p class="qtext en">' + w[0] + '</p><p class="wmean">' + (V.open ? w[1] : "&nbsp;") + '</p><div class="btns">' +
+      (V.rand ? '<span></span>' : '<button class="btn" id="wprev"' + (V.i ? "" : " disabled") + '>이전</button>') +
+      '<span style="display:flex;gap:8px"><button class="btn" id="wquit">그만</button>' +
+      (!V.rand ? '<button class="btn pri" id="wnext">다음</button>'
+        : !V.open ? '<button class="btn pri" id="wopen">뜻 보기</button>'
+        : '<button class="btn" id="wno">몰라요</button><button class="btn pri" id="wyes">알아요</button>') +
+      '</span></div></section>';
+    shell(h);
+    var on = function (id, f) { var b = document.getElementById(id); if (b) b.onclick = f; };
+    on("wprev", function () { wordMove(-1); });
+    on("wnext", function () { wordMove(1); });
+    on("wquit", function () { V = null; words(); });
+    on("wopen", function () { V.open = true; words(); });
+    on("wno", function () { wordMark(false); });
+    on("wyes", function () { wordMark(true); });
+  }
+  // 단어 카드 단축키: 외우기 ←/→, 랜덤 Space·Enter 뜻 보기 → ← 몰라요 / → 알아요
+  document.addEventListener("keydown", function (e) {
+    if (view !== "words" || !V || e.ctrlKey || e.metaKey || e.altKey) return;
+    var next = e.key === "ArrowRight" || e.key === "Enter" || e.key === " ", prev = e.key === "ArrowLeft";
+    if (!next && !prev) return;
+    e.preventDefault();
+    if (!V.rand) wordMove(next ? 1 : -1);
+    else if (!V.open) { if (next) { V.open = true; words(); } }
+    else wordMark(next);
+  });
 
   document.addEventListener("keydown", function (e) {
     if (view !== "solve" || !S || e.ctrlKey || e.metaKey || e.altKey) return;

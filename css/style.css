@@ -465,3 +465,10 @@ img.art { display: block; width: 100%; height: auto; object-fit: contain; user-s
 
 .delask { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; border-top: 1px dashed var(--line); padding-top: 10px; color: var(--no); font-size: .92rem; }
 .delask .btn { padding: 3px 14px; color: var(--ink); }
+
+/* 단어 암기 */
+.item.wday { flex-direction: row; align-items: center; gap: 10px; }
+.item.wday h3 { flex: 1; }
+.wcard { max-width: 640px; margin: 0 auto; text-align: center; }
+.wcard .qtext { font-size: 1.7rem; margin: 36px 0 12px; }
+.wmean { min-height: 4.8em; font-size: 1.1rem; line-height: 1.6; margin: 0; overflow-wrap: anywhere; }

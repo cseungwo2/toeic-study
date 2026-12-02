@@ -16,6 +16,7 @@ python -m http.server 8000
 
 - `index.html`, `css/style.css`, `js/app.js` — 웹앱 (문제 풀기 · 오답노트 · 정리 노트)
 - `data/questions.js` — 문제 은행. `D`가 항목 배열, `P`가 항목별 출제 예상 파트(같은 순서)
+- `data/words.js` — 단어집. `W`에 `"DAY 3": [[단어, 뜻], ...]`를 이어 붙이면 단어 암기 탭에 자동으로 나온다(외우기 = 순서대로 뜻 같이, 랜덤 = 섞어서 뜻 가리고)
 
 ## 문제 추가
 
