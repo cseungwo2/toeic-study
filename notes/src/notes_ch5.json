@@ -1,0 +1,302 @@
+{
+  "chapter": "5) 명사절 접속사 · 형용사절 접속사(관계사)",
+  "sections": [
+    {
+      "heading": "1. 명사절과 명사절 접속사(명접)의 개념",
+      "blocks": [
+        {"type": "para", "text": "명사는 문장에서 주어·목적어·보어 자리에 쓰는 말이다. 그 자리에 한 단어가 오면 명사 단어, 두 단어 이상인데 주어+동사가 없으면 명사구, 주어+동사가 있으면 명사절이다. 개념이 확장될 뿐 자리는 같다."},
+        {"type": "table", "headers": ["종류", "형태", "예시"], "rows": [
+          ["명사 단어", "한 단어", "Smith teaches ... (Smith가 주어)"],
+          ["명사구", "두 단어 이상, 주어+동사 없음", "Collecting stamps is fun.\n(우표를 모으는 것은 재미있다)"],
+          ["명사절", "두 단어 이상, 주어+동사 있음", "That Ms. Jackson will lead the seminar is not certain.\n(잭슨 씨가 세미나를 이끌 것이라는 것은 확실하지 않다)"]
+        ]},
+        {"type": "bullets", "items": [
+          "한 문장에 동사가 두 개 들어가면 둘을 연결할 접속사가 필요하다. 명사절을 앞에서 이끄는 접속사가 명사절 접속사(명접)이다.",
+          "명접의 위치: 주어 자리, 타동사의 목적어 자리, 전치사의 목적어 자리, 보어 자리에 들어가는 절의 맨 앞.",
+          "영어는 위치가 중요한 언어다. 빈칸이 어느 자리인지부터 판단한다."
+        ]}
+      ]
+    },
+    {
+      "heading": "2. 명사절 접속사 vs 부사절 접속사 자리 구분",
+      "blocks": [
+        {"type": "table", "headers": ["구분", "접속사 앞부분(주절)의 모습", "판단"], "rows": [
+          ["부사절 접속사(부접)", "1~5형식 중 무엇이든 완벽한 문장.\n타동사라면 목적어까지 다 나와 있음", "앞이 완전하면 빈칸은 부접"],
+          ["명사절 접속사(명접)", "접속사 앞에서 자르면 목적어(또는 주어·보어)가 빠져 있음.\n접속사 이하 전체가 그 빠진 자리를 채움", "앞이 불완전하면 빈칸은 명접"]
+        ]},
+        {"type": "bullets", "items": [
+          "주어 + 동사 + ------- + 주어 + 동사 구조에서 명접/부접이 헷갈린다. 접속사 앞 문장이 완전한지 확인한다.",
+          "부접 자리로 판단되면 부접 목록에서, 명접 자리로 판단되면 명접 목록에서 정답을 고른다.",
+          "부접의 기본 모양: 부접 + 주어 + 동사 ..., 주절. (주절과 종속절 위치는 바뀔 수 있음)"
+        ]}
+      ]
+    },
+    {
+      "heading": "3. 토익 명사절 접속사 TOP 3: that / whether / if",
+      "blocks": [
+        {"type": "table", "headers": ["접속사", "해석", "뒤 구조"], "rows": [
+          ["that", "~라는 것", "완전한 문장"],
+          ["whether", "~인지 아닌지", "완전한 문장"],
+          ["if", "~인지 아닌지", "완전한 문장"]
+        ]},
+        {"type": "bullets", "items": [
+          "뜻과 '뒤에 완전한 문장'만 외워서는 문제를 못 푼다. 각 접속사를 어느 자리에 쓸 수 있는지가 핵심 출제 포인트다.",
+          "명접도 되고 다른 품사도 되는 것(whether, if는 부접도 됨), 명접끼리 비교되는 것(that/whether/if의 자리 차이)을 구분해야 한다."
+        ]}
+      ]
+    },
+    {
+      "heading": "4. 명사절 접속사 that",
+      "blocks": [
+        {"type": "table", "headers": ["자리", "가능 여부", "예문"], "rows": [
+          ["주어", "가능", "That Ms. Jackson will lead the seminar is not certain.\n(잭슨 씨가 세미나를 이끌 것이라는 것은 확실하지 않다)"],
+          ["타동사의 목적어", "가능", "The president mentioned that implementing the new system is essential.\n(사장님은 새 시스템을 도입하는 것이 필수적이라고 언급했다)"],
+          ["보어", "가능", "The current issue is that the building is leaking.\n(현재의 문제는 건물이 새고 있다는 것이다)"],
+          ["전치사의 목적어", "불가", "전치사 뒤에는 명접 that을 쓰지 않는다"]
+        ]},
+        {"type": "bullets", "items": [
+          "본동사(is 등)를 기준으로 앞이 아무리 길어도 주어 자리다. 그 자리에 주어+동사가 새로 나오면 명사절이고 앞에 명접이 필요하다.",
+          "함정: in that(~라는 점에서), except that(~라는 것을 제외하고)은 전치사+명접 that이 아니다. 한 덩어리의 부사절 접속사이므로 '전치사 뒤 that 불가' 규칙과 관계없다.",
+          "announce that, say that, mention that은 매우 자주 나온다. announce 같은 동사가 보이면 바로 that을 의심하고 푼다."
+        ]},
+        {"type": "para", "text": "동격의 that: 특정 명사 뒤에 that + 완전한 문장이 와서 앞 명사의 내용을 그대로 풀어 주는 경우. 이때 that도 명사절 접속사로 본다."},
+        {"type": "table", "headers": ["동격 that과 자주 쓰는 명사", "뜻"], "rows": [
+          ["the fact that", "~라는 사실"],
+          ["the news that", "~라는 소식"],
+          ["the rumor that", "~라는 소문"],
+          ["the idea that", "~라는 생각"],
+          ["the suggestion that", "~라는 제안"],
+          ["the opinion that", "~라는 의견"],
+          ["the claim that", "~라는 주장"]
+        ]},
+        {"type": "bullets", "items": [
+          "동격 명사는 실제로 훨씬 많지만 다 외울 필요는 없고, 위 목록이 토익에 자주 나오는 것들이다.",
+          "The fact that customer satisfaction has consistently increased reflects the company's commitment to quality service. (고객 만족도가 꾸준히 증가해 왔다는 사실은 양질의 서비스에 대한 회사의 헌신을 반영한다)",
+          "The HR team proposed the idea that a wellness program could be beneficial for all employees. (인사팀은 복지 프로그램이 전 직원에게 유익할 수 있다는 아이디어를 제안했다)"
+        ]}
+      ]
+    },
+    {
+      "heading": "5. whether: 명접과 부접",
+      "blocks": [
+        {"type": "para", "text": "whether와 if는 뜻은 같지만 똑같지 않다. whether는 관대한 접속사(어느 자리든 가능), if는 섬세하고 예민한 접속사(안 되는 것이 많음)로 기억한다. 둘 다 명접뿐 아니라 부접으로도 쓰인다."},
+        {"type": "table", "headers": ["명접 whether의 자리", "가능 여부", "예문"], "rows": [
+          ["주어", "가능", "Whether she is in the office (or not) is not certain.\n(그녀가 사무실에 있는지 없는지는 확실하지 않다)"],
+          ["타동사의 목적어", "가능", "I don't know whether she is in the office.\n(그녀가 사무실에 있는지 모르겠다)"],
+          ["전치사의 목적어", "가능", "We talked about whether she is in the office.\n(우리는 그녀가 사무실에 있는지에 대해 이야기했다)"],
+          ["보어", "가능", "The question is whether she is in the office.\n(문제는 그녀가 사무실에 있는지 여부이다)"]
+        ]},
+        {"type": "table", "headers": ["형태", "설명", "예문"], "rows": [
+          ["whether ~ (or not)", "명접일 때 or not은 있어도 되고 없어도 됨(생략 가능)", "whether she is in the office (or not)"],
+          ["whether or not ~", "or not을 whether 바로 뒤에 붙여도 됨. 의미 차이 없음", "whether or not she is in the office"],
+          ["whether A or B", "A인지 B인지. 선택지가 딱 둘로 한정됨.\n최근 11월 시험에 정답으로 출제", "I don't know whether he will take a train or a bus.\n(그가 기차를 탈지 버스를 탈지 모르겠다)"]
+        ]},
+        {"type": "bullets", "items": [
+          "A or B 하면 either A or B만 떠올리지 말 것. whether A or B도 충분히 출제된다.",
+          "whether ~ or not은 '사무실에 있는지' 하나와 그 외 전부(공항, 집, 라운지 등)를 뜻하고, whether A or B는 둘 중 하나로 한정된다.",
+          "부접 whether: ~이든 아니든 상관없이. 부접 + 완전한 문장 + 콤마 + 주절 형태이며 주절과 위치가 바뀔 수 있다.",
+          "Whether that is true or not, I will take it into consideration. (그것이 사실이든 아니든 나는 고려해 볼 것이다)",
+          "핵심 차이: 부접 whether는 or not을 생략할 수 없다. 반드시 or not(또는 A or B)을 가지고 간다. 명접 whether는 or not 생략 가능.",
+          "주어·타동사 목적어·전치사 목적어·보어 자리가 아닌데 whether절이 있으면 부접이다.",
+          "부접 whether 뒤에도 완전한 문장이 온다."
+        ]}
+      ]
+    },
+    {
+      "heading": "6. if: 명접과 부접",
+      "blocks": [
+        {"type": "table", "headers": ["명접 if의 자리", "가능 여부", "비고"], "rows": [
+          ["주어", "불가", "문장 맨 앞 주어 자리에 못 씀"],
+          ["타동사의 목적어", "가능", "명접 if는 타동사의 목적어 자리에만 쓴다"],
+          ["전치사의 목적어", "불가", "전치사 뒤에는 whether만 가능"],
+          ["보어", "불가", "구어체에서는 쓰기도 하지만 시험 영어(문어체)에서는 안 된다고 정리"]
+        ]},
+        {"type": "bullets", "items": [
+          "Let's check if the new software meets our purposes. (새 소프트웨어가 우리 목적을 충족하는지 확인해 보자) 이 자리에는 whether도 가능하다.",
+          "Mr. Kim wondered if the file had been uploaded (or not). (김 씨는 파일이 업로드되었는지 궁금해했다) 뒤의 or not은 있어도 되고 없어도 된다.",
+          "함정: whether or not은 되지만 if or not처럼 if 바로 뒤에 or not을 붙여 쓸 수 없다.",
+          "자주 쓰는 표현: see if(~인지 알아보다), wonder if(~인지 궁금하다), check if(~인지 확인하다).",
+          "명접 if 뒤에도 완전한 문장이 온다."
+        ]},
+        {"type": "bullets", "items": [
+          "부접 if: 만약 ~라면. 주절 앞뒤 어디에나 올 수 있다.",
+          "The annual banquet will be postponed if the venue is not available on the scheduled date. (예정된 날짜에 장소를 이용할 수 없다면 연례 연회는 연기될 것이다)",
+          "시간·조건의 부사절에서는 미래 내용이라도 현재 시제를 쓴다(if절에 will 대신 현재형).",
+          "풀이 요령: 명접 if는 주어 자리에 못 쓰므로, 문장이 대문자 If로 시작하면 뒤 구조가 다 안 보여도 부사절 접속사로 보고 푼다. 문두에 쓸 수 있는 if는 부접이다."
+        ]}
+      ]
+    },
+    {
+      "heading": "7. that / whether / if 총정리",
+      "blocks": [
+        {"type": "table", "headers": ["자리", "that", "whether", "if"], "rows": [
+          ["주어", "O", "O", "X"],
+          ["타동사의 목적어", "O", "O", "O"],
+          ["전치사의 목적어", "X", "O", "X"],
+          ["보어", "O", "O", "X"],
+          ["뒤 구조", "완전한 문장", "완전한 문장", "완전한 문장"]
+        ]},
+        {"type": "table", "headers": ["접속사", "명접일 때", "다른 쓰임", "주의"], "rows": [
+          ["that", "~라는 것", "동격의 that, 관계대명사 that, 지시사 that", "동격 that(뒤 완전)과 관계대명사 that(뒤 불완전)을 비교"],
+          ["whether", "~인지 아닌지\nor not 생략 가능\nwhether or not 가능\nwhether A or B 기출", "부접: ~이든 아니든 상관없이", "부접일 때는 or not 필수"],
+          ["if", "~인지 아닌지\n타동사 목적어만 가능\nif or not 불가", "부접: 만약 ~라면", "부접은 문두 가능, 미래 대신 현재 시제"]
+        ]}
+      ]
+    },
+    {
+      "heading": "8. 동격의 that vs 관계대명사 that 구분",
+      "blocks": [
+        {"type": "table", "headers": ["구분", "앞", "뒤 구조", "예문"], "rows": [
+          ["동격의 that(명접)", "명사(the fact, the rumor 등)", "완전한 문장", "The rumor that the CEO will resign is not confirmed.\n(CEO가 사임할 것이라는 소문은 확인되지 않았다)"],
+          ["관계대명사 that", "명사(선행사)", "불완전한 문장(주어나 목적어 없음)", "The rumor that claims the CEO's resignation is not confirmed.\n(CEO의 사임을 주장하는 소문은 확인되지 않았다)"]
+        ]},
+        {"type": "bullets", "items": [
+          "둘 다 앞에 명사가 있어서 앞만 보고는 구분할 수 없다. that 뒤 문장 구조를 분석해서 판단한다.",
+          "resign은 자동사라 the CEO will resign만으로 완전한 문장이다. 따라서 첫 예문은 동격.",
+          "둘째 예문은 that 뒤에 주어 없이 동사 claims로 시작하므로 불완전, 뒤에서 앞의 rumor를 수식하는 관계대명사이다."
+        ]}
+      ]
+    },
+    {
+      "heading": "9. 명사절 접속사 문제 풀이",
+      "blocks": [
+        {"type": "table", "headers": ["문제", "선택지 분석", "정답과 근거"], "rows": [
+          ["The vice president announced ------- expanding into the Asian market is a strategic priority for the upcoming year.\n(부사장은 아시아 시장 진출이 내년의 전략적 우선순위라고 발표했다)", "that: 지시사, 명접, 관계대명사\nthose: 지시사\nin order that: 부접\nabout: 전치사", "that\nannounced의 목적어 자리에 주어(expanding ~)+동사(is)가 있으므로 명접 필요. 선택지 중 명접은 that뿐"],
+          ["We talked about ------- we must enhance our customer support service.\n(우리는 고객 지원 서비스를 강화해야 하는지에 대해 이야기했다)", "if: 부접, 명접\nwhether: 부접, 명접\nthat: 명접, 지시사 등\n나머지 하나: 부접", "whether\n전치사 about 뒤에 완전한 절이 왔으므로 명접 자리. that은 전치사 목적어 불가, if는 타동사 목적어만 가능"],
+          ["Please verify and see ------- the new equipment is compatible with the system.\n(새 장비가 시스템과 호환되는지 확인해 주세요)", "therefore: 접속부사(부사)\nso, but: 등위접속사\nif: 부접, 명접", "if\n동사 see의 목적어 자리에 주어+동사가 있으므로 명접 필요. 명접은 if뿐. see if로 암기"],
+          ["The fact ------- the company prioritizes sustainability ...\n(회사가 지속 가능성을 우선시한다는 사실은 ...)", "whether: 부접, 명접\nthat: 명접(동격) 등\nso that: 부접(~하기 위해서)", "that\nthe fact 뒤에 주어+동사+목적어의 완전한 문장이 오므로 동격의 that"]
+        ]},
+        {"type": "bullets", "items": [
+          "선택지를 보면 먼저 각 단어의 품사 경우의 수를 떠올린다. that은 지시사, 명사절 접속사, 관계대명사(형용사절 접속사) 세 가지.",
+          "those는 지시형용사로 쓰이면 뒤에 복수 명사가 온다. 가장 많이 나오는 것은 those who + 복수 동사.",
+          "명접 문제의 핵심은 뜻이나 '뒤 완전'이 아니라 that, whether, if를 각각 어느 자리에 쓸 수 있느냐이다."
+        ]}
+      ]
+    },
+    {
+      "heading": "10. 관계대명사 기본: 개념과 암기표",
+      "blocks": [
+        {"type": "para", "text": "관계대명사 = 접속사 + 대명사. 문법 용어에 '관계'가 들어가면 접속사 역할(절과 절을 연결)을 한다고 이해한다. 강사 언급: 기본과 1번 포인트까지만 알아도 토익 관계대명사 문제는 다 풀 수 있고, 2~5번 포인트는 확신을 가지고 풀기 위한 고난도 내용이다."},
+        {"type": "bullets", "items": [
+          "I know a man. He is qualified for the manager position. (두 문장)",
+          "I know a man and he is qualified for the manager position. (and로 연결)",
+          "I know a man who is qualified for the manager position. (and + he = who, 나는 매니저 직책에 자격이 있는 한 남자를 안다)",
+          "선행사: 관계대명사절의 수식을 받는, 앞에 먼저 나온 명사."
+        ]},
+        {"type": "table", "headers": ["선행사", "주격", "목적격", "소유격"], "rows": [
+          ["사람", "who", "who(m)", "whose"],
+          ["사물", "which", "which", "whose"],
+          ["사람·사물 모두", "that", "that", "없음"]
+        ]},
+        {"type": "bullets", "items": [
+          "암기법: 가로축(주격·목적격·소유격)과 세로축(사람·사물·둘 다)을 먼저 외우고 리듬으로 채운다. 후후 / 위치위치 / 댓댓 / 후즈후즈.",
+          "사람 목적격은 whom도 되고 who도 된다.",
+          "토익은 선행사를 사람, 사물, 둘 다 가능의 세 가지로만 나눈다. 토플에서는 동물 선행사도 나오는데 동물은 사물로 취급한다. 토익에는 동물이 안 나온다."
+        ]}
+      ]
+    },
+    {
+      "heading": "11. 격 판단: 뒤 어순 확인",
+      "blocks": [
+        {"type": "table", "headers": ["격", "관계대명사 뒤 구조", "완전/불완전"], "rows": [
+          ["주격", "주어 없이 동사로 시작", "불완전(주어 없음)"],
+          ["목적격", "주어 + 타동사, 그런데 목적어 없음", "불완전(목적어 없음)"],
+          ["소유격", "관사 없는 명사 주어 + 동사 + (목적어/보어)", "완전한 문장"]
+        ]},
+        {"type": "bullets", "items": [
+          "풀이 순서: 1단계 선행사가 사람인지 사물인지 확인, 2단계 뒤 어순을 보고 격 결정.",
+          "주격·목적격 관계대명사는 자기가 주어나 목적어를 가져간 것이므로 뒤가 불완전하다.",
+          "소유격 관계대명사는 소유격(his, its 등)을 물고 간 것이므로 뒤 명사 앞에 a, the 같은 관사가 없다.",
+          "어려운 것은 목적격과 소유격의 구분이다(둘 다 뒤에 주어+동사가 나옴)."
+        ]},
+        {"type": "table", "headers": ["소유격 판별 기준", "설명"], "rows": [
+          ["1. 무관사 명사 주어", "뒤 주어가 관사 없는 명사로 시작하면 소유격 후보. 주어 앞에 the 등 관사가 보이면 소유격 탈락, 목적격으로 간다"],
+          ["2. 1형식·2형식 동사", "목적격의 전제 조건은 주어 + 타동사 + 목적어 없음. 뒤 동사가 1형식이나 2형식(be동사 등)이면 목적격 조건을 충족하지 못하므로 소유격"],
+          ["3. 선행사 + 의 + 뒤 주어 명사", "선행사에 '의'를 붙여 뒤 주어와 연결했을 때 해석이 자연스러우면 소유격, 어색하면 목적격"]
+        ]},
+        {"type": "bullets", "items": [
+          "기준 3 적용 예: 파커 박사의 연구(자연스러움, 소유격), 깁슨 씨의 전문 분야(자연스러움, 소유격), 후보자의 인사과(어색함, 목적격), 문서의 고객(어색함, 목적격)."
+        ]}
+      ]
+    },
+    {
+      "heading": "12. 관계대명사 기본 문제 풀이",
+      "blocks": [
+        {"type": "table", "headers": ["문제 구조", "분석", "정답"], "rows": [
+          ["a chairperson ------- experience was extensive\n(경험이 폭넓은 의장)", "뒤가 주어(experience, 무관사) + was + 보어(extensive)로 완전한 2형식 문장", "whose"],
+          ["the meeting ------- our clients had proposed\n(우리 고객들이 제안했던 회의)", "선행사 사물. our clients(주어) + had proposed(타동사) 뒤에 목적어 없음. 목적격", "that(which)"],
+          ["people ------- want to ...\n(~하기를 원하는 사람들)", "선행사 사람. 뒤가 주어 없이 동사로 시작하고 목적어 자리에 to부정사. 주격", "who"],
+          ["the student ------- has ...", "선행사 사람, 동사 has로 시작. 주격", "who"],
+          ["the information ------- the HR manager requested\n(인사과 매니저가 요청한 정보)", "선행사 사물. 주어 앞에 관사 the가 있어 소유격 탈락. requested 뒤 목적어 없음. 목적격", "that(which)"],
+          ["candidates ------- qualifications were exceptionally strong\n(자격이 매우 뛰어난 후보자들)", "무관사 주어 qualifications + were(2형식) + 부사 + 보어 strong. 완전한 문장", "whose"]
+        ]}
+      ]
+    },
+    {
+      "heading": "13. 주격 관계대명사: 수일치와 생략",
+      "blocks": [
+        {"type": "table", "headers": ["포인트", "규칙", "예"], "rows": [
+          ["수일치", "주격 관계대명사 뒤 동사는 선행사에 수를 맞춘다", "A marketing specialist who is ... (선행사가 a + 단수 명사이므로 are가 아닌 is)"],
+          ["those who", "뒤에 복수 동사", "those who are interested (관심 있는 사람들)"],
+          ["anyone who", "뒤에 단수 동사", "anyone who is interested (관심 있는 누구든)"],
+          ["생략", "단독 생략 불가. be동사와 함께만 생략(주격 관계대명사 + be동사)", "the employee (who is) appointed as the project manager\n(프로젝트 매니저로 임명된 직원)"]
+        ]},
+        {"type": "bullets", "items": [
+          "명사 뒤에 바로 p.p.나 -ing가 붙어 있으면 주격 관계대명사 + be동사가 생략된 구조일 수 있다. 문장 구조 분석 때 알아 두면 잘 보인다."
+        ]}
+      ]
+    },
+    {
+      "heading": "14. 목적격 관계대명사: 생략",
+      "blocks": [
+        {"type": "bullets", "items": [
+          "목적격 관계대명사는 혼자서(단독으로) 생략할 수 있다.",
+          "The candidates (whom) the HR department interviewed last week are being considered. (인사과가 지난주에 면접한 후보자들이 고려되고 있다)",
+          "위 문장 분석: 선행사 candidates는 사람, 주어 앞에 the가 있어 소유격 불가, interviewed 뒤 목적어 없음, last week는 시간 부사. 목적격이므로 whom도 who도 가능.",
+          "The document (that) the client provided contains ... (고객이 제공한 문서에는 ~이 들어 있다)",
+          "구조 분석 요령: 명사 뒤에 관사가 붙은 명사(the HR department, the client)가 또 나오고, 동사가 나온 뒤 동사가 또 나오면 목적격 관계대명사가 생략된 것으로 본다. 복합명사 사이에는 the 같은 관사를 끼워 넣지 않는다."
+        ]}
+      ]
+    },
+    {
+      "heading": "15. 소유격 관계대명사: 뒤에 완전한 문장",
+      "blocks": [
+        {"type": "bullets", "items": [
+          "Our research team is eager to collaborate with Dr. Parker, whose diabetes studies have gained international recognition. (우리 연구팀은 당뇨병 연구로 국제적 인정을 받은 파커 박사와 협업하기를 간절히 원한다)",
+          "whose 뒤 studies have gained international recognition은 주어+동사+목적어의 완전한 문장이다.",
+          "Ms. Gibson, whose expertise is highly valued, ... (전문성이 높이 평가되는 깁슨 씨는 ...)",
+          "확인법: 파커 박사의 연구가 국제적 인정을 얻었다, 깁슨 씨의 전문 분야는 높이 평가된다. 선행사 + 의 + 뒤 주어가 자연스러우므로 소유격.",
+          "세 가지 기준(무관사 주어, 1·2형식 동사, '의' 해석)을 적용하면 소유격은 틀릴 일이 없다."
+        ]}
+      ]
+    },
+    {
+      "heading": "16. 추가 포인트: 콤마 뒤 that 불가, 삽입절",
+      "blocks": [
+        {"type": "table", "headers": ["포인트", "규칙", "풀이 요령"], "rows": [
+          ["콤마 + that", "콤마 뒤에는 관계대명사 that을 쓰지 않는다(that은 콤마 알레르기)", "빈칸 앞에 콤마가 있으면 선택지에서 that부터 소거. 토익 등 모든 시험 영어의 단골 포인트"],
+          ["삽입절", "I think, I understand, I believe, I suppose 등은 있어도 되고 없어도 되는 삽입절", "삽입절을 지우고 보면 뒤에 동사가 바로 나오므로 목적격이 아니라 주격 관계대명사를 고른다"]
+        ]},
+        {"type": "bullets", "items": [
+          "삽입절 함정: 선행사 + ------- + I believe + 동사 ... 구조는 주어(I) + 타동사(believe) 뒤에 목적어가 없어 보여 목적격을 고르기 쉽다. 그러나 I believe는 삽입절이므로 신경 쓰지 말고 그 뒤의 동사를 본다.",
+          "The accountant who I believe is the most qualified will be promoted. (내가 가장 자격이 있다고 믿는 회계사가 승진할 것이다) I believe를 빼면 who is the most qualified가 되므로 주격 who."
+        ]}
+      ]
+    },
+    {
+      "heading": "17. 관계대명사 최종 문제 풀이",
+      "blocks": [
+        {"type": "table", "headers": ["문제 구조", "분석", "정답"], "rows": [
+          ["the hotel chain ------- + 동사 ...", "선행사 사물, 뒤가 동사로 시작. 주격", "which"],
+          ["designers ------- have ...", "선행사 사람, 동사 have로 시작. 주격", "who"],
+          ["a person ------- leadership skills positively influence the team\n(리더십 역량이 팀에 긍정적 영향을 주는 사람)", "뒤에 주어가 나왔으므로 주격 탈락. 주어+동사+목적어의 완전한 3형식, leadership skills 앞 무관사, '사람의 리더십 역량' 해석 자연스러움", "whose"],
+          ["사람 명사, ------- has ...", "콤마가 있으므로 that부터 소거. 동사 has로 시작하므로 주격", "who"]
+        ]},
+        {"type": "bullets", "items": [
+          "풀이 순서 정리: 선행사(사람/사물) 확인, 콤마 있으면 that 소거, 뒤가 동사로 시작하면 주격, 주어가 나오면 목적격인지 소유격인지 세 가지 기준으로 판별.",
+          "명접과 형용사절 접속사(관계대명사)는 난도가 높은 단원이므로 여러 번 반복해서 듣고 직접 정리·암기할 것. 다음 강의는 접속부사와 전치사·접속사·부사 총정리."
+        ]}
+      ]
+    }
+  ]
+}

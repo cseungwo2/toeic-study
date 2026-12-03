@@ -1,0 +1,378 @@
+{
+  "chapter": "1) 명사 · 대명사",
+  "sections": [
+    {
+      "heading": "토익 문법 전체 지도와 우선순위",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["카테고리", "포함 내용", "중요도 · 강사 코멘트"],
+          "rows": [
+            ["명동 (명사·대명사, 동사)", "명사, 대명사, 동사(수일치·태·시제)", "최우선. 동사만 묻는 순수 문법 문제는 2문항, 많아야 3문항이지만 문장 해석·구조 분석의 기본이라 꼭 공부"],
+            ["형부 (형용사·부사)", "형용사, 부사", "최우선"],
+            ["전접부 (전치사·접속사·부사)", "전치사, 등위접속사, 부사절 접속사, 명사절 접속사, 형용사절 접속사(관계대명사), 접속부사", "최우선. 대부분 여기서 포기함. 명사절 접속사는 출제 자체는 많지 않음"],
+            ["준동사", "to부정사, 동명사, 분사, 분사구문", "시간이 없으면 분사 하나만 추가 공부. to부정사·동명사는 거의 안 나옴(최근 생소한 것이 가끔 정답으로 출제되기는 함)"],
+            ["기타", "비교 구문, 도치, 가정법", "토익에서 많이 나오지 않음"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "문법 문제는 전체 200문항 중 약 10~15%뿐이다. 그래서 일반 영문법이 아니라 토익이 요구하는 문법만 골라 공부해야 빨리 졸업한다.",
+            "명사 공부 순서: 명사 생김새(끝말) → 명사 자리 공식 → 가산/불가산 → 사람명사/사물명사 → 특이하게 생긴 명사.",
+            "자리 공식만 알아도 소용없다. 선택지 A~D 중 무엇이 명사인지 끝말로 골라낼 수 있어야 정답을 고른다. 품사 문제는 뜻이 아니라 끝부분을 본다.",
+            "예: equip(동사) / equipped(과거·과거분사) / equipment(명사) 중 명사는 -ment로 끝나는 equipment.",
+            "participation과 participant처럼 명사가 두 개 보이면 사물명사(-tion)와 사람명사(-ant)를 구분하는 문제다."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "명사 자리 공식 TOP 5",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["공식", "형태", "예시"],
+          "rows": [
+            ["1. 관사와 전치사 사이", "a / an / the + (명사) + of / by / in / for / during", "the completion of the project (프로젝트의 완료)"],
+            ["2. 전치사와 전치사 사이", "전치사 + (명사) + 전치사", "in compliance with (~을 준수하여)\nin recognition of (~을 인정하여)"],
+            ["3. 관(부)형명 · 소(부)형명", "관사 / 소유격 + (부사) + (형용사) + 명사\n부사·형용사는 없을 수도 있음", "a highly qualified manager (매우 자격을 갖춘 관리자)\nmy carefully planned presentation (나의 신중하게 계획된 발표)"],
+            ["4. 형용사 뒤", "형용사 + 명사\n수량 형용사는 명사의 수까지 결정", "many products (many + 복수명사)\nevery product (every + 단수명사)"],
+            ["5. 복합명사", "명사 + 명사 (이미 굳어진 조합만)", "photo identification (사진이 부착된 신분증)"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "공식 1, 2는 고민하지 말고 명사를 고르면 된다. 해석이 필요 없다.",
+            "공식 3에서 가장 중요한 것은 관사 다음 명사, 소유격 다음 명사. 여기에 형용사가 명사를 꾸미고(관형명, 소형명), 부사가 형용사를 꾸미면서(관부형명, 소부형명) 늘어난다.",
+            "공식 4의 수량 형용사와 명사의 수(many + 복수, every + 단수)는 형용사 파트에서 다시 자세히 다룬다."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "복합명사 추가 목록과 수일치",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["복합명사", "뜻", "주어일 때 동사"],
+          "rows": [
+            ["office supplies", "사무용품", "복수 동사 (뒤 명사 supplies가 복수)"],
+            ["awards ceremony", "시상식", "단수 동사 (뒤 명사 ceremony가 단수)"],
+            ["marketing strategy", "마케팅 전략", "단수 동사"],
+            ["interest rate", "이자율, 금리", "단수 동사"],
+            ["sales figures", "매출액, 판매 수치", "복수 동사"],
+            ["photo identification", "사진이 부착된 신분증", "단수 동사"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "복합명사는 내 마음대로 명사 두 개를 붙여 만드는 것이 아니다. 이미 쓰이고 있는 조합이 정해져 있으므로 통째로 외운다.",
+            "복합명사가 주어일 때 동사의 수일치는 뒤에 있는 명사에 맞춘다. awards ceremony는 앞 명사에 s가 있어도 단수 동사, office supplies는 뒤 명사에 s가 있으므로 복수 동사.",
+            "복합명사는 자주 나오지는 않지만 나왔던 것이 또 나온다. 정리된 목록만큼은 무조건 외워서 시험장에 간다. 알면 1초 만에 푼다."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "명사 자리 보충: 목적어 두 종류와 보어",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "명사 자리는 주어, 목적어, 보어. 이 중 목적어는 타동사의 목적어와 전치사의 목적어 두 가지로 나뉜다는 것만 추가로 기억한다.",
+            "자리는 동사를 기준으로 찾는다. 동사 앞이 주어 자리, 타동사 뒤가 목적어 자리다. 그래서 동사를 먼저 찾을 줄 알아야 한다.",
+            "We encourage active participation. (우리는 적극적인 참여를 권장합니다.) 타동사 encourage 뒤 목적어 자리이고, 형용사 active가 명사를 꾸민다.",
+            "Teamwork is crucial for successful completion. (팀워크는 성공적인 완수에 매우 중요하다.) 전치사 for 뒤 전치사의 목적어 자리이고, 형용사 successful 뒤이므로 명사.",
+            "be동사는 대표적인 2형식 동사라서 뒤가 주격 보어 자리다. Customer satisfaction is a consideration. (고객 만족은 고려 사항이다.) 관사 a 뒤이므로 명사."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "가산명사 · 불가산명사와 관사",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["관사", "단수 가산명사", "복수 가산명사", "불가산명사"],
+          "rows": [
+            ["a / an (부정관사)", "가능", "불가", "불가"],
+            ["the (정관사)", "가능", "가능", "가능"]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["불가산명사 (추가 암기)", "뜻", "주의"],
+          "rows": [
+            ["luggage / baggage", "수하물, 짐", "짐 덩어리 전체라서 셀 수 없음. 여행 가방(suitcase, bag)은 셀 수 있음"],
+            ["stationery", "문구류", "pen은 셀 수 있지만 상위 개념인 문구류는 셀 수 없음"],
+            ["produce", "농산물", "동사로는 생산하다, 불가산 명사로는 농산물"],
+            ["news", "소식", "s가 붙어 있어도 복수명사가 아니라 불가산"],
+            ["money", "돈", "한국어 감각으로는 셀 수 있을 것 같지만 불가산"],
+            ["merchandise", "상품", "product는 가산, merchandise는 불가산"]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["가산명사", "불가산명사", "구분 기준"],
+          "rows": [
+            ["a task (업무, 과제)", "work (일)", "일이라는 뜻일 때 task는 셀 수 있고 work는 셀 수 없음"],
+            ["a certificate (증명서, 자격증)", "certification (증명, 인증)", "종이로 받을 수 있는 문서는 가산, 행위·개념은 불가산"],
+            ["a permit (허가증)", "permission (허락, 승인)", "위와 같은 기준"],
+            ["a seat (좌석)", "seating (좌석 배치, 좌석 전체)", "-ing로 끝나는 명사는 대부분 불가산"],
+            ["an advertisement (광고 한 편)", "advertising (광고 활동, 광고업)", "-ing로 끝나는 명사는 대부분 불가산"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "셀 수 있다, 없다의 의미로 따지지 말 것. 한국어 감각과 다르다(money, furniture는 불가산이지만 그 하위 종류인 desk, chair는 가산).",
+            "불가산명사는 가산명사보다 개수가 월등히 적고 시험에 잘 나온다. 그러니 불가산 목록을 외우는 것이 훨씬 효율적이다.",
+            "토익 단골 불가산: information, advice, merchandise, access, assistance, equipment, luggage / baggage, stationery, produce, news.",
+            "풀이 요령: 빈칸 앞에 a / an이 있으면 가산명사 중에서도 s가 붙지 않은 단수형이 정답이다. 예: a ( permit ) 가능, a permission 불가."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "사람명사 vs 사물명사",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["사람명사", "사물 · 추상명사", "메모"],
+          "rows": [
+            ["applicant (지원자)", "application (신청서, 지원)", "모르면 무조건 암기"],
+            ["assistant (조수, 보조원)", "assistance (도움)", "-ant는 사람"],
+            ["participant (참가자)", "participation (참가)", "-ant는 사람"],
+            ["correspondent (통신원, 특파원)", "correspondence (서신)", "2023년에 정답으로 출제됨. 예전에 가끔 나오다 사라졌던 단어가 다시 나옴"],
+            ["manager (관리자)", "management (경영, 관리)", ""],
+            ["investor (투자자)", "investment (투자)", ""],
+            ["founder (설립자)", "foundation (설립, 재단, 기초)", ""],
+            ["architect (건축가)", "architecture (건축, 건축물, 건축 양식)", "가장 많이 틀림. -ture 발음이 사람처럼 느껴지지만 architect가 사람"],
+            ["occupant (점유자, 입주자)", "occupation (직업, 점유)", "풀이 문제에 출제"],
+            ["accountant (회계사)", "accounting (회계)", "accounting은 불가산이라 a도 s도 붙이지 않음"],
+            ["candidate (후보자)", "candidacy (입후보, 후보 자격)", ""],
+            ["manufacturer (제조업자, 제조업체)", "manufacturing (제조업)", "manufacturer는 사람도 되고 회사도 됨"]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["사람도 되고 회사도 되는 명사", "뜻"],
+          "rows": [
+            ["manufacturer", "제조업자, 제조업체"],
+            ["supplier", "공급업자, 공급업체"],
+            ["distributor", "유통업자, 유통업체"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "사람명사 끝말: -ee (employee 직원), -er (employer 고용주), -ant (participant 참가자).",
+            "핵심 규칙: 사람명사는 가산명사다. 한 명이면 앞에 a / an이 반드시 있어야 하고, 두 명 이상이면 뒤에 s가 반드시 있어야 한다. 둘 중 하나는 꼭 있어야 한다.",
+            "We hired a qualified accountant. (우리는 자격을 갖춘 회계사 한 명을 고용했다.) 또는 We hired qualified accountants. (자격을 갖춘 회계사들을 고용했다.)",
+            "사물명사는 가산일 수도, 불가산일 수도, 둘 다일 수도 있어 전부 외울 수 없다. 앞에서 정리한 불가산 목록만 외우고 나머지는 성격에 따라 a 또는 s를 붙인다.",
+            "풀이 요령: 선택지에 사람명사와 사물명사가 함께 있으면 빈칸 앞에 a / an이 있는지, 선택지에 s가 붙어 있는지부터 본다. a도 없고 s도 없는 사람명사(예: architect, occupant)는 정답이 될 수 없다."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "특이하게 생긴 명사 (-al, -ive)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["단어", "명사 뜻", "형용사 뜻", "메모"],
+          "rows": [
+            ["proposal", "제안, 제안서", "없음", "-al은 보통 형용사 끝말이지만 명사"],
+            ["approval", "승인", "없음", "-al로 끝나는 명사"],
+            ["arrival", "도착", "없음", "-al로 끝나는 명사"],
+            ["initiative", "계획, 진취성, 주도권", "없음", "별표 다섯 개. 나오면 다 틀리는 단어. plan과 같은 뜻의 더 어려운 단어로 암기"],
+            ["alternative", "대안", "대체 가능한", "명사로 더 많이 출제"],
+            ["objective", "목표", "객관적인", "목표라는 명사 뜻으로 더 많이 출제"],
+            ["representative", "대표자, 직원", "대표하는", "sales representative (판매 사원)"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "-al 세 단어(proposal, approval, arrival)보다 -ive 네 단어를 토익이 훨씬 더 좋아한다.",
+            "-ive로 끝나는 단어는 대부분 형용사다. 그래서 토익은 형용사처럼 생긴 이 단어들을 일부러 명사로 출제해서 걸려 넘어지게 한다.",
+            "initiative, alternative, objective, representative 네 개는 무조건 외워서 시험장에 간다. initiative를 맞혀야 상대평가에서 점수 차이가 난다."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "명사 문제 풀이 4문제 요령",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["문제 유형", "보는 곳", "정답 논리"],
+          "rows": [
+            ["1. the new ( 명사 )", "선택지가 비슷하게 생기고 끝부분만 다르면 품사 문제. 빈칸 앞의 the + 형용사 new", "관형명 어순이므로 명사. 해석 불필요"],
+            ["2. due to improved ( safety ) regulations", "전치사 due to + 형용사 역할 improved + 명사", "safety regulations (안전 규정) 복합명사를 알면 1초 만에 풀림. improved가 복합명사 덩어리를 수식"],
+            ["3. ...'s qualifications and previous ( occupation )", "occupation과 occupant가 둘 다 명사. 앞에 a가 없고 선택지에 s도 없음", "사람명사 occupant는 a 또는 s가 있어야 하므로 탈락. 뜻도 점유자라 어색함. occupation (직업, 경력)이 정답"],
+            ["4. a ( permit )", "빈칸 앞의 a", "a 뒤에는 s가 없는 단수 가산명사. permission, certification, work 같은 불가산은 탈락"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "3번 문장: During the interview, they discussed Mr. Hamilton's qualifications and previous occupation. (면접 동안 그들은 해밀턴 씨의 자격과 이전 직업에 대해 이야기했다.)",
+            "가산 / 불가산 짝 복습: permit 가산, permission 불가산 / certificate 가산, certification 불가산 / task 가산, work 불가산.",
+            "네 문제를 무난히 풀었다면 잘한 것이고, 조금이라도 고민됐다면 앞의 이론 부분을 다시 본다."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "인칭대명사 표와 토익 출제 포인트",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["주격", "소유격 / 목적격", "소유대명사", "재귀대명사"],
+          "rows": [
+            ["I", "my / me", "mine", "myself"],
+            ["you", "your / you", "yours", "yourself (복수 yourselves)"],
+            ["he", "his / him", "his", "himself"],
+            ["she", "her / her", "hers", "herself"],
+            ["it", "its / it", "없음", "itself"],
+            ["we", "our / us", "ours", "ourselves"],
+            ["they", "their / them", "theirs", "themselves"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "3인칭에서 모양이 같은 것만 조심한다: her는 소유격과 목적격이 같고, his는 소유격과 소유대명사가 같고, it은 주격과 목적격이 같다.",
+            "토익 출제 포인트는 두 가지다: 소유격과 소유대명사의 차이, 목적격과 재귀대명사의 차이.",
+            "표는 여러 번 읽고 한 번쯤 직접 써 본다. She loves him. (그녀는 그를 사랑한다.)처럼 주어 자리에는 주격, 목적어 자리에는 목적격이 온다."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "소유격 vs 소유대명사",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["구분", "규칙", "예문"],
+          "rows": [
+            ["소유격", "뒤에 반드시 명사가 온다. 소유격 + (부사) + (형용사) + 명사 (소부형명)", "my resume (나의 이력서)\nhis qualifications (그의 자격)\nher product demonstration (그녀의 제품 시연)"],
+            ["소유대명사", "~의 것. 소유격 + 명사를 합친 말이라 그 자체가 명사 역할. 뒤에 또 다른 명사가 절대 올 수 없다", "This is my pen. = This is mine. (이것은 내 것이다.)\nThe laptop on the desk is hers, and the one on the table is mine. (책상 위 노트북은 그녀의 것이고 테이블 위의 것은 내 것이다.)"],
+            ["his (두 가지 모두)", "소유격(his car)도 되고 소유대명사(그의 것)도 되어 헷갈린다", "The success of the project was due to his hard work; therefore, the recognition is all his. (프로젝트의 성공은 그의 노고 덕분이었으므로 그 인정은 모두 그의 것이다.)"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "실제 토익에서 가장 많이 출제되는 것은 소유격 + 명사다. 명사 앞 빈칸이면 소유격.",
+            "소유대명사 his가 2023년 10월 29일 시험에서 정답으로 출제되었다. 원래 잘 안 묻던 포인트이고, 한동안은 또 안 보일 것으로 예상.",
+            "소유대명사 뒤에는 죽었다 깨어나도 명사를 쓰지 않는다. mine pen 불가."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "목적격 vs 재귀대명사",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["구분", "쓰임", "생략", "예문"],
+          "rows": [
+            ["목적격", "타동사의 목적어, 전치사의 목적어 자리. 주어와 다른 대상", "불가", "I borrowed a pen from her. (나는 그녀에게서 펜을 빌렸다.)\nShe will introduce him. (그녀가 그를 소개할 것이다.)"],
+            ["재귀대명사 - 재귀용법", "주어와 목적어가 같을 때 목적어 자리에 쓴다", "불가 (목적어이므로)", "She loves herself. (그녀는 자기 자신을 사랑한다.)\nHe praised himself. (그는 스스로를 칭찬했다.)"],
+            ["재귀대명사 - 강조용법", "완전한 문장 뒤에 부사처럼 붙어 직접, 스스로라는 뜻으로 강조", "가능", "She handled the technical issue herself. (그녀가 직접 그 기술 문제를 해결했다.)"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "She loves her.는 주어와 목적어가 다른 사람(다른 여자를 사랑함), She loves herself.는 같은 사람이다.",
+            "목적격은 쉬워서 많이 묻지 않는다. 전치사나 타동사 뒤에 주격(she, he)만 쓰지 않으면 된다.",
+            "토익은 재귀용법보다 강조용법을 더 많이 출제한다. 문장이 이미 완전한데 빈칸이 있으면 재귀대명사. 10월 1차 시험에서 themselves가 정답으로 출제된 것으로 기억."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "지시대명사 풀이 요령 (those who / anyone who)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "기본형(this / that 단수, these / those 복수)은 거꾸로 출제된다. 동사를 보여 주고 주어를 고르게 한다. 동사가 are 같은 복수 동사면 these / those, is 같은 단수 동사면 this / that.",
+            "토익은 기본 개념보다 those who (~하는 사람들)를 훨씬 더 많이 출제한다. 수일치 파트와 관계대명사 파트에서 다시 나온다.",
+            "문두 빈칸에 Those와 Anyone이 함께 선택지로 나오면 해석으로는 둘 다 말이 되어 풀 수 없다. 반드시 who 뒤 동사의 수를 본다. 동사에 s가 붙어 있으면 단수 동사이므로 Anyone, s가 없으면 Those.",
+            "Those who meet the requirements may apply. (요건을 충족하는 사람들은 지원할 수 있다.) / Anyone who wants to attend should register. (참석을 원하는 사람은 누구든 등록해야 한다.)"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "부정대명사: one, it, another, some, any",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["표현", "의미 · 쓰임", "예문"],
+          "rows": [
+            ["one", "앞에 나온 명사와 같은 종류의 막연한 하나", "I heard that the new smartphone is amazing. Do you have one? (새 스마트폰이 대단하다고 들었어. 너도 그런 것 하나 가지고 있니?)"],
+            ["it", "앞에 나온 바로 그것 (정해진 것)", "I lent you my pen. Do you have it? (내가 펜을 빌려줬잖아. 그것 가지고 있니?)"],
+            ["another", "또 다른 하나. 단독으로 쓸 수 있는 대명사", "I had a cup of coffee, but I want another. (커피를 한 잔 마셨지만 한 잔 더 마시고 싶다.)"],
+            ["the other", "둘 또는 정해진 개수 중 마지막 남은 하나", "사탕 세 개 중 one, another 다음 마지막 하나가 the other"],
+            ["other", "형용사. 뒤에 복수명사나 불가산명사가 온다", "other departments (다른 부서들)"],
+            ["each other / one another", "서로. each other는 둘일 때, one another는 셋 이상일 때", "They help one another. (그들은 서로 돕는다.)"],
+            ["little / much", "불가산 개념을 받는다", "복수명사를 대신 받을 수 없음"]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["구분", "쓰는 문장", "예문"],
+          "rows": [
+            ["some - 기본", "긍정문 (not이 없는 문장)", "Some say that practice makes perfect. (몇몇 사람들은 연습이 완벽을 만든다고 말한다.)"],
+            ["some - 예외", "권유 · 제안의 의문문", "Could you take some notes for me? (저 대신 필기 좀 해 주시겠어요?)\nWould you like some coffee? (커피 좀 드시겠어요?)"],
+            ["any - 기본", "부정문 (not), 의문문 (물음표), 조건문 (if)", "He does not have any of the essential documents. (그는 필수 서류를 하나도 가지고 있지 않다.)\nIf you have any questions, please contact us. (질문이 있으시면 연락 주세요.)"],
+            ["any - 예외", "긍정문에서 어떤 ~라도 라는 강조", "There are many books available in the library. You can take any. (도서관에 이용 가능한 책이 많습니다. 어떤 책이든 가져가도 됩니다.)"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "부정대명사의 부정은 정해져 있지 않다는 뜻이다. 막연한 것을 가리킬 때 쓴다.",
+            "긍정문인지 부정문인지는 내용이 긍정적인지로 판단하지 말고 문장 안에 not이 있는지 없는지로 판단한다.",
+            "any는 not, 물음표, if 세 가지만 기억하면 된다.",
+            "긍정문에서 You can take some.은 몇 권 가져가라, You can take any.는 어떤 것이든 가져가라는 뉘앙스 차이가 있다.",
+            "Part 5는 한 문장만 보고 풀기 때문에 긍정문에서 some과 any를 둘 다 선택지에 놓고 고르게 하는 문제는 낼 수 없다. 긍정문인데 some이 선택지에 없고 any만 있으면 any가 정답이다.",
+            "암기 표현: from one + 명사 + to another (하나의 ~에서 또 다른 ~로). 거의 사라졌다가 최근 다시 나오는 유형이다."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "대명사 문제 풀이 4문제 요령",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["문제 유형", "보는 곳", "정답 논리"],
+          "rows": [
+            ["1. 회사 주어 + opened ( its ) + 명사", "빈칸 뒤에 목적어인 명사가 있음", "명사 앞 빈칸은 소유격. 가장 자주 나오는 유형"],
+            ["2. ( Anyone ) who wants ...", "who 뒤 동사 wants의 s", "those who + 복수 동사, anyone who + 단수 동사. wants는 단수 동사이므로 Anyone"],
+            ["3. from one department to ( another )", "from one + 명사 + to", "여러 부서 중 막연한 하나에서 또 다른 하나로. other는 형용사라 뒤에 명사가 필요, one another는 서로라는 뜻이라 탈락"],
+            ["4. ... some refreshments ..., so please feel free to take ( any )", "앞 문장의 복수명사 refreshments", "little / much는 불가산 개념이라 탈락, anyone은 사람이라 탈락. 긍정문이지만 어떤 것이든 이라는 강조의 any가 정답"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "3번 문장: The manager moved employees from one department to another. (관리자는 직원들을 한 부서에서 다른 부서로 옮겼다.)",
+            "같은 표현의 과거 기출: Data is automatically saved from one server to another. (데이터는 한 서버에서 다른 서버로 자동 저장된다.) 자연재해나 화재 같은 예기치 못한 상황에 대비한다는 문맥.",
+            "4번 문장: We have prepared some refreshments for our valued visitors, so please feel free to take any. (귀중한 방문객 여러분을 위해 다과를 준비했으니 어떤 것이든 편하게 드세요.)",
+            "수일치가 헷갈리면 일단 동사에 s가 붙어 있으면 단수 동사라고 기억한다. 자세한 구분법은 수일치 파트에서 다룬다."
+          ]
+        }
+      ]
+    }
+  ]
+}

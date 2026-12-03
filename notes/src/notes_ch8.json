@@ -1,0 +1,192 @@
+{
+  "chapter": "8) 분사구문 · 비교구문",
+  "sections": [
+    {
+      "heading": "0. 챕터 개요와 출제 빈도",
+      "blocks": [
+        {"type": "bullets", "items": [
+          "영문법 시리즈의 마지막 챕터. 분사 파트가 어려워서 분사구문을 따로 떼어 비교구문과 함께 '기타'로 정리한다.",
+          "'기타'라는 이름이지만 실제로 출제되는 파트다. 비교구문은 최근 시험에서도 정답 포인트로 출제됐고, 분사구문은 생각보다 자주 보인다.",
+          "가정법, 도치 같은 문법은 토익에서 1년에 한 번 나올까 말까 해서 아예 뺐다.",
+          "분사구문 학습 순서: (1) 만드는 법 (2) 문제 푸는 법(-ing/p.p. 선택) (3) 기출 포인트(통째로 암기할 표현)."
+        ]}
+      ]
+    },
+    {
+      "heading": "1. 분사구문 만드는 법",
+      "blocks": [
+        {"type": "para", "text": "분사구문은 부사절(접속사 + 주어1 + 동사1 ~, 주어2 + 동사2 ~)에서 출발한다. 앞이 종속절, 콤마 뒤가 주절이다. 언어의 경제성 때문에 종속절을 짧게 줄인 것이 분사구문이다."},
+        {"type": "table", "headers": ["단계", "규칙", "비고"], "rows": [
+          ["1. 접속사", "부사절 접속사를 생략한다", "의미를 명확히 하려고 생략하지 않고 남겨 두는 경우가 많다(특히 시간의 부사절은 해석이 자유로워서)"],
+          ["2. 주어", "주어1 = 주어2 이면 주어1을 생략한다", "두 주어가 다르면 주어1을 그대로 남긴다"],
+          ["3. 동사(시제 같음)", "동사1의 시제 = 동사2의 시제 이면 동사1의 원형 + -ing", "be동사는 being이 되는데, 뒤에 p.p.가 있으면 being을 생략할 수 있다 → p.p.만 남음"],
+          ["4. 동사(시제 다름)", "종속절 시제가 주절보다 앞서면 having p.p. / having been p.p.", "having been은 생략 가능. 토익은 4번까지는 출제하지 않으므로 3번까지만 알면 된다"]
+        ]},
+        {"type": "table", "headers": ["원래 문장(부사절)", "분사구문", "설명"], "rows": [
+          ["After they received some positive feedback, they decided to make the next version.\n(긍정적인 피드백을 받은 후, 그들은 다음 버전을 만들기로 결정했다)", "Receiving some positive feedback, they decided to make the next version.", "after 생략 → they = they 이므로 생략 → 둘 다 과거시제이므로 receive + -ing"],
+          ["As the report was submitted on time, it became a valuable resource.\n(보고서가 제때 제출되었기 때문에, 그것은 귀중한 자료가 되었다)", "(Being) submitted on time, it became a valuable resource.", "as 생략 → it이 the report를 받는 대명사라 주어 동일, 생략 → was/became 둘 다 과거 → being submitted에서 being 생략"],
+          ["As I used all my vacation days already, I can't take any more time off.\n(이미 휴가를 다 썼기 때문에, 나는 더 쉴 수 없다)", "Having used all my vacation days already, I can't take any more time off.", "used는 과거, can't는 현재 → 시제가 다르므로 having p.p. (토익에서는 묻지 않음)"]
+        ]},
+        {"type": "bullets", "items": [
+          "-ing가 두 단어 이상 딸린 식구를 데리고 '절'이 아닌 '구'로 쓰였기 때문에 분사구문이라고 부른다.",
+          "접속사를 지우면 Receiving some positive feedback 이 '받았기 때문에 / 받고 나서 / 받는 동안' 등으로 마음대로 해석된다. 그래서 '이 뜻으로 해석하라'는 의미로 접속사를 남겨 두는 것이다. 예: After receiving some positive feedback, they decided ...",
+          "after, before처럼 접속사도 되고 전치사도 되는 단어 뒤의 -ing는 '분사구문'으로 봐도 되고 '전치사 + 동명사'로 봐도 된다. 학자마다 의견이 갈리고 구분할 실익이 없으니 토익에서는 깊이 들어가지 말 것.",
+          "when처럼 전치사 용법이 없는 접속사 뒤에 -ing가 오면 무조건 분사구문이다(when은 전치사가 아니다)."
+        ]}
+      ]
+    },
+    {
+      "heading": "2. 분사구문 문제 풀이: -ing vs p.p. 선택",
+      "blocks": [
+        {"type": "para", "text": "시험은 분사구문 만드는 과정은 안다고 전제하고, 빈칸에 -ing를 쓸지 p.p.를 쓸지만 담백하게 묻는다. 푸는 방법은 두 가지다."},
+        {"type": "table", "headers": ["풀이법", "판단 기준", "-ing 정답", "p.p. 정답"], "rows": [
+          ["방법 1: 주절 주어 기준 해석", "분사구문에 주어가 없다 = 주절의 주어와 같아서 생략된 것. 주절 주어를 기준으로 능동/수동을 따진다", "주절 주어가 능동적으로 ~하다", "주절 주어가 수동적으로 ~되다 / 감정을 느끼다"],
+          ["방법 2: 빈칸 뒤 형태(분사 파트와 같은 로직)", "빈칸 뒤에 무엇이 오는지 본다", "뒤에 명사(목적어)가 있다", "뒤에 전명구(전치사구)나 부사가 온다"],
+          ["예외: 자동사", "arrive 같은 1형식 자동사는 수동태가 없다", "뒤에 전치사구가 와도 무조건 -ing", "불가"]
+        ]},
+        {"type": "table", "headers": ["예문", "정답", "풀이"], "rows": [
+          ["------- a documentary, we learned a lot about the industry.\n(다큐멘터리를 보면서 우리는 그 산업에 대해 많이 배웠다)", "Watching", "방법1: 우리가 능동적으로 본다 / 방법2: 뒤에 명사 a documentary"],
+          ["------- at the news, he could not say a word.\n(그 소식에 놀라서 그는 한마디도 하지 못했다)", "Surprised", "방법1: 감정 동사. 사람(he)은 놀람을 당하는 쪽 / 방법2: 뒤에 전명구 at the news"],
+          ["------- the new system, employees can process requests faster.\n(새 시스템을 채택하여 직원들은 요청을 더 빨리 처리할 수 있다)", "Adopting", "방법1: 직원들이 능동적으로 채택한다 / 방법2: 뒤에 명사 the new system"],
+          ["When ------- at the station, the train was already full.\n(역에 도착했을 때 열차는 이미 만원이었다)", "arriving", "arrive는 대표적인 1형식 자동사. 뒤의 전치사구는 신경 쓰지 말고 -ing"]
+        ]},
+        {"type": "bullets", "items": [
+          "surprising / surprised 같은 감정 분사: 사람이 감정을 느끼면(당하면) p.p., 감정을 유발하면 -ing.",
+          "자동사 문제에서 '열차가 능동적으로 도착한다는 게 어색한데요?' 하고 해석으로 고민하지 말 것. 자동사는 늘 -ing가 정답이다."
+        ]}
+      ]
+    },
+    {
+      "heading": "3. 분사구문 기출 포인트: 접속사 + 분사 관용 표현 (통째로 암기)",
+      "blocks": [
+        {"type": "para", "text": "아래 표현은 고민하지 말고 통째로 외워 가면 고득점에 직결된다. 여러 번 소리 내어 읽고 직접 써 보며 암기할 것(교안에 빈칸 처리가 되어 있는 이유)."},
+        {"type": "table", "headers": ["형태", "표현", "뜻"], "rows": [
+          ["unless otherwise + p.p.", "unless otherwise mentioned", "달리 언급되지 않는다면"],
+          ["unless otherwise + p.p.", "unless otherwise stated", "달리 명시되지 않는다면"],
+          ["unless otherwise + p.p.", "unless otherwise indicated", "달리 표시되지 않는다면"],
+          ["unless otherwise + p.p.", "unless otherwise instructed", "달리 지시받지 않는다면"],
+          ["unless otherwise + p.p.", "unless otherwise noted", "달리 언급(명시)되지 않는다면"],
+          ["unless otherwise + p.p.", "unless otherwise agreed", "달리 합의되지 않는다면"],
+          ["unless otherwise + p.p.", "unless otherwise designated", "달리 지정되지 않는다면"],
+          ["unless otherwise + p.p.", "unless otherwise directed", "달리 지시받지 않는다면"],
+          ["as + p.p.", "as discussed", "논의한 대로"],
+          ["as + p.p.", "as scheduled", "예정대로"],
+          ["as + p.p.", "as requested", "요청받은 대로"],
+          ["as + p.p.", "as indicated", "표시된 대로"],
+          ["as + p.p.", "as stated", "명시된 대로"],
+          ["as + p.p.", "as planned", "계획대로"],
+          ["as + p.p.", "as directed", "지시받은 대로"],
+          ["as + p.p.", "as expected", "예상대로"],
+          ["while + 전치사구", "while on duty", "근무 중에 (매우 자주 출제)"],
+          ["while + 전치사구", "while on a visit (to 장소)", "~을 방문하는 도중에"]
+        ]},
+        {"type": "bullets", "items": [
+          "접속사 뒤에 주어 + 동사 없이 p.p., 전치사구, 형용사만 남아 있어도 '문법적으로 가능한가?' 하고 당황하지 말 것. 원래 문장에서 주어와 be동사가 생략되고, 의미를 분명히 하려고 접속사만 남겨 둔 분사구문 형태가 관용적으로 굳어진 것이다."
+        ]}
+      ]
+    },
+    {
+      "heading": "4. 준동사 복습 문제 4문항 (to부정사 · 동명사 · 분사)",
+      "blocks": [
+        {"type": "table", "headers": ["문제 유형", "정답 포인트", "풀이 요령"], "rows": [
+          ["to부정사를 목적어로 취하는 동사 뒤 빈칸", "to부정사", "hope, need, fail, want, wish, would like, plan, decide, learn, refuse, manage, swear 등 뒤에는 to부정사"],
+          ["After thoroughly ------- all the entries, ...\n(모든 출품작을 꼼꼼히 검토한 후)", "-ing (reviewing)", "뒤에 명사구 all the entries가 있다. 주어가 없으니 동사 자리가 아니고, 관사(the)가 사이에 끼어 있으니 복합명사도 아니다. 전치사 + 동명사 + 목적어 구조"],
+          ["All the equipment ------- from the Japanese supplier is inspected so that customers can receive ...\n(일본 공급업체에서 구매한 모든 장비는 ... 점검된다)", "p.p. (purchased)", "접속사(so that)가 1개면 동사는 2개. 이미 동사가 2개 있으므로 빈칸은 동사 자리가 아니다. equipment를 뒤에서 꾸미는 분사이고 뒤에 전명구가 오므로 p.p."],
+          ["When ------- concerns or suggestions, please ...\n(우려나 제안 사항을 제출할 때는)", "-ing (submitting)", "when 뒤에 주어 + 동사 없이 명사만 있고 빈칸이 하나 = 분사구문. 뒤에 명사가 있으므로 -ing"]
+        ]},
+        {"type": "bullets", "items": [
+          "to부정사를 목적어로 취하는 동사 문제는 너무 쉬워서 생각보다 안 나온다. to부정사는 부사적 용법(~하기 위해)으로 자주 출제된다.",
+          "동명사는 부사가 수식하고(thoroughly reviewing), 명사는 형용사가 수식한다. 동명사는 뒤에 목적어(명사)를 가질 수 있다.",
+          "함정: 주어 뒤에 빈칸이 있다고 바로 동사를 찾아 수일치, 태, 시제를 따지면 안 된다. 먼저 문장 끝까지 보고 접속사 개수와 동사 개수를 세는 구조 분석을 할 것. 분사 문제는 이런 페이크가 많다.",
+          "동사가 될 수 없는 자리라면 보기에서 동사 형태만 지워도 정답이 남는다.",
+          "when 뒤에 -ing가 왔을 때 when을 전치사로 착각하지 말 것. when은 접속사이고 뒤는 분사구문이다."
+        ]}
+      ]
+    },
+    {
+      "heading": "5. 비교구문 기초: 비교급 · 최상급 만드는 법",
+      "blocks": [
+        {"type": "para", "text": "출제 빈도는 비교급이 1위, 그다음 최상급, 원급은 거의 묻지 않는다. 자주 나오지는 않지만 최근 시험에 출제됐고, 알면 맞히는 문제라 버리기 아깝다."},
+        {"type": "table", "headers": ["유형", "비교급", "최상급", "예"], "rows": [
+          ["기본", "-er", "the -est", "tall - taller - the tallest"],
+          ["-e로 끝남", "-r", "the -st", "large - larger - the largest"],
+          ["자음 + 모음 + 자음으로 끝남", "마지막 자음 한 번 더 + -er", "마지막 자음 한 번 더 + -est", "big - bigger - the biggest"],
+          ["-y로 끝남", "y를 i로 고치고 -er", "y를 i로 고치고 -est", "happy - happier - the happiest"],
+          ["-ful, -ous, -ive, -less 등으로 끝나는 2음절", "more + 원급", "the most + 원급", "careful - more careful - the most careful (carefuler는 틀림)"],
+          ["3음절 이상", "more + 원급", "the most + 원급", "expensive - more expensive - the most expensive"],
+          ["-ly로 끝나는 부사", "more + 부사", "most + 부사", "quickly - more quickly - most quickly"]
+        ]},
+        {"type": "table", "headers": ["원급", "비교급", "최상급"], "rows": [
+          ["good / well", "better", "best"],
+          ["bad", "worse", "worst"],
+          ["many / much", "more", "most"],
+          ["little", "less", "least"]
+        ]},
+        {"type": "bullets", "items": [
+          "음절은 글자 수가 아니라 소리의 덩어리다. 허밍(음~음~)으로 세면 편하다. expensive는 한글로 쓰면 다섯 글자지만 ex-pen-sive 3음절, careful은 care-ful 2음절.",
+          "토익은 영작 시험이 아니므로 음절 규칙에 스트레스받을 필요 없다. 보고 비교급인지 최상급인지 알아볼 수만 있으면 된다.",
+          "형용사의 최상급 앞에는 the를 붙이지만, 부사의 최상급에는 the를 붙이지 않는 것이 기본이다.",
+          "불규칙 변화는 소리 내어 여러 번 읽어 암기한다(gooder 같은 형태는 없다)."
+        ]}
+      ]
+    },
+    {
+      "heading": "6. 원급 비교 포인트 3가지",
+      "blocks": [
+        {"type": "table", "headers": ["포인트", "공식", "풀이 요령 / 단서", "예문"], "rows": [
+          ["1. as ~ as 사이 품사", "as + 형용사/부사 + as", "보기에 형용사와 부사가 둘 다 나온다. as ~ as가 없다고 생각하고 문장 구조를 분석한다. be동사 등 2형식 동사 뒤 주격보어 자리면 형용사, 완전한 문장 뒤나 동사 수식이면 부사", "The newly introduced model is as efficient as the previous one.\n(새로 출시된 모델은 이전 것만큼 효율적이다) → is 뒤 보어 자리이므로 형용사"],
+          ["2. as many / much 명사 as", "as many + 복수명사 + as\nas much + 불가산명사 + as", "as ~ as 사이에 many, much가 보이면 형용사/부사 문제가 아니라 명사 문제다. many는 복수명사, much는 불가산명사와 짝. 기출 포인트", "Please provide as much information as possible.\n(가능한 한 많은 정보를 제공해 주세요) → much 뒤이므로 가산명사 보기는 소거"],
+          ["3. 원급 강조 부사", "just / almost / nearly + as ~ as", "있어도 그만 없어도 그만인 강조 부사. 정말 자주 안 나오므로 알고만 있을 것", "The online training program was found to be just as effective as traditional classroom training.\n(온라인 교육 프로그램은 전통적인 강의실 교육과 딱 그만큼 효과적인 것으로 밝혀졌다)"]
+        ]},
+        {"type": "table", "headers": ["원급 강조 부사", "뜻", "예문"], "rows": [
+          ["just", "딱 ~만큼", "just as effective as (딱 그만큼 효과적인)"],
+          ["almost", "거의 ~만큼", "The hybrid car runs almost as quietly as an electric car.\n(하이브리드 차는 전기차와 거의 비슷하게 조용히 달린다)"],
+          ["nearly", "거의 ~만큼", "The modified schedule is nearly as flexible as the previous one.\n(수정된 일정은 이전 것과 거의 비슷하게 유연하다)"]
+        ]}
+      ]
+    },
+    {
+      "heading": "7. 비교급 포인트 3가지 (가장 많이 출제)",
+      "blocks": [
+        {"type": "table", "headers": ["포인트", "공식", "풀이 요령 / 단서", "예문"], "rows": [
+          ["1. 비교급 기본형과 품사", "more + 형용사/부사 + than\n형용사/부사-er + than", "than이 가장 큰 단서. more ~ than 사이에 형용사와 부사를 함께 주면 more, than이 없다고 생각하고 자리를 판단한다. 3음절 이상 형용사와 모든 -ly 부사가 more를 쓰기 때문에 형태만으로는 구분이 안 된다", "It is more convenient than the old system.\n(그것은 기존 시스템보다 더 편리하다) → It is 뒤 주격보어 자리이므로 형용사"],
+          ["2. 비교급 앞에 the를 쓰는 예외 2가지", "The 비교급 ~, the 비교급 ~\nthe 비교급 + of the two", "원래 the는 최상급 앞에 쓰지만 비교급인데도 the를 쓰는 특수한 경우. 예전에 자주 나오던 the 비교급, the 비교급이 요즘 다시 가끔 출제된다. of the two(둘 중에)가 단서", "The more challenges you face, the stronger you will become.\n(더 많은 도전에 직면할수록 너는 더 강해진다)\nJohn is the more experienced of the two managers.\n(존은 두 매니저 중 더 경험이 많은 사람이다)"],
+          ["3. 비교급 강조 부사", "a lot / even / much / far + 비교급", "빈칸 뒤에 비교급이 이미 완전한 형태(higher than, more effectively than)로 있으면 강조 부사가 정답. 반드시 암기", "The new process works much more effectively than the old one.\n(새 공정은 기존 것보다 훨씬 더 효과적으로 작동한다)"]
+        ]},
+        {"type": "table", "headers": ["비교급 강조 부사", "뜻", "예"], "rows": [
+          ["a lot", "훨씬", "a lot better (훨씬 좋은), a lot more competitive than (~보다 훨씬 더 경쟁력 있는)"],
+          ["even", "훨씬, 한층 더", "even better (훨씬 더 좋은)"],
+          ["much", "훨씬", "much higher than (~보다 훨씬 높은)"],
+          ["far", "훨씬", "far more efficient than (~보다 훨씬 효율적인)"]
+        ]},
+        {"type": "bullets", "items": [
+          "암기법: '어랏(a lot) 이(even) 머(much) 파(far)?' 하고 놀라는 느낌으로 외운다. 비교급이 이미 완벽하게 나와 있는데 앞이 빈칸이면 '어라? 이게 뭐?' 를 떠올려 정답을 고른다.",
+          "강조 부사는 있어도 그만 없어도 그만이다. 뒤의 비교급을 수식해 '훨씬'의 뜻을 더할 뿐이다. 예: 영화 Catch Me If You Can의 대사 even better / a lot better (훨씬 좋죠).",
+          "추가 예문: The sooner, the better. (빠를수록 더 좋다) / Megan is the more knowledgeable of the two experts. (메건은 두 전문가 중 더 박식한 사람이다)",
+          "more ~ than이든 -er than이든 형태에 신경 쓰지 말고, 빈칸이 누구 자리인지(형용사 자리인지 부사 자리인지) 파악하는 것이 가장 중요하다."
+        ]}
+      ]
+    },
+    {
+      "heading": "8. 최상급 포인트 3가지",
+      "blocks": [
+        {"type": "table", "headers": ["포인트", "공식", "풀이 요령 / 단서", "예문"], "rows": [
+          ["1. 최상급 기본형", "the / 소유격 + 형용사 최상급 + 명사", "the뿐 아니라 소유격 뒤에도 최상급을 쓴다(기출). the most ------- 명사 형태면 고민하지 말고 명사를 수식하는 형용사를 고른다", "the best seller (가장 잘 팔리는 것) / my best friend (나의 가장 친한 친구)\nThe program has proven to be the most productive collaboration.\n(그 프로그램은 가장 생산적인 협업으로 입증되었다)"],
+          ["2. one of the 최상급", "one of the(소유격) + 최상급 + 복수명사", "'가장 ~한 것들 중 하나'. 빈칸에 복수명사 / 단수명사 / 불가산명사를 고르게 하는 문제로도 출제된다. 정답은 복수명사. the 대신 소유격도 가능", "It is one of the most popular products in the store.\n(그것은 매장에서 가장 인기 있는 제품들 중 하나다)\none of our most reliable suppliers (우리의 가장 믿을 만한 공급업체들 중 하나)"],
+          ["3. 최상급 강조 부사", "by far / quite + the 최상급\n최상급 + yet / so far", "비교급 강조 부사만큼 자주 나오지는 않는다. 알고 있으면 좋은 정도", "Among the various candidates, she is by far the most qualified.\n(다양한 후보자들 중 그녀가 단연 가장 자격을 갖췄다)"]
+        ]},
+        {"type": "table", "headers": ["최상급 강조 부사", "뜻", "예문"], "rows": [
+          ["by far", "단연코", "She is by far the most qualified. (그녀가 단연 가장 적격이다)"],
+          ["quite", "단연, 정말", "The latest technology conference was quite the biggest event of this year.\n(최근의 기술 콘퍼런스는 올해 단연 가장 큰 행사였다)"],
+          ["so far", "지금까지 중에서", "This is the best result so far. (이것이 지금까지 최고의 결과다)"],
+          ["yet", "지금까지 중에서", "This is the best result yet. (이것이 지금까지 중 최고의 결과다)"]
+        ]},
+        {"type": "bullets", "items": [
+          "강조 부사는 빼도 문장이 성립한다(quite 없이 the biggest만 써도 된다). 의미를 강조할 뿐이다.",
+          "has proven to be처럼 to부정사 형태여도 be동사의 2형식 성격은 변하지 않는다. 뒤에 the most + 형용사 + 명사가 보어로 온다.",
+          "정리: 원급 3개(as 형/부 as, as many/much 명사 as, 원급 강조), 비교급 3개(more 형/부 than, the 비교급 예외, 비교급 강조), 최상급 3개(the/소유격 + 최상급 + 명사, one of the 최상급 + 복수명사, 최상급 강조) 총 9개 포인트."
+        ]}
+      ]
+    }
+  ]
+}

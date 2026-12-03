@@ -1,0 +1,290 @@
+{
+  "chapter": "3) 형용사 · 부사",
+  "sections": [
+    {
+      "heading": "형용사·부사 공부법과 선택지 품사 구분",
+      "blocks": [
+        {"type": "bullets", "items": [
+          "형용사·부사는 문법 개념 자체는 쉽다. 생김새를 알아보고 자리(위치)만 알면 끝.",
+          "실제 시험에서는 문법보다 뜻(어휘)을 몰라서 틀리는 경우가 많다. 혼동 어휘, 관용 표현, 짝 표현(콜로케이션) 위주로 단어 암기를 병행할 것.",
+          "문제를 풀 때는 항상 선택지 (A)(B)(C)(D)부터 보고 어느 것이 명사, 동사, 형용사, 부사인지 먼저 가려낸다. 이것이 되어야 문법 공식을 적용할 수 있다.",
+          "토익 선택지에는 없는 단어를 만들어 넣지 않는다. 그래서 선택지끼리 서로 힌트가 된다."
+        ]},
+        {"type": "table", "headers": ["상황", "요령", "예"], "rows": [
+          ["선택지에 -ly로 끝나는 단어가 있다", "그것이 부사 (형용사 + ly = 부사)", "successfully, enthusiastically"],
+          ["형용사 끝말이 눈에 안 보인다", "-ly 부사에서 ly를 뺀 것이 형용사", "enthusiastically → enthusiastic\ncharmingly → charming"],
+          ["-fy로 끝난다", "동사", "notify, simplify"],
+          ["-tion, -ment, -ness 등으로 끝난다", "명사", "participation, enthusiasm(예외적으로 암기)"]
+        ]},
+        {"type": "bullets", "items": [
+          "선택지 예: enthusiasm(명사) / enthusiastically(부사) / enthusiastic(형용사), participation(명사) / participate(동사) / participatory(형용사)",
+          "charming(매력적인)은 형용사 끝말이 아니어서 당황하기 쉬운데, 기출 정답으로 여러 번 나왔으니 외워 둘 것. 예: a charming atmosphere (매력적인 분위기)"
+        ]}
+      ]
+    },
+    {
+      "heading": "형용사 자리: 출제 빈도와 보어 자리 함정",
+      "blocks": [
+        {"type": "table", "headers": ["형용사 자리", "출제 빈도", "예문"], "rows": [
+          ["관사 + 형용사 + 명사\n소유격 + 형용사 + 명사", "1순위. 가장 많이 나오는 형태로, 이것만 알아도 70~80% 해결", "a successful day (성공적인 하루)\nher previous health records (그녀의 이전 건강 기록)"],
+          ["주격 보어 (2형식 동사 뒤)", "2순위", "Health insurance has become expensive. (건강 보험이 비싸졌다.)\nThe user manual was very informative. (사용 설명서가 매우 유익했다.)"],
+          ["목적격 보어 (5형식 동사 + 목적어 뒤)", "2순위", "The HR department found the workshop useful. (인사부는 그 워크숍이 유용하다고 생각했다.)\nThe news made Mr. Tyler happy. (그 소식은 타일러 씨를 행복하게 만들었다.)"]
+        ]},
+        {"type": "bullets", "items": [
+          "뜻을 몰라도 끝말로 푼다. -ful로 끝나면 형용사이므로 successful, -ly는 부사이므로 previously가 아니라 previous.",
+          "health record(건강 기록)는 복합 명사로 따로 외울 것. 명사 덩어리를 수식하는 것도 형용사.",
+          "2형식 동사 암기: be동사(am, is, are, was, were)가 나오면 무조건 2형식. 여기에 become, remain, seem, stay까지 5개만 외우면 충분.",
+          "5형식 동사 암기법: KFC 만들다 = Keep, Find, Consider, Make. 이 4개만 기억해도 충분.",
+          "목적격 보어 자리에는 동사를 쓸 수 없다.",
+          "함정: 보어 자리에는 명사도 올 수 있지만, 명사를 쓰려면 동격 관계가 성립해야 한다. Mr. Tyler = happiness(행복)는 성립하지 않으므로 made Mr. Tyler happy처럼 상태를 나타내는 형용사가 정답. (비교: 서아쌤 = 영어 선생님 은 동격 성립)"
+        ]}
+      ]
+    },
+    {
+      "heading": "뒤에서도 명사를 수식할 수 있는 형용사",
+      "blocks": [
+        {"type": "para", "text": "형용사는 기본적으로 앞에서 뒤의 명사를 수식한다. 단, 아래 3개는 앞에서도 뒤에서도 명사를 수식할 수 있으니 이 3개만 기억하면 된다. (분사의 후치 수식은 분사 파트에서 다룸)"},
+        {"type": "table", "headers": ["형용사", "뜻", "예"], "rows": [
+          ["possible", "가능한", "the best solution possible (가능한 최선의 해결책)"],
+          ["impossible", "불가능한", "an impossible task (불가능한 과제)"],
+          ["available", "이용 가능한", "the rooms available (이용 가능한 방들)\nthe available rooms"]
+        ]}
+      ]
+    },
+    {
+      "heading": "수량 형용사 + 명사의 수 (100% 암기)",
+      "blocks": [
+        {"type": "table", "headers": ["수량 형용사", "뒤에 오는 명사", "예문"], "rows": [
+          ["each, every, another", "단수 명사", "I know every student. (나는 모든 학생을 안다.)\nWe need another chair. (의자가 하나 더 필요하다.)"],
+          ["many, a few, few, a number of, several", "복수 명사", "a few workshops (몇 번의 워크숍)\nseveral proposals (몇몇 제안서)"],
+          ["much, a little, little, less", "불가산 명사", "I had so much trouble. (정말 많은 어려움을 겪었다.)"],
+          ["all, some, most, a lot of", "복수 명사 또는 불가산 명사 (복불)", "all students (모든 학생들)\nall information (모든 정보)"]
+        ]},
+        {"type": "bullets", "items": [
+          "여기는 이해가 아니라 암기. 백지에 단수 / 복수 / 불가산 / 복불 네 칸을 적고 스스로 채워 보는 백지 테스트를 꼭 할 것.",
+          "수량 형용사가 붙으면 관사를 또 쓰지 않는다. every a student (X) → every student (O). 수량 형용사가 관사 역할까지 한다.",
+          "much는 많다는 뜻이라 복수 -s를 붙이고 싶어지지만 뒤에는 불가산 명사. much troubles (X) → much trouble (O)",
+          "every와 all은 둘 다 모든으로 해석되지만 문법이 다르다. every + 단수, all + 복수/불가산. information은 불가산이므로 every information (X) → all information (O). all student (X) → all students (O)",
+          "all, some, most, a lot of는 탁 치면 복불이 나올 정도로 외울 것.",
+          "neither도 뒤에 단수 명사. 예: neither proposal (두 제안서 중 어느 것도 ~아닌)",
+          "해석으로는 다 말이 되어도 수량 형용사 문제는 문법(뒤 명사의 수)으로 푼다. 예: Once the data is collected, Mr. Murphy will consider ------- proposals. 선택지 every / another / neither / several 중 복수 명사 proposals 앞에 올 수 있는 것은 several뿐."
+        ]}
+      ]
+    },
+    {
+      "heading": "a few / few / a little / little 구분",
+      "blocks": [
+        {"type": "table", "headers": ["표현", "뒤 명사", "뜻", "예"], "rows": [
+          ["a few", "복수 명사", "조금 있는 (긍정)", "a few books (책이 조금 있는)"],
+          ["few", "복수 명사", "거의 없는 (부정)", "few books (책이 거의 없는)"],
+          ["a little", "불가산 명사", "조금 있는 (긍정)", "a little furniture (가구가 조금 있는)"],
+          ["little", "불가산 명사", "거의 없는 (부정)", "little furniture (가구가 거의 없는)"]
+        ]},
+        {"type": "bullets", "items": [
+          "앞에 a가 뭐라도 붙어 있으면 긍정(조금 있는), a가 없으면 부정(거의 없는).",
+          "먼저 명사가 가산인지 불가산인지 떠올려야 고를 수 있다. furniture는 불가산, book은 가산.",
+          "예: The success of the project is attributed to a lot of hard work and dedication. (프로젝트의 성공은 많은 노고와 헌신 덕분이다.) hard work는 불가산이므로 복수 명사와 쓰는 a number of, the number of는 탈락. little을 넣으면 노력을 거의 안 했다는 부정적 의미가 되어 탈락."
+        ]}
+      ]
+    },
+    {
+      "heading": "수량 형용사 예외와 a number of / the number of",
+      "blocks": [
+        {"type": "table", "headers": ["표현", "규칙", "예문"], "rows": [
+          ["every + 숫자 + 복수 명사", "every 뒤는 단수가 원칙이지만 중간에 숫자가 들어가면 복수 명사. 뜻은 ~마다. 기출 정답", "every four years (4년마다)"],
+          ["another + 숫자 + 복수 명사", "another 뒤는 단수가 원칙이지만 숫자가 들어가면 복수 명사. 뜻은 ~ 더", "I need another three weeks. (나는 3주가 더 필요하다.)"],
+          ["a number of + 복수 명사 + 복수 동사", "많은. a number of가 a lot of 같은 수량 형용사이고, 뒤의 복수 명사가 주어", "A number of employees are attending the seminar. (많은 직원들이 세미나에 참석하고 있다.)"],
+          ["the number of + 복수 명사 + 단수 동사", "~의 수. 주어는 the number이고 of 이하는 전명구(수식어)", "The number of employees is increasing. (직원 수가 증가하고 있다.)"]
+        ]},
+        {"type": "bullets", "items": [
+          "a number of와 the number of 모두 뒤에는 복수 명사를 쓴다. 달라지는 것은 동사의 수.",
+          "통째로 외워도 되지만, 진짜 주어가 무엇인지 찾아서 그 주어에 수 일치를 시키면 쉽다."
+        ]}
+      ]
+    },
+    {
+      "heading": "혼동하기 쉬운 형용사",
+      "blocks": [
+        {"type": "table", "headers": ["단어 1", "단어 2", "토익 포인트"], "rows": [
+          ["considerable 상당한", "considerate 사려 깊은", "considerable을 더 선호. considerate는 사람의 성격에 쓴다."],
+          ["extensive 광범위한", "expensive 비싼", "철자가 비슷해 헷갈리는 쌍. 뜻으로 구분"],
+          ["favorable 우호적인, 호의적인", "favorite 가장 좋아하는(형용사) / 가장 좋아하는 것(명사)", "둘 다 출제. 예전에는 favorable이 훨씬 많았으나 최근 favorite도 정답.\nfavorable feedback (우호적인 피드백), favorable impression (좋은 인상)"],
+          ["responsible 책임 있는", "responsive 반응하는, 즉각 대응하는", "둘 다 be동사 뒤 가능. 해석보다 전치사로 구분.\nbe responsible for / be responsive to"],
+          ["successful 성공적인", "successive 연속적인", "successive = consecutive.\nthree consecutive days = three successive days (3일 연속)"],
+          ["comparable 비교할 만한, 필적하는", "comparative 비교의, 상대적인", "뜻으로 구분"],
+          ["reliable 믿을 만한", "reliant 의존하는", "be reliant on (~에 의존하다)"]
+        ]},
+        {"type": "bullets", "items": [
+          "favorite 형용사 용법: My favorite color is blue. (내가 가장 좋아하는 색은 파란색이다.)",
+          "favorite 명사 용법: That's my favorite. (저게 내가 제일 좋아하는 거야.) 기출 출제.",
+          "예: The newly appointed manager has considerable work experience. (새로 임명된 매니저는 상당한 업무 경험을 갖고 있다.) 업무 경험이 사려 깊을 수는 없으므로 considerate는 오답.",
+          "예: To obtain reliable data, we need to follow the guidelines strictly. (신뢰할 만한 데이터를 얻으려면 지침을 엄격히 따라야 한다.) 의존적인 데이터는 말이 안 되므로 reliant는 오답.",
+          "이 유형은 한국어로 해석해서 말이 되는지로 정답을 고른다."
+        ]}
+      ]
+    },
+    {
+      "heading": "형용사 어휘 문제 풀이 요령",
+      "blocks": [
+        {"type": "table", "headers": ["단어", "뜻"], "rows": [
+          ["amicable", "우호적인"],
+          ["anonymous", "익명의 (이름·신원을 밝히지 않는, 투표 등에 사용)"],
+          ["ambiguous", "모호한"],
+          ["apparent", "분명한, 명백한"]
+        ]},
+        {"type": "bullets", "items": [
+          "선택지가 전부 다른 단어의 형용사면 어휘 문제. 뜻을 모르면 풀 수 없으므로 단어 암기가 필수.",
+          "예: Because of Mr. Smith's ambiguous communication style, the team's productivity has been negatively affected for a long time. (스미스 씨의 모호한 의사소통 방식 때문에 팀의 생산성이 오랫동안 부정적인 영향을 받아 왔다.)",
+          "풀이: 뒤의 negatively affected(부정적으로 영향받은)와 연결되는 단어를 찾는다. 우호적인, 명백한 의사소통은 부정적 결과와 안 맞고, 익명의 의사소통 방식은 말이 안 된다.",
+          "어휘 문제는 빈칸 주변의 단서(여기서는 negatively affected)와 연결하는 연습을 많이 할 것."
+        ]}
+      ]
+    },
+    {
+      "heading": "부사의 생김새와 -ly로 끝나는 형용사",
+      "blocks": [
+        {"type": "bullets", "items": [
+          "부사 = 형용사 + ly. 선택지에서 -ly로 끝나는 것을 찾으면 부사. 예: successfully, enthusiastically",
+          "반대로 부사에서 ly를 뺀 것이 형용사. successfully → successful, enthusiastically → enthusiastic",
+          "함정: -ly로 끝났지만 부사가 아니라 형용사인 단어가 있다. 토익이 좋아하는 함정이므로 아래 4개는 100% 외울 것. (lovely 같은 단어는 시험에 거의 안 나옴)"
+        ]},
+        {"type": "table", "headers": ["-ly 형용사", "뜻", "예"], "rows": [
+          ["friendly", "친절한, 친화적인", "friendly employees (친절한 직원들)\nuser-friendly interface (사용자 친화적인 인터페이스)"],
+          ["costly", "비싼 (= expensive)", "a costly mistake (값비싼 실수)"],
+          ["timely", "시기적절한, 제시간의", "in a timely manner (시기적절하게, 제때에)"],
+          ["orderly", "질서 정연한", "an orderly line (질서 정연한 줄)\n최근 기출 정답: 뒤의 명사 line을 수식하는 형용사로 출제"]
+        ]}
+      ]
+    },
+    {
+      "heading": "부사 자리 11곳",
+      "blocks": [
+        {"type": "table", "headers": ["번호", "부사 자리", "예문"], "rows": [
+          ["1", "완전한 문장 앞", "Unfortunately, Mr. Po is unavailable today. (유감스럽게도 포 씨는 오늘 시간이 안 된다.)"],
+          ["2", "주어와 동사 사이", "Our CEO recently announced a new plan. (우리 CEO가 최근 새 계획을 발표했다.)"],
+          ["3", "자동사 뒤", "Sales rose sharply. (매출이 급격히 올랐다.)"],
+          ["4", "타동사 + 목적어 덩어리 앞\n(주어와 동사 사이로 봐도 됨)", "The policy significantly affected performance. (그 정책은 실적에 상당한 영향을 주었다.)"],
+          ["5", "타동사 + 목적어 덩어리 뒤", "The policy affected performance significantly."],
+          ["6", "have + 부사 + p.p.", "We have recently acquired the company. (우리는 최근 그 회사를 인수했다.)"],
+          ["7", "be + 부사 + p.p.", "The system is closely monitored. (시스템은 면밀히 감시된다.)"],
+          ["8", "be + 부사 + -ing", "The company is rapidly growing. (그 회사는 빠르게 성장하고 있다.)"],
+          ["9", "be + 부사 + 형용사", "The manual was very informative. (설명서는 매우 유익했다.)"],
+          ["10", "조동사 + 부사 + 동사원형", "I can hardly believe it. (나는 그것을 거의 믿을 수 없다.)"],
+          ["11", "to + 부사 + 동사원형", "to efficiently manage the project (프로젝트를 효율적으로 관리하기 위해)"]
+        ]},
+        {"type": "bullets", "items": [
+          "부사 자리만 알아도 부사 문법은 끝난 것과 같다. 부사의 위치는 매우 자유롭다.",
+          "핵심 주의: 타동사와 목적어 사이에는 부사가 끼어들 수 없다. affected significantly performance (X)",
+          "2번과 4번은 사실상 같은 자리로 봐도 된다. 여기에 관사/소유격 + 부사 + 형용사 + 명사 (관부형명, 소부형명) 어순까지 합쳐 11곳으로 기억.",
+          "관명형명 같은 어순은 없다. 관사와 형용사 사이 빈칸은 부사. 예: Exploring a historically diverse city is beneficial for gaining insight into cultural heritage. (역사적으로 다양한 도시를 탐험하는 것은 문화유산에 대한 통찰을 얻는 데 유익하다.) 선택지 history / histories / historic / historically 중 정답은 historically.",
+          "to와 동사원형 사이에 부사가 들어가는 것을 to부정사의 분리 용법이라 하지만 용어까지 알 필요는 없다."
+        ]}
+      ]
+    },
+    {
+      "heading": "혼동하기 쉬운 부사 (형태가 비슷하고 뜻이 다른 것)",
+      "blocks": [
+        {"type": "table", "headers": ["단어", "품사와 뜻", "예", "토익 포인트"], "rows": [
+          ["hard", "형용사: 딱딱한, 단단한, 어려운\n부사: 열심히", "a hard mattress (딱딱한 매트리스)\nShe works hard. (그녀는 열심히 일한다.)", "형용사와 부사 모두 가능"],
+          ["hardly", "부사: 거의 ~않다", "We hardly know each other. (우리는 서로를 거의 모른다.)\nI can hardly believe it. (거의 믿을 수 없다.)", "자체가 부정이라 not과 같이 쓰지 않는다. 정답으로 자주 출제"],
+          ["high", "형용사: 높은\n부사: 높이", "high mountain, high shelf, high heels\nPrices are expected to rise higher this year. (올해 물가가 더 높이 오를 것으로 예상된다.)", "형용사와 부사 모두 가능"],
+          ["highly", "부사: 매우", "highly recommended (매우 추천되는)\nhighly regarded (높이 평가받는)\nhighly successful / skilled / trained", "토익이 좋아하는 짝 표현. 통째로 암기"],
+          ["close", "형용사: 가까운\n부사: 가까이", "close relatives (가까운 친척)\nDon't come too close. (너무 가까이 오지 마.)", "형용사와 부사 모두 가능"],
+          ["closely", "부사: 면밀하게, 자세히, 밀접하게", "closely monitor (면밀히 감시하다)\nclosely examine / inspect (면밀히 조사하다)\nclosely related (밀접하게 연관된)", "토익이 좋아하는 짝 표현"],
+          ["late", "형용사: 늦은\n부사: 늦게", "late afternoon (늦은 오후)\nHe got up late. (그는 늦게 일어났다.)", "형용사와 부사 모두 가능"],
+          ["lately", "부사: 최근에", "We haven't seen her lately. (최근에 그녀를 못 봤다.)\nWe have been busy lately. (우리는 요즘 바쁘다.)", "현재완료 시제와 어울린다"]
+        ]},
+        {"type": "bullets", "items": [
+          "recently는 현재완료와 과거 시제 모두 가능, lately는 현재완료와 어울린다.",
+          "I can believe it. (믿을 수 있다) 과 I can hardly believe it. (거의 믿을 수 없다) 는 뜻이 정반대."
+        ]}
+      ]
+    },
+    {
+      "heading": "빈도 부사",
+      "blocks": [
+        {"type": "table", "headers": ["빈도", "부사", "뜻"], "rows": [
+          ["100%", "always", "항상"],
+          ["높음", "usually, generally", "보통, 일반적으로"],
+          ["자주", "often, frequently", "자주"],
+          ["가끔", "sometimes, occasionally", "때때로"],
+          ["거의 없음", "hardly, rarely, seldom, scarcely", "거의 ~않다 (부정)"],
+          ["0%", "never", "전혀 ~않다"]
+        ]},
+        {"type": "table", "headers": ["구분", "빈도 부사 위치", "예문"], "rows": [
+          ["be동사", "be동사 뒤", "System breaches are rarely found in our network."],
+          ["조동사", "조동사 뒤", "You can hardly find any stains."],
+          ["일반동사", "일반동사 앞", "Customers seldom need to wait in line."]
+        ]},
+        {"type": "bullets", "items": [
+          "위치 암기: 비조 뒤, 일반 앞 (be동사·조동사 뒤, 일반동사 앞).",
+          "토익 출제 1위는 hardly, 그다음 seldom도 자주 나온다.",
+          "가장 중요한 특징: hardly, rarely, seldom, scarcely는 not이 없는데도 부정으로 해석한다. 최근 시험에서도 정답으로 출제.",
+          "Thanks to the recent cleaning, you can hardly find any stains on the staircase. (최근 청소 덕분에 계단에서 얼룩을 거의 찾을 수 없다.)",
+          "Due to the security measures, system breaches are rarely found in our network. (보안 조치 덕분에 우리 네트워크에서 시스템 침해는 거의 발견되지 않는다.)",
+          "With the online reservation system, customers seldom need to wait in line. (온라인 예약 시스템이 있어 고객들은 줄을 설 필요가 거의 없다.)",
+          "빈도 부사(frequently, occasionally 등)는 현재 시제와 잘 어울린다."
+        ]}
+      ]
+    },
+    {
+      "heading": "숫자를 수식하는 부사",
+      "blocks": [
+        {"type": "para", "text": "빈칸 뒤에 숫자 표현이 있으면 아래 부사가 정답이라고 생각해도 될 정도로 토익이 좋아한다. 숫자 앞에 쓰는 부사로 따로 분류해 암기."},
+        {"type": "table", "headers": ["뜻", "부사", "예"], "rows": [
+          ["대략, 약", "approximately, roughly, around, about", "approximately 300 people (약 300명)"],
+          ["거의", "almost, nearly", "nearly 20% (거의 20%)"],
+          ["~ 이상, ~보다 많은", "over, more than", "over 100 employees (100명이 넘는 직원)"],
+          ["~ 미만, ~보다 적은", "under, less than", "less than 10 minutes (10분 미만)"],
+          ["최대 ~까지", "up to", "up to 50% off (최대 50% 할인)"]
+        ]},
+        {"type": "bullets", "items": [
+          "up to: 세일 포스터에 크게 70%라고 쓰고 작게 up to가 붙어 있는 것을 떠올리면 된다. 최대 70%라는 뜻."
+        ]}
+      ]
+    },
+    {
+      "heading": "명사구를 수식하는 부사",
+      "blocks": [
+        {"type": "bullets", "items": [
+          "부사는 원래 문장 전체, 동사, 형용사, 다른 부사를 수식하고, 명사는 형용사가 수식한다.",
+          "구(phrase)란 두 단어 이상으로 이루어졌지만 주어 + 동사가 없는 덩어리. a warehouse처럼 관사 + 명사로 이루어진 덩어리는 명사 역할을 하는 명사구.",
+          "관사와 명사 사이(a ------- warehouse)는 형용사 자리지만, 관사 앞에서 명사구 전체(------- a warehouse)를 수식하는 것은 정해진 몇몇 부사만 가능하다.",
+          "이 유형을 모르면 틀리는 문제이므로 아래 부사를 외워 둘 것."
+        ]},
+        {"type": "table", "headers": ["부사", "뜻", "예문"], "rows": [
+          ["originally", "원래는", "Originally a warehouse for agricultural products, the building is now used as shared housing. (원래 농산물 창고였던 그 건물은 지금 공유 주택으로 쓰이고 있다.)"],
+          ["formerly", "이전에는", "Formerly a warehouse, the building is now a restaurant. (이전에 창고였던 그 건물은 지금 식당이다.)"],
+          ["mainly", "주로", "The event space, which was mainly a gallery for artists, occasionally hosts community gatherings. (주로 예술가들을 위한 갤러리였던 그 이벤트 공간은 때때로 지역 모임을 개최한다.)"],
+          ["even", "심지어 ~조차", "Even a brief interruption in power can disrupt the manufacturing process. (아주 짧은 전력 중단조차 제조 공정에 지장을 줄 수 있다.)"]
+        ]},
+        {"type": "bullets", "items": [
+          "originally는 원래는 이것이었는데 지금은 이렇게 되었다는 문맥에서 정답으로 매우 자주 나온다.",
+          "a brief interruption처럼 관사 + 형용사 + 명사 세 단어짜리도 명사구. 그 앞의 빈칸은 명사구 수식 부사."
+        ]}
+      ]
+    },
+    {
+      "heading": "부사 문제 풀이 요령",
+      "blocks": [
+        {"type": "table", "headers": ["선택지에 보이는 부사", "바로 떠올릴 것"], "rows": [
+          ["closely", "closely monitor / inspect 등 면밀히, 자세히"],
+          ["roughly, approximately, nearly", "뒤에 숫자가 있는지 확인"],
+          ["hardly, rarely, seldom, scarcely", "거의 ~않다. 부정으로 해석"],
+          ["highly", "highly recommended, highly regarded"],
+          ["shortly, soon", "곧. 미래 시제와 함께 쓰는지 확인"],
+          ["frequently, occasionally 등 빈도 부사", "현재 시제와 잘 어울림"],
+          ["originally, formerly", "빈칸 뒤가 관사 + 명사(명사구)인지 확인"],
+          ["considerably", "상당히"]
+        ]},
+        {"type": "bullets", "items": [
+          "부사 어휘 문제처럼 보여도 시제, 숫자, 명사구, 짝 표현 같은 문법적 단서로 몇 초 만에 풀리는 경우가 많다. 시제와 부사는 밀접하게 연결되어 있다.",
+          "예 1: The online platform is highly recommended for its user-friendly interface and efficient customer service. (그 온라인 플랫폼은 사용자 친화적인 인터페이스와 효율적인 고객 서비스로 매우 추천된다.) 빈칸 뒤 recommended를 보는 순간 highly를 고른다. 여기서 friendly는 interface를 수식하는 형용사.",
+          "예 2: 선택지 shortly / roughly / formerly / considerably, 빈칸 뒤가 a warehouse. 미래 시제가 없으니 shortly 탈락, 숫자가 없으니 roughly 탈락, 관사를 포함한 명사구를 수식할 수 있는 부사가 정답.",
+          "예 3: Although there were a few typos in the brochure, thanks to Matt's excellent presentation skills, the errors were seldom noticed. (안내 책자에 오타가 조금 있었지만, 매트의 훌륭한 발표 능력 덕분에 그 오류들은 거의 눈에 띄지 않았다.) a few는 조금 있는(긍정)이고, although(비록 ~일지라도)가 양보의 접속사이므로 뒤는 거의 안 보였다는 내용이 되어야 한다.",
+          "요령: 선택지에 seldom, hardly, rarely, scarcely 같은 부정 부사가 있으면 그것을 노리고 낸 문제인 경우가 많다. 그것부터 먼저 넣어 해석해 본다."
+        ]}
+      ]
+    }
+  ]
+}

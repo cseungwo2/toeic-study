@@ -1,0 +1,412 @@
+{
+  "chapter": "4) 전치사 · 등위접속사 · 부사절 접속사",
+  "sections": [
+    {
+      "heading": "0. 이 챕터 공부법과 전체 구성",
+      "blocks": [
+        {"type": "bullets", "items": [
+          "전치사·등위접속사·부사절 접속사는 이해보다 암기 파트다. 무엇을 외워야 정답을 고를 수 있는지 포인트 위주로 정리한다.",
+          "전치사는 총 36개: 죽어도 외워야 하는 필수 빈출 20개 + 생소하지만 실제 정답으로 나왔던 16개. 기출 데이터 기반으로 헷갈리는 것끼리 묶어 분류했다.",
+          "필수 20개만 알아도 전치사 준비의 절반 이상이 끝난다.",
+          "한 번에 못 외운다. 강의를 한 번 듣고 배속으로 여러 번 반복하고, A4 한 장에 적어 보는 백지 테스트를 한다.",
+          "전치사 vs 접속사 vs 부사(전접부) 문제는 보기들의 해석이 같은 경우가 많아 해석이 아니라 문법(뒤에 명사인가, 주어+동사인가)으로 풀어야 한다."
+        ]}
+      ]
+    },
+    {
+      "heading": "1. at / on / in (시간·장소)",
+      "blocks": [
+        {"type": "table", "headers": ["전치사", "시간", "장소", "예시"], "rows": [
+          ["at", "구체적인 시각(점을 찍을 수 있는 시점)", "지도에 점을 찍을 수 있는 정확한 지점, 주소(번지)", "at 7 a.m. (오전 7시에)\nat the airport (공항에)\nat the library (도서관에)"],
+          ["on", "날짜(몇 월 며칠), 요일 = 하루(24시간) 개념", "접촉(표면에 붙어 있음). 위, 옆, 거꾸로 상관없음", "on November 21st, on December 25th, on March 15th\non Sunday, on Friday\non the table (탁자 위에), on the wall (벽에), on the ceiling (천장에)"],
+          ["in", "월, 계절, 연도 (on보다 큰 개념)", "행정 구역(도시·국가), 3차원 공간의 안", "in September, in May\nin spring, in winter, in fall\nin 2023\nin Seoul, in New York, in Tokyo\nin the classroom (교실 안에)"]
+        ]},
+        {"type": "bullets", "items": [
+          "크기 순서: at(시각·지점) < on(하루) < in(월·계절·연도). 뒤로 갈수록 개념이 커진다.",
+          "함정: 월만 있으면 in September, 날짜가 붙으면 on September 1st. 몇 월과 몇 월 며칠을 구분한다.",
+          "최빈출 1: at the end of ~ (~의 말에). 최근 Part 5 정답. at the end of this year (올해 말에), at the end of this month (이번 달 말에), at the end of this week (이번 주 말에).",
+          "최빈출 2: on + 날짜. 이 둘이 생각보다 잘 나오고 나머지는 자주 나오진 않지만 구분해 두지 않으면 헷갈린다.",
+          "암기 요령: in + 자기 생일의 달(in April), on + 자기 생일 날짜로 외운다."
+        ]}
+      ]
+    },
+    {
+      "heading": "2. after / before",
+      "blocks": [
+        {"type": "table", "headers": ["전치사", "뜻", "뒤에 오는 것", "예시"], "rows": [
+          ["after", "~ 후에", "기간(시간의 덩어리)과 시점 둘 다 가능", "after two hours (2시간 후에), after 5 weeks (5주 후에)\nafter 7 o'clock (7시 이후), after the event (행사 후에)"],
+          ["before", "~ 전에", "시점", "before 12:30 (12시 30분 전에), before Friday (금요일 전에), before lunch (점심 전에)"]
+        ]},
+        {"type": "bullets", "items": [
+          "기간 = 시간의 덩어리(2 hours, 5 weeks). 시점 = 점을 찍을 수 있는 때(7시, 3시, 그 이벤트).",
+          "쉬워 보이지만 정답으로 정말 자주 나오므로 겸손하게 다시 정리한다.",
+          "after, before는 전치사도 되고 부사절 접속사도 된다."
+        ]}
+      ]
+    },
+    {
+      "heading": "3. until / by (~까지)",
+      "blocks": [
+        {"type": "table", "headers": ["전치사", "핵심 개념", "어울리는 표현", "예시"], "rows": [
+          ["until", "지속성: 그 시점까지 상태가 쭉 계속됨", "be open, be closed, be delayed, stay 등 상태·계속", "The store is open until 9 p.m. (가게는 9시까지 영업한다)\nopen until the end of the month (이달 말까지 영업)\nThe road will be closed until May 2. (5월 2일까지 폐쇄)"],
+          ["by", "일회성: 그 시점까지 한 번만 하면 끝남", "submit, complete, leave a comment 등 완료 동작", "Please submit the form by April 17. (4월 17일까지 제출하세요)\ncomplete the work by April 17 (4월 17일까지 완성)"]
+        ]},
+        {"type": "bullets", "items": [
+          "둘 다 뜻은 ~까지. 구분 기준은 지속성(until)이냐 일회성(by)이냐 하나뿐이다.",
+          "open은 동사(열다)도 되지만 be동사 뒤 주격 보어 자리에서는 형용사(열려 있는). 문이 쭉 열려 있는 상태이므로 until.",
+          "제출·완성·댓글 남기기는 한 번만 하면 되므로 by.",
+          "2023년 내내 until과 by가 번갈아 정답으로 계속 출제되었다.",
+          "by의 추가 포인트: by + -ing (~함으로써). 토익이 매우 좋아하는 관용 표현. by submitting your application form (신청서를 제출함으로써)."
+        ]}
+      ]
+    },
+    {
+      "heading": "4. during / for (~동안)",
+      "blocks": [
+        {"type": "table", "headers": ["전치사", "뒤에 오는 것", "예시"], "rows": [
+          ["during", "특정 기간을 나타내는 명사", "during the seminar (세미나 동안), during the vacation (방학 동안), during the conference (컨퍼런스 동안), during the meeting (회의 동안)"],
+          ["for", "숫자 표현(기간의 길이)", "for a month (한 달 동안), for 2 hours (2시간 동안)"]
+        ]},
+        {"type": "table", "headers": ["for의 다른 출제 포인트", "뜻", "예시"], "rows": [
+          ["arrange for", "~을 준비하다, 마련하다 (기출)", "arrange for a meeting (회의를 마련하다)"],
+          ["account for", "1) ~을 설명하다(= explain)\n2) ~을 차지하다 (기출 정답)", "account for 30 percent of sales (매출의 30퍼센트를 차지하다)"],
+          ["be responsible for", "~에 책임이 있다 (be + 형용사 + 전치사 숙어)", "She is responsible for the project. (그녀가 그 프로젝트 책임자다)"],
+          ["for + 명사", "~을 위해 (기본 뜻 그대로도 정답)", "This is for you. (이건 널 위한 거야)\nfor your safety (당신의 안전을 위해)"]
+        ]},
+        {"type": "bullets", "items": [
+          "during은 출제 포인트가 특정 기간 명사 앞 하나뿐이고, for는 포인트가 많아 정답으로 나올 확률이 조금 더 높다.",
+          "주의: 숫자가 보인다고 무조건 for가 아니다. ~동안이라는 해석이 성립해야 한다. 예) until 9:30 (9시 30분까지)은 동안이 아니다.",
+          "during은 전치사일 뿐 접속사가 아니다. 접속사는 while."
+        ]}
+      ]
+    },
+    {
+      "heading": "5. to / from",
+      "blocks": [
+        {"type": "table", "headers": ["전치사", "개념", "예시"], "rows": [
+          ["to", "방향성: 그쪽으로 감(도착지)", "to the office (사무실로), to the station (역으로), to the second floor (2층으로)"],
+          ["from", "출발지, 출처: ~에서부터", "from various countries (여러 나라에서), from Italy (이탈리아에서)"],
+          ["from A to B", "A에서 B까지", "from 9 to 5 (9시에서 5시까지)\nfrom bad to worse (나쁜 상태에서 더 나쁘게)\nIt takes from 2 to 3 hours. (2~3시간 걸린다)"]
+        ]},
+        {"type": "bullets", "items": [
+          "시간이 걸리다, 소요되다는 동사 take와 함께 take from 2 to 3 hours 형태로 출제된다.",
+          "편지의 To(받는 사람) / From(보내는 사람)으로 방향을 기억한다."
+        ]}
+      ]
+    },
+    {
+      "heading": "6. through / throughout",
+      "blocks": [
+        {"type": "table", "headers": ["전치사", "뜻", "예시"], "rows": [
+          ["through", "1) ~을 관통하여, 통과하여\n2) (수단·매개) ~을 통해", "through the tunnel (터널을 통과해), through the window (창문을 통해)\nthrough e-mail (이메일을 통해)"],
+          ["throughout", "장소 명사: ~ 전체를 통틀어, 도처에\n시간 명사: ~ 내내", "throughout the world (전 세계를 통틀어)\nthroughout the weekend (주말 내내)"]
+        ]},
+        {"type": "bullets", "items": [
+          "through는 시스루(see-through)를 떠올리면 쉽다. 관통해서 보이는 것.",
+          "수단의 through: 이력서, 송장(invoice) 등을 ~을 통해 제출하세요, 보내 주세요 문맥으로 출제. 예) Please submit your résumé through our website. (웹사이트를 통해 이력서를 제출하세요)",
+          "throughout은 뒤에 장소 명사, 시간 명사 모두 가능. 전부 기출."
+        ]}
+      ]
+    },
+    {
+      "heading": "7. within / without",
+      "blocks": [
+        {"type": "table", "headers": ["전치사", "뜻", "빈출 표현"], "rows": [
+          ["within", "~ 이내에 (기간, 범위)", "within the next 2 weeks (다음 2주 이내에)\nwithin walking distance (걸어갈 수 있는 거리 이내에)\nwithin the budget (예산 이내에)"],
+          ["without", "~ 없이 (소유·경험·사용하지 않음)", "without written consent (서면 동의 없이) - 최빈출\nwithout permission (허락 없이)\nwithout official authorization (공식 권한 없이)"]
+        ]},
+        {"type": "bullets", "items": [
+          "within은 기간과 잘 어울린다. 예) 2주 이내에 연락드리겠습니다, 3주 이내에 발표하겠습니다.",
+          "within walking distance, within the budget 두 표현을 특히 기억한다.",
+          "without은 ~ 없이는 주차할 수 없다, 접근할 수 없다 같은 금지 문맥으로 자주 나온다."
+        ]}
+      ]
+    },
+    {
+      "heading": "8. between / among",
+      "blocks": [
+        {"type": "table", "headers": ["전치사", "뜻", "뒤에 오는 것", "예시"], "rows": [
+          ["between", "(둘) 사이에", "복수 명사 또는 A and B", "between Japan and China (일본과 중국 사이에)\nbetween 3 p.m. and 9 p.m. (오후 3시와 9시 사이에)\nbetween two jobs (두 직장 사이에)"],
+          ["among", "1) (셋 이상) ~에 둘러싸인, 사이에\n2) ~ 중의 한 사람, 하나", "복수 명사", "among the trees (나무들에 둘러싸여)\namong the crowd (군중 속에)\nShe is among the award winners. (그녀는 수상자 중 한 명이다)"]
+        ]},
+        {"type": "bullets", "items": [
+          "가장 먼저 떠올릴 것: between도 among도 뒤에 복수 명사가 온다. 빈칸 뒤에 복수 명사가 있는지 확인해서 바로 정답 후보로 두거나 버린다.",
+          "둘 사이는 between, 셋 이상은 among이라는 구분은 그 다음이다.",
+          "함정(기출): among = ~ 중의 하나(one of). 사람이든 사물이든 가능. She is among the award winners. 형태로 나오면 많이 틀린다. 소리 내어 읽고 써 보면서 외운다."
+        ]}
+      ]
+    },
+    {
+      "heading": "9. since (전치사·접속사·부사)",
+      "blocks": [
+        {"type": "table", "headers": ["품사", "뜻", "특징", "예시"], "rows": [
+          ["전치사", "~ 이래로", "뒤에 명사, 동명사. 현재완료와 어울림", "since 1999 (1999년 이래로)\nsince Monday (월요일 이래로)\nsince founding the company (회사를 설립한 이래로)"],
+          ["접속사", "~ 이래로", "since절은 과거 시제, 주절은 현재완료", "I have been doing this work for 10 years since I joined this company. (이 회사에 입사한 이래로 10년 동안 이 일을 해 왔다)\nI have learned a lot since I left school. (학교를 떠난 이래로 많이 배웠다)"],
+          ["접속사", "~이기 때문에 (= because)", "시제 제약 없음", "Since expenses have increased, we decided to cut costs. (비용이 올랐기 때문에 비용을 줄이기로 했다)"],
+          ["부사", "그 이래로", "토익에 거의 안 나옴", "He left in 2020 and has not returned since. (그는 2020년에 떠난 뒤로 돌아오지 않았다)"]
+        ]},
+        {"type": "bullets", "items": [
+          "since는 전치사, 접속사, 부사 다 되지만 부사는 거의 안 나오므로 전치사냐 접속사냐만 보면 된다.",
+          "~ 이래로 뜻일 때는 현재완료 시제와 짝. 과거에 시작해 지금까지 쭉 이어지는 그림.",
+          "~ 때문에 뜻일 때는 시제와 상관없다."
+        ]}
+      ]
+    },
+    {
+      "heading": "10. despite / in spite of (~에도 불구하고)",
+      "blocks": [
+        {"type": "table", "headers": ["전치사", "뜻", "예시"], "rows": [
+          ["despite", "~에도 불구하고", "despite the members' efforts (멤버들의 노고에도 불구하고)\ndespite the bad weather (악천후에도 불구하고)"],
+          ["in spite of", "~에도 불구하고", "in spite of their problems (그들의 문제에도 불구하고)"]
+        ]},
+        {"type": "bullets", "items": [
+          "둘은 완전한 동의어로 서로 바꿔 써도 된다(interchangeable). 둘 다 정답으로 잘 나온다.",
+          "함정: in despite of, despite of 처럼 섞어서 잘못 외우지 말 것. despite는 단독, in spite of는 세 단어.",
+          "둘 다 전치사이므로 뒤에 명사. 주어+동사가 오면 although를 쓴다."
+        ]},
+        {"type": "para", "text": "여기까지가 필수 빈출 전치사 20개: at, on, in, after, before, until, by, during, for, to, from, through, throughout, within, without, between, among, since, despite, in spite of."}
+      ]
+    },
+    {
+      "heading": "11. 생소하지만 정답으로 나온 전치사 16개",
+      "blocks": [
+        {"type": "table", "headers": ["전치사", "뜻", "포인트", "예시"], "rows": [
+          ["underneath", "~ 아래에", "거의 안 나오다가 최근 시험(11월 19일)에 정답으로 출제", "the tunnel underneath the floor (바닥 아래의 터널)"],
+          ["because of", "~ 때문에", "너무 쉬워서 정답으로는 거의 안 냄", "because of the heavy snow (폭설 때문에)"],
+          ["due to", "~ 때문에", "원래 잘 나오던 정답", "due to an unexpected event (예상치 못한 일 때문에)"],
+          ["owing to", "~ 때문에", "2023년에 특히 자주 정답", "owing to the economic crisis (경제 위기 때문에)"],
+          ["on account of", "~ 때문에", "나오면 다 틀림. account를 계좌, 계정으로만 알고 전치사인 줄 모름", "on account of the flood (홍수 때문에)"],
+          ["as", "~로서", "뒤에 신분, 직책 명사. 접속사 as도 있음", "as a doctor (의사로서), as a child (아이로서), as a manager (매니저로서), as a leader (리더로서)"],
+          ["following", "~ 후에", "전치사와 형용사 둘 다 됨. 위치로 구분. 최근 정답", "following the meeting (회의 후에), following the conference (컨퍼런스 후에)"],
+          ["including", "~을 포함하여", "", "including tax (세금을 포함하여)"],
+          ["regarding", "~에 관하여", "about, on, over, regarding, concerning 이 다 같은 뜻", "regarding your inquiry (귀하의 문의에 관하여)"],
+          ["concerning", "~에 관하여", "regarding과 같은 말", "concerning the schedule (일정에 관하여)"],
+          ["notwithstanding", "~에도 불구하고", "전치사와 부사 둘 다 되고 뜻이 같음. 기출", "notwithstanding the delay (지연에도 불구하고)"],
+          ["in case of", "만일 ~의 경우에", "of로 끝나면 전치사, 뒤에 명사", "in case of an accident (사고가 날 경우), in case of fire (화재 시)"],
+          ["in the event of", "만일 ~의 경우에", "of로 끝나면 전치사, 뒤에 명사", "in the event of an earthquake (지진이 날 경우에)"],
+          ["as a result of", "~의 결과로", "", "as a result of salary negotiations (연봉 협상의 결과로)"],
+          ["in light of", "~에 비추어, ~을 고려하여", "기출", "in light of the rapid increase (급격한 증가를 고려하여)"],
+          ["ahead of", "~보다 빨리, 앞서", "", "ahead of schedule (일정보다 빨리), ahead of class (수업보다 일찍)"]
+        ]},
+        {"type": "table", "headers": ["following의 품사", "위치", "예시"], "rows": [
+          ["전치사 (~ 후에)", "following + 관사 + 명사", "following the meeting (회의 후에)"],
+          ["형용사 (다음의)", "관사 + following + 명사", "the following month (다음 달), the following year (다음 해), the following questions (다음 질문들)"]
+        ]},
+        {"type": "table", "headers": ["전치사 (뒤에 명사)", "접속사 (뒤에 주어+동사)", "뜻"], "rows": [
+          ["in case of", "in case (that)", "~의 경우에 (대비하여)"],
+          ["in the event of", "in the event (that)", "~의 경우에"]
+        ]},
+        {"type": "bullets", "items": [
+          "~ 때문에 4종 세트 because of, due to, owing to, on account of 는 100퍼센트 외우고 시험장에 간다.",
+          "following은 해석(~ 후에 / 다음의)으로는 구분이 어려우니 위치로 구분한다.",
+          "요령: 길든 짧든 of로 끝나면 전치사(on account of, in case of, in the event of, as a result of, in light of, ahead of). that으로 끝나면 접속사."
+        ]}
+      ]
+    },
+    {
+      "heading": "12. 등위접속사 (and, but, or, so)",
+      "blocks": [
+        {"type": "table", "headers": ["접속사", "뜻", "연결 대상", "예시"], "rows": [
+          ["and", "그리고", "단어, 구, 절", "These products are affordable and portable. (이 제품들은 가격이 적절하고 휴대하기 쉽다) - 형용사와 형용사"],
+          ["but", "그러나", "단어, 구, 절", "Taking risks is important, but knowing when to give up is also crucial. (위험을 감수하는 것은 중요하지만 언제 포기할지 아는 것도 중요하다) - 동명사와 동명사"],
+          ["or", "또는", "단어, 구, 절", "Please feel free to call or e-mail me if you have any questions. (질문이 있으면 전화하거나 이메일 주세요) - 동사와 동사, 반복되는 to는 생략"],
+          ["so", "그래서", "절과 절만", "I won't be able to attend the meeting, so I would like you to take the minutes. (회의에 참석하지 못하니 당신이 회의록을 작성해 주면 좋겠다)"]
+        ]},
+        {"type": "bullets", "items": [
+          "등위접속사는 대등한 것끼리 연결한다: 단어와 단어, 구와 구, 절과 절.",
+          "단어끼리 연결할 때는 품사를 통일한다(동사-동사, 형용사-형용사, 부사-부사).",
+          "구 = 두 단어 이상이지만 주어·동사가 없는 것. 절 = 주어+동사가 들어 있는 것.",
+          "so는 별표: 절과 절만 연결한다. affordable so portable 처럼 단어끼리는 연결하지 못한다.",
+          "등위접속사는 문장 맨 앞(문두)에 쓸 수 없다. 문두 빈칸에 so 같은 등위접속사 보기가 있으면 바로 소거.",
+          "minutes는 분이 아니라 회의록이라는 뜻으로 쓰인다."
+        ]}
+      ]
+    },
+    {
+      "heading": "13. rather than",
+      "blocks": [
+        {"type": "table", "headers": ["쓰임", "뒤에 오는 형태", "예시"], "rows": [
+          ["등위접속사 (A rather than B: B보다는 A)", "앞과 같은 형태(병렬). 동사면 주어 없이 동사원형", "For exercise, I prefer to walk rather than run. (운동으로 나는 뛰기보다 걷는 것을 선호한다)\nI like coffee rather than tea. (차보다는 커피를 좋아한다)"],
+          ["전치사 (= instead of, ~ 대신에)", "명사, 동명사", "Rather than driving, let's take a walk. (운전하는 대신 걷자)\nI would like to work as a director rather than as an actor. (배우보다는 감독으로 일하고 싶다)"]
+        ]},
+        {"type": "bullets", "items": [
+          "rather는 부사, than은 접속사도 되고 전치사도 된다. 그래서 rather than 덩어리도 접속사, 전치사 둘 다 된다.",
+          "핵심은 병렬 구조: A rather than B 에서 A와 B의 형태를 맞춘다.",
+          "rather than 뒤에는 절(주어+동사)을 쓰지 않고 바로 동사로 시작한다. 앞이 과거 시제여도 뒤는 원형(현재형)을 쓴다. 다만 토익은 여기까지 묻지 않고 병렬만 묻는다.",
+          "전치사 판별법: rather than 자리에 instead of 를 넣어 해석이 되면 전치사로 쓰인 것. 이때 뒤는 명사나 동명사."
+        ]}
+      ]
+    },
+    {
+      "heading": "14. 상관접속사",
+      "blocks": [
+        {"type": "table", "headers": ["상관접속사", "뜻", "주어일 때 동사 수일치"], "rows": [
+          ["both A and B", "A와 B 둘 다", "복수 동사"],
+          ["either A or B", "A 또는 B 둘 중 하나", "B에 맞춤"],
+          ["neither A nor B", "A도 B도 아닌", "B에 맞춤"],
+          ["not only A but (also) B", "A뿐만 아니라 B도", "B에 맞춤"],
+          ["B as well as A", "A뿐만 아니라 B도", "B에 맞춤"],
+          ["not A but B", "A가 아니라 B", "B에 맞춤"]
+        ]},
+        {"type": "bullets", "items": [
+          "출제 포인트 1: 짝 찾기. both를 보여 주고 and를, either를 보여 주고 or를, neither를 보여 주고 nor를 고르게 한다(반대 방향도 출제).",
+          "출제 포인트 2: 주어 자리에 왔을 때 수일치. both A and B만 복수 동사, 나머지는 전부 B에 맞춘다.",
+          "neither A nor B는 둘 다 아니라는 뜻이라 복수 동사와 쓰이기도 하지만 토익은 거기까지 묻지 않으니 B에 맞춘다로 정리한다.",
+          "예) Both the manager and the staff are satisfied. (매니저와 직원 모두 만족한다) / Either the manager or the employees are responsible. (매니저나 직원들 중 한쪽이 책임이 있다)"
+        ]}
+      ]
+    },
+    {
+      "heading": "15. 부사절 접속사의 구조와 전접부 문제 풀이",
+      "blocks": [
+        {"type": "bullets", "items": [
+          "구조 1: 부사절 접속사 + 주어 + 동사 (+ 목적어/보어), 주어 + 동사 (+ 목적어/보어).",
+          "구조 2: 주어 + 동사 (+ 목적어/보어) + 부사절 접속사 + 주어 + 동사. 두 절의 위치는 바꿔도 된다.",
+          "접속사가 붙은 절이 종속절, 나머지가 주절. 부사절 접속사는 완전한 문장(1~5형식) 두 개를 이어 준다.",
+          "풀이 순서: 빈칸 뒤에 주어+동사, 콤마 뒤에 또 주어+동사가 있으면 절과 절을 붙일 접속사가 필요하다. 전치사와 접속부사를 먼저 소거한다.",
+          "문법으로 최대한 소거하고, 더 이상 소거가 안 될 때 마지막 수단으로 해석한다.",
+          "예제: (빈칸) Ms. Kim has limited professional experience, the HR manager decided to hire her. 보기 despite / in spite of / nevertheless / although. despite와 in spite of는 전치사, nevertheless는 접속부사라 탈락. 정답 although. (Ms. Kim은 경력이 많지 않지만 인사 담당자는 그녀를 채용하기로 했다)",
+          "네 보기 모두 ~에도 불구하고 라는 같은 뜻이라 해석으로는 절대 못 푼다. 반드시 문법으로 푼다."
+        ]},
+        {"type": "table", "headers": ["뜻", "전치사 (+ 명사)", "접속사 (+ 주어 + 동사)", "접속부사"], "rows": [
+          ["~에도 불구하고", "despite, in spite of, notwithstanding", "although, though, even though", "nevertheless"],
+          ["~ 때문에", "because of, due to, owing to, on account of", "because, since, as, now that", "-"],
+          ["~ 동안", "during, for", "while", "-"],
+          ["~의 경우에", "in case of, in the event of", "in case (that), in the event (that)", "-"]
+        ]},
+        {"type": "table", "headers": ["전치사와 접속사 둘 다 되는 단어", "전치사일 때", "접속사일 때"], "rows": [
+          ["after", "~ 후에", "~한 후에"],
+          ["before", "~ 전에", "~하기 전에"],
+          ["until", "~까지", "~할 때까지"],
+          ["since", "~ 이래로", "~한 이래로, ~이기 때문에"],
+          ["as", "~로서", "~할 때, ~이기 때문에"]
+        ]}
+      ]
+    },
+    {
+      "heading": "16. 부사절 접속사 종류: 시간",
+      "blocks": [
+        {"type": "table", "headers": ["접속사", "뜻", "비고"], "rows": [
+          ["as soon as", "~하자마자", "as long as(~하는 한)와 혼동 주의"],
+          ["after", "~한 후에", "전치사도 됨"],
+          ["before", "~하기 전에", "전치사도 됨"],
+          ["when", "~할 때", ""],
+          ["as", "~할 때", "전치사(~로서)도 됨"],
+          ["while", "~하는 동안", "during은 전치사"],
+          ["until", "~할 때까지", "전치사도 됨"],
+          ["since", "~한 이래로", "전치사도 됨"]
+        ]},
+        {"type": "bullets", "items": [
+          "예문: When the CEO announced the new initiative, employees quickly adapted. (CEO가 새 계획을 발표했을 때 직원들은 빠르게 적응했다)"
+        ]}
+      ]
+    },
+    {
+      "heading": "17. 부사절 접속사 종류: 조건",
+      "blocks": [
+        {"type": "table", "headers": ["접속사", "뜻", "비고"], "rows": [
+          ["if", "만약 ~라면", ""],
+          ["provided (that) / providing (that)", "만약 ~라면", "that 생략 가능"],
+          ["unless", "~가 아니라면, ~하지 않는 한", ""],
+          ["as long as", "~하는 한", "as soon as(~하자마자)와 구분"],
+          ["in case (that)", "~인 경우에 대비하여", "that 생략 가능. 전치사는 in case of"],
+          ["in the event (that)", "~인 경우에", "that 생략 가능. 전치사는 in the event of"]
+        ]},
+        {"type": "bullets", "items": [
+          "함정: provided that 은 that이 생략될 수 있어 보기에 provided, providing 만 나온다. 동사 문제나 분사(p.p.) 문제로 착각하기 쉬운데 if와 같은 접속사다.",
+          "as soon as possible (가능한 한 빨리)은 기출이 좋아하는 표현.",
+          "예문: As long as employees adhere to company policies, they can enjoy flexible schedules. (직원들이 회사 정책을 준수하는 한 유연한 근무 일정을 누릴 수 있다)",
+          "adhere to = (규칙, 규정을) 준수하다, 지키다."
+        ]}
+      ]
+    },
+    {
+      "heading": "18. 부사절 접속사 종류: 이유",
+      "blocks": [
+        {"type": "table", "headers": ["접속사", "뜻", "비고"], "rows": [
+          ["because", "~이기 때문에", ""],
+          ["since", "~이기 때문에", "~한 이래로 뜻도 있음"],
+          ["as", "~이기 때문에", "~할 때 뜻도 있음. 전치사일 때는 ~로서"],
+          ["now that", "이제 ~이므로, ~이기 때문에", "now와 that을 따로 보지 말고 한 덩어리로"]
+        ]},
+        {"type": "bullets", "items": [
+          "because, since, as, now that 을 노래하듯 반복해서 한 세트로 외운다.",
+          "예문: We will resume the construction now that the budget has been approved. (예산이 승인되었으므로 공사를 재개할 것이다)",
+          "resume(동사, 재개하다)과 résumé(명사, 이력서)는 발음과 뜻이 다르다."
+        ]}
+      ]
+    },
+    {
+      "heading": "19. 부사절 접속사 종류: 양보·대조",
+      "blocks": [
+        {"type": "table", "headers": ["접속사", "뜻", "비고"], "rows": [
+          ["although", "비록 ~이지만, ~에도 불구하고", ""],
+          ["though", "비록 ~이지만", ""],
+          ["even though", "비록 ~이지만", ""],
+          ["even if", "비록 ~일지라도", ""],
+          ["while", "~인 반면에", "~하는 동안 뜻도 있음"],
+          ["whereas", "~인 반면에", ""]
+        ]},
+        {"type": "bullets", "items": [
+          "양보 접속사는 좋은 내용(플러스)과 나쁜 내용(마이너스)이 한 문장에 함께 있을 때 쓴다.",
+          "예문: Although the weather was unfavorable, the team successfully completed the outdoor event. (날씨가 좋지 않았지만 팀은 야외 행사를 성공적으로 마쳤다)"
+        ]}
+      ]
+    },
+    {
+      "heading": "20. 부사절 접속사 종류: 목적·결과",
+      "blocks": [
+        {"type": "table", "headers": ["접속사", "뜻", "특징"], "rows": [
+          ["so that", "~하기 위해서, ~할 수 있도록", "조동사 can, may와 잘 어울림"],
+          ["in order that", "~하기 위해서, ~할 수 있도록", "조동사 can, may와 잘 어울림"],
+          ["so + 형용사/부사 + that", "너무 ~해서 ...하다", "so와 that 사이에 형용사나 부사"]
+        ]},
+        {"type": "table", "headers": ["표현", "뒤에 오는 것", "뜻"], "rows": [
+          ["so that", "주어 + 동사", "~하기 위해서 (접속사)"],
+          ["so as to", "동사원형", "~하기 위해서"],
+          ["as to / as for", "명사", "~에 관해서 (전치사)"],
+          ["regarding", "명사", "~에 관해서 (전치사)"]
+        ]},
+        {"type": "bullets", "items": [
+          "예문: Let's expand our team so that we can handle a higher volume of client requests. (더 많은 고객 요청을 처리할 수 있도록 팀을 확장하자)",
+          "예문: The new software interface is so easy to use that even beginners can use it effortlessly. (새 소프트웨어 인터페이스는 사용하기 너무 쉬워서 초보자도 힘들이지 않고 쓸 수 있다)",
+          "so that 과 so as to 는 해석이 같으므로 뒤가 주어+동사인지 동사원형인지로 구분한다.",
+          "부사절 접속사는 종류가 많지만 출제는 일부에 몰려 있다. 그래도 나머지가 나왔을 때 맞혀야 고득점이므로 단어 외우듯 뜻을 전부 외운다."
+        ]}
+      ]
+    },
+    {
+      "heading": "21. 시간·조건 부사절의 시제",
+      "blocks": [
+        {"type": "bullets", "items": [
+          "규칙: 시간과 조건의 부사절에서는 내용이 미래여도 미래 시제 대신 현재 시제를 쓴다. 주절은 그대로 미래 시제.",
+          "예문(시간): I will share our latest findings at the conference when you call me to the stage. (당신이 저를 무대로 부르면 컨퍼런스에서 최신 조사 결과를 공유하겠습니다) - when you will call (X)",
+          "예문(조건): We will reserve a venue if Mr. Taylor is available for the upcoming meeting. (Taylor 씨가 다가오는 회의에 시간이 되면 장소를 예약하겠습니다) - if Mr. Taylor will be (X)",
+          "이 규칙 하나만 추가로 알면 부사절 접속사는 더 어려울 것이 없다."
+        ]}
+      ]
+    },
+    {
+      "heading": "22. 실전 문제 풀이 요령",
+      "blocks": [
+        {"type": "table", "headers": ["문제", "보기", "정답", "풀이"], "rows": [
+          ["1. 문두 빈칸 + Mr. Arnold (주어) + was (동사) ..., 주어 + 동사", "so / during / while / despite", "while", "so는 등위접속사라 문두 불가. during, despite는 전치사. 뒤에 주어+동사가 있으니 접속사 while"],
+          ["2. (빈칸) expenses have increased dramatically, we decided to implement cost-cutting measures.", "on account of / in case of / since / although", "Since", "절과 절이므로 전치사 둘 소거. 비용이 올라서 비용 절감 조치를 시행 = 인과 관계이므로 since. although라면 뒤에 그럼에도 지사를 더 짓기로 했다 같은 내용이 와야 함"],
+          ["3. Many commuters prefer driving (빈칸) taking a train because of the convenience and flexibility it offers.", "due to / rather than / within / throughout", "rather than", "기차를 타는 것보다 운전을 선호. driving과 taking 동명사 병렬. within은 범위, throughout은 장소·시간 전체라 어색"],
+          ["4. SkyWing Express has announced that the flight to Tokyo will be delayed (빈칸) 9:30.", "by / for / until / during", "until", "9시 30분 동안은 말이 안 되므로 for, during 탈락. 지연 상태가 9시 30분까지 쭉 지속되므로 until"],
+          ["5-1. (빈칸) the health app is expensive, people are willing to pay for that service", "in spite of / although / as long as / if", "Although", "주어+동사이므로 전치사 탈락. 비싸다(부정)와 지불할 의향이 있다(긍정)가 함께 있으므로 양보"],
+          ["5-2. ... (빈칸) its personalized benefits.", "onto / after / because of / in front of", "because of", "뒤에 명사가 있어 전치사 자리. 맞춤형 혜택 때문에. after, in front of는 해석상 어색"],
+          ["6-1. (빈칸) December 27th, the company will launch its first organic soup with a 20% discount.", "at / on / in / from", "On", "몇 월 며칠 = 하루 개념이므로 on. 많이 헷갈려서 기출로 나옴"],
+          ["6-2. ... (빈칸) + 주어 + can + 동사", "regarding / so as to / as to / so that", "so that", "regarding, as to는 전치사, so as to는 뒤에 동사원형. 주어+동사와 조동사 can이 있으므로 so that"]
+        ]},
+        {"type": "bullets", "items": [
+          "보기를 먼저 품사로 분류한다: 전치사인지, 접속사인지, 둘 다 되는지, 등위접속사인지.",
+          "빈칸 뒤가 주어+동사면 전치사를 버리고, 명사면 접속사를 버린다. 그 다음에만 해석한다.",
+          "꿀팁: onto 는 선택지에 나오면 거의 항상 오답이다. 강사는 정답으로 나온 것을 본 적이 없다고 함. onto 는 이동을 나타내는 동사나 upload 와 어울린다. 예) upload photos onto the website (사진을 웹사이트에 업로드하다).",
+          "by와 until, for와 during 이 한 문제에 같이 나오면: by 일회성 / until 지속성, for + 숫자 / during + 특정 기간 명사. 단, 숫자가 보여도 ~동안 해석이 되는지 먼저 확인한다.",
+          "문제 1~6의 영어 문장 일부는 자막이 불완전해 같은 포인트를 보여 주는 문장으로 다듬어 실었다."
+        ]}
+      ]
+    }
+  ]
+}

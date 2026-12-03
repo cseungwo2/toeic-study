@@ -1,0 +1,249 @@
+{
+  "chapter": "6) 접속부사 · 전접부(전치사/접속사/부사) 총정리",
+  "sections": [
+    {
+      "heading": "6차시 위치와 공부 방법",
+      "blocks": [
+        {"type": "bullets", "items": [
+          "토익 문법의 양대 산맥은 명동형부(명사·동사·형용사·부사)와 전접부(전치사·접속사·부사)이다.",
+          "전접부 진도: 전치사 → 등위접속사 → 부사절 접속사 → 명사절 접속사 → 형용사절 접속사(관계대명사) → 접속부사(오늘) → 전접부 총정리(오늘).",
+          "이 차시는 앞 차시 내용과 유기적으로 연결되어 있어서 이것만 보면 이해가 안 된다. 앞 강의(전치사, 각 접속사)를 먼저 보고 와야 한다.",
+          "전접부가 외워도 헷갈리는 이유는 6가지를 한 페이지에 놓고 서로 비교해 본 적이 없기 때문이다. 품사가 무엇이고 서로 무엇이 다른지 지도처럼 머릿속에서 오갈 수 있어야 한다.",
+          "오늘 순서: 접속부사의 위치 → 접속부사의 종류 → 전접부 총정리."
+        ]}
+      ]
+    },
+    {
+      "heading": "접속부사란? 정체와 위치",
+      "blocks": [
+        {"type": "bullets", "items": [
+          "접속부사는 접속사가 아니라 부사다. 호박고구마가 호박이 아니라 고구마인 것처럼 뒤에 있는 말(부사)이 본체다.",
+          "앞 문장(1번)과 뒤 문장(2번)의 내용을 연결해 주지만, 문법적으로는 부사이기 때문에 접속부사라고 부른다.",
+          "주어 동사 앞자리는 부사 자리이고, 그 자리에 접속부사가 들어간다.",
+          "단어 뜻만 외우지 말고 이 단어는 접속부사(부사)라는 품사까지 같이 외워야 한다."
+        ]},
+        {"type": "table", "headers": ["항목", "내용"], "rows": [
+          ["기본 구조", "완전한 문장(1~5형식 무엇이든) + 마침표.  접속부사 + 콤마(,) + 완전한 문장."],
+          ["눈으로 찾는 단서", "빈칸 앞에 마침표, 빈칸 뒤에 콤마가 있으면 접속부사 자리"],
+          ["품사", "부사 (문장과 문장을 문법적으로 이어 붙이지는 못함)"],
+          ["역할", "앞 문장과 뒤 문장의 내용(역접, 결과, 추가 등)을 연결"]
+        ]},
+        {"type": "bullets", "items": [
+          "Ms. Anderson is quite demanding. However, no one performs the job as well as she does. (앤더슨 씨는 꽤 까다롭습니다. 그러나 그 누구도 그녀만큼 일을 잘 수행하지는 못합니다.) demand 요구하다 → demanding 까다로운",
+          "Participation in this workshop is mandatory. Therefore, kindly ensure that you sign up for the session before December 1. (이 워크숍 참여는 의무입니다. 그러므로 12월 1일 전에 꼭 등록해 주시기 바랍니다.)"
+        ]}
+      ]
+    },
+    {
+      "heading": "접속부사의 종류 (암기 목록)",
+      "blocks": [
+        {"type": "table", "headers": ["의미", "접속부사", "뜻"], "rows": [
+          ["역접·대조", "however", "그러나"],
+          ["역접·대조", "on the contrary", "대조적으로, 그와 반대로"],
+          ["역접·대조", "on the other hand", "다른 한편으로"],
+          ["역접·대조", "in contrast / conversely", "정반대로, 대조적으로"],
+          ["양보", "nevertheless / nonetheless", "그럼에도 불구하고"],
+          ["양보", "notwithstanding", "그럼에도 불구하고 (기출 정답. 전치사로도 쓰임)"],
+          ["양보", "even so", "그렇기는 하지만"],
+          ["조건(가정)", "otherwise", "그렇지 않다면"],
+          ["결과", "therefore / thus / hence", "그러므로"],
+          ["결과", "as a result", "결과적으로"],
+          ["결과", "accordingly", "그래서, 그에 따라"],
+          ["결과", "consequently", "그 결과"],
+          ["예시", "for example / for instance", "예를 들어"],
+          ["부연·추가", "besides / in addition / moreover / furthermore", "게다가, 더욱이"]
+        ]},
+        {"type": "bullets", "items": [
+          "Mr. Wills prefers to work independently. On the other hand, his colleague, Mr. Harris, likes to produce output by collaborating with others. (윌스 씨는 혼자 일하는 것을 선호합니다. 다른 한편으로 그의 동료 해리스 씨는 다른 사람들과 협력해서 결과물을 내는 것을 좋아합니다.)",
+          "The marketing team is striving to implement new digital strategies. On the contrary, the sales team prefers traditional methods. (마케팅 팀은 새로운 디지털 전략을 시행하려고 애쓰고 있습니다. 대조적으로 영업팀은 전통적인 방식을 선호합니다.)",
+          "Sales have increased in the last quarter. Furthermore, customer satisfaction scores have reached an all-time high. (지난 분기에 판매가 증가했습니다. 게다가 고객 만족 점수도 사상 최고를 기록했습니다.)",
+          "furthermore, besides, in addition 은 앞이 긍정이면 뒤에도 긍정적인 내용이 추가로 이어진다.",
+          "all-time high = 사상 최고, all-time low = 사상 최저.",
+          "for example 은 앞에 큰 개념이 있고 뒤에 구체적인 예가 나열될 때만 쓴다.",
+          "on the contrary 는 앞뒤 내용이 대조·역접일 때만 쓴다.",
+          "notwithstanding 은 안 나오는 단어가 아니라 실제 기출 정답이었다. 전치사와 접속부사 두 가지로 쓰인다."
+        ]}
+      ]
+    },
+    {
+      "heading": "출제 포인트: Part 6의 꽃, Part 5에도 출제",
+      "blocks": [
+        {"type": "bullets", "items": [
+          "접속부사는 주로 Part 6에서 매우 중요하다. 접속부사 자리를 빈칸으로 두고 직접 고르게 한다.",
+          "Part 6 문장 삽입 문제에서도 보기나 지문에 접속부사가 있으면 결정적인 단서가 된다. Part 6는 문장과 문장 사이의 흐름을 묻기 때문이다.",
+          "2023년 하반기에는 Part 5에서 접속부사 자체가 정답으로 출제된 적도 있다(흔한 경우는 아님). Part 5에서도 정답 또는 오답 보기로 나올 수 있으니 대비해야 한다.",
+          "Part 5에서는 뜻이 같은 전치사, 부사절 접속사, 접속부사를 보기에 섞어 놓고 자리를 구분하게 한다.",
+          "Part 6도 문맥만으로 풀지 말고 문법(자리 구분)을 곁들여 푸는 것이 좋다."
+        ]}
+      ]
+    },
+    {
+      "heading": "풀이 순서와 예제",
+      "blocks": [
+        {"type": "table", "headers": ["순서", "할 일", "판단 기준"], "rows": [
+          ["1", "보기의 품사부터 분류", "전치사 / 부사절 접속사 / 등위접속사 / 접속부사 중 무엇인지"],
+          ["2", "빈칸 앞뒤 구조 확인", "마침표 + 빈칸 + 콤마 + 주어 동사 → 접속부사 자리"],
+          ["3", "자리에 안 맞는 품사 소거", "접속부사 자리면 전치사와 접속사를 먼저 버린다"],
+          ["4", "남은 보기는 해석으로 결정", "앞뒤 문맥이 역접인지, 결과인지, 추가인지, 예시인지"]
+        ]},
+        {"type": "table", "headers": ["빈칸 주변 모양", "들어갈 품사", "예"], "rows": [
+          ["빈칸 + 명사/동명사", "전치사", "despite, in spite of, regarding"],
+          ["빈칸 + 주어 동사, 주어 동사\n주어 동사(,) 빈칸 + 주어 동사", "부사절 접속사", "although, because"],
+          ["주어 동사, 빈칸 + 주어 동사 (절과 절 연결)", "등위접속사", "so, but"],
+          ["문장. 빈칸, 주어 동사", "접속부사", "however, therefore, nevertheless"]
+        ]},
+        {"type": "bullets", "items": [
+          "예제 1) The company faced financial difficulties during the economic downturn. -------, the department has decided to proceed with the project. 보기: despite / although / nevertheless → 정답 nevertheless. 세 개 모두 뜻은 비슷하지만 despite 는 전치사, although 는 부사절 접속사, nevertheless 는 접속부사. 앞에 마침표, 뒤에 콤마 + 주어 동사이므로 부사 자리. (회사는 경기 침체 동안 재정적 어려움에 직면했다. 그럼에도 불구하고 부서는 ~하기로 결정했다.)",
+          "예제 2) The use of the new software has posed various challenges, causing concerns among our employees. -------, the HR manager has decided to offer training sessions to address these concerns. 보기: although / for example / on the contrary / therefore → 정답 therefore. although 만 부사절 접속사이므로 먼저 소거(마침표 + 콤마 구조). 나머지 셋은 접속부사이므로 해석: 앞 내용이 원인, 뒤가 결과. (새 소프트웨어 사용이 여러 어려움을 일으켜 직원들 사이에 우려가 생겼다. 그러므로 인사부장이 교육을 제공하기로 결정했다.)",
+          "예제 3, 함정) The company has invested in renewable technology for more than ten years, ------- it has become a leading player in green energy. 보기: so / therefore / consequently / in addition → 정답 so. 해석만 하면 therefore 도 말이 되지만, 빈칸 앞이 마침표가 아니라 콤마이고 뒤에 콤마도 없다. 절과 절을 이어야 하므로 등위접속사 so. (그 회사는 10년 넘게 투자해 왔고, 그래서 그린 에너지 분야의 선도 기업이 되었다.)",
+          "예제 4, 함정) The vice president implemented some cost-cutting measures, ------- not all employees agreed with them. 보기: regarding / in spite of / although / notwithstanding → 정답 although. 뒤에 주어 동사가 오므로 전치사(regarding, in spite of) 불가. 접속부사라면 빈칸 뒤에 콤마가 있어야 하므로 notwithstanding 도 불가. although 와 notwithstanding 은 해석이 같아서 헷갈린다. (부사장은 비용 절감 조치를 시행했지만, 모든 직원이 동의한 것은 아니었다.)",
+          "regarding = ~에 관하여(전치사), in spite of = despite(전치사).",
+          "습관적으로 앞에서부터 해석만 하면 틀린다. 마침표 + 빈칸 + 콤마를 찾겠다는 생각으로 구조부터 본다.",
+          "접속부사를 배운 날이라고 접속부사가 정답인 것은 아니다. 해석으로 풀리는 문제도 많지만, 고득점을 받고 오답 이유를 정확히 알려면 문법이 반드시 같이 들어가야 한다."
+        ]}
+      ]
+    },
+    {
+      "heading": "Part 6 실전 예제 (역접 however)",
+      "blocks": [
+        {"type": "para", "text": "Dear Mr. Reid, We appreciate your enthusiasm about becoming a part of our global sales team. Your résumé and application forms have impressed us, and we believe you will be a great fit for the role. -------, at this time we do not have any open positions. May we keep your information in our talent pool for future consideration? If you agree, please respond via e-mail within the next 10 days."},
+        {"type": "para", "text": "해석: 리드 씨께, 저희 글로벌 영업팀의 일원이 되고자 하시는 열정에 감사드립니다. 귀하의 이력서와 지원서는 저희에게 깊은 인상을 주었고, 그 역할에 아주 적합하실 것이라고 믿습니다. (그러나) 현재는 공석이 없습니다. 추후 검토를 위해 귀하의 정보를 인재풀에 보관해도 될까요? 동의하신다면 10일 이내에 이메일로 답해 주세요."},
+        {"type": "bullets", "items": [
+          "보기: Moreover(추가 접속부사) / As a result(결과 접속부사) / However(역접 접속부사) / Although(부사절 접속사) → 3 대 1로 나뉜다.",
+          "마침표 + 빈칸 + 콤마 구조이므로 부사절 접속사 Although 를 먼저 버린다.",
+          "빈칸 문제는 뒤 문장까지 읽어야 정답을 고를 수 있다. 앞은 칭찬(너무 좋다), 뒤는 공석 없음 → 역접이므로 However.",
+          "그 결과(As a result), 게다가(Moreover)는 문맥상 어색하다.",
+          "지원자를 칭찬한 뒤 지금은 자리가 없다고 하는 내용의 지문은 생각보다 자주 나온다."
+        ]}
+      ]
+    },
+    {
+      "heading": "전접부 총정리: 6가지 한 장 지도",
+      "blocks": [
+        {"type": "table", "headers": ["종류", "자리·모양", "핵심"], "rows": [
+          ["전치사", "전치사 + 명사 / 동명사", "뒤에 주어 동사 못 옴"],
+          ["등위접속사", "A 접속사 B (병렬 구조)", "and, but, or, so, yet"],
+          ["부사절 접속사", "모양 2개\n접속사 + 주어 동사, 주어 동사\n주어 동사 + 접속사 + 주어 동사", "주절과 종속절의 위치가 바뀌는 두 유형"],
+          ["형용사절 접속사\n(관계대명사)", "모양 3개\n선행사 + 주격 + 동사\n선행사 + 목적격 + 주어 + 타동사(목적어 없음)\n선행사 + 소유격 + 완전한 문장", "앞에 선행사(명사)가 있음"],
+          ["명사절 접속사", "자리 4개\n주어 / 타동사의 목적어 / 전치사의 목적어 / 보어", "that, whether, if"],
+          ["접속부사", "완전한 문장. 접속부사, 완전한 문장.", "부사 역할, 뒤에 콤마"]
+        ]}
+      ]
+    },
+    {
+      "heading": "등위접속사 · 상관접속사 복습",
+      "blocks": [
+        {"type": "table", "headers": ["표현", "뜻", "주의"], "rows": [
+          ["and / but / or / so / yet", "그리고 / 그러나 / 또는 / 그래서 / 그러나", "이 중 so 는 절(주어 동사)만 연결"],
+          ["rather than", "~라기보다는", "등위접속사도 되고 전치사도 됨 (자주 묻는 질문)"],
+          ["both A and B", "A와 B 둘 다", "복수 동사"],
+          ["either A or B", "A 또는 B 둘 중 하나", "B에 수일치"],
+          ["neither A nor B", "A도 B도 아닌", "B에 수일치"],
+          ["not only A but (also) B", "A뿐만 아니라 B도", "also 생략 가능, B에 수일치"],
+          ["B as well as A", "A뿐만 아니라 B도", "B에 수일치"]
+        ]},
+        {"type": "bullets", "items": [
+          "등위접속사 관련 출제 포인트는 위 내용이 거의 전부다."
+        ]}
+      ]
+    },
+    {
+      "heading": "뜻은 같은데 품사가 다른 것: 전치사 vs 접속사 vs 접속부사 대응표",
+      "blocks": [
+        {"type": "table", "headers": ["의미", "전치사 (+명사/동명사)", "접속사 (+주어 동사)", "접속부사 (문장. ___, 문장)"], "rows": [
+          ["이유\n~이기 때문에", "because of\ndue to\nowing to\non account of", "because\nsince\nas\nnow that", "-"],
+          ["양보\n비록 ~일지라도\n그럼에도 불구하고", "despite\nin spite of\nnotwithstanding", "although\nthough\neven though\nwhile / whereas(~인 반면)", "nevertheless\nnonetheless\nnotwithstanding\neven so"],
+          ["~하는 동안", "during\nfor", "while\n(~하는 동안 / ~인 반면, 뜻 2개)", "-"],
+          ["전후", "after\nfollowing\nbefore\nprior to", "after\nbefore", "-"],
+          ["~의 경우에 대비하여", "in case of\nin the event of", "in case (that)\nin the event (that)", "-"],
+          ["목적\n~하기 위해서", "(전치사 아님, to부정사)\nso as to + 동사원형\nin order to + 동사원형", "so that + 주어 동사\nin order that + 주어 동사", "-"],
+          ["결과", "as a result of", "so (등위접속사)", "as a result\ntherefore, thus, hence\naccordingly\nconsequently"],
+          ["역접\n그러나", "-", "but (등위접속사)", "however"]
+        ]},
+        {"type": "bullets", "items": [
+          "of 로 끝나면 전치사(in case of, in the event of), that 으로 끝나면 접속사(in case that, in the event that). 이때 that 은 생략할 수 있다.",
+          "so as to, in order to 는 전치사가 아니라 to부정사 포인트다. to 뒤에 동사원형. 같은 뜻의 so that, in order that 뒤에는 주어 동사.",
+          "as a result of 처럼 of 가 있으면 전치사, of 없이 as a result 만 있으면 접속부사.",
+          "while 은 ~하는 동안과 ~인 반면 두 가지 뜻이 있으니 주의.",
+          "notwithstanding 은 전치사와 접속부사 양쪽에 다 들어간다.",
+          "전치사끼리의 구분(예: in 과 among 의 차이 등)은 전치사 강의 내용으로 각자 정리하고, 여기서는 품사가 헷갈리는 것만 모았다."
+        ]}
+      ]
+    },
+    {
+      "heading": "부사절 접속사 추가 목록: 시간 · 조건",
+      "blocks": [
+        {"type": "table", "headers": ["의미", "부사절 접속사", "뜻"], "rows": [
+          ["시간", "once", "일단 ~하면"],
+          ["시간", "as soon as", "~하자마자"],
+          ["시간", "after / before", "~한 후에 / ~하기 전에"],
+          ["시간", "when / as", "~할 때 / ~할 때, ~하면서"],
+          ["시간", "while", "~하는 동안"],
+          ["시간", "until", "~할 때까지"],
+          ["시간", "since", "~한 이래로"],
+          ["조건", "if", "만약 ~라면"],
+          ["조건", "provided (that) / providing (that)", "~라면, ~라는 조건으로"],
+          ["조건", "assuming (that)", "~라고 가정하면"],
+          ["조건", "unless", "~하지 않는다면"],
+          ["조건", "as long as", "~하는 한"],
+          ["조건", "in case (that) / in the event (that)", "~의 경우에 (대비하여)"]
+        ]},
+        {"type": "bullets", "items": [
+          "after, before, since 는 전치사로도 쓰이므로 뒤에 명사가 오는지 주어 동사가 오는지 확인한다.",
+          "in case (that), in the event (that) 은 전치사 in case of, in the event of 와 비교하라고 조건 목록에 다시 적어 둔 것이다."
+        ]}
+      ]
+    },
+    {
+      "heading": "형용사절 접속사(관계대명사) 복습",
+      "blocks": [
+        {"type": "table", "headers": ["격", "관계대명사", "뒤 구조", "추가 포인트"], "rows": [
+          ["주격", "who / which / that", "동사로 시작 (주어 없는 불완전한 문장)", "동사는 선행사에 수일치\n주격 관계대명사 + be동사는 함께 생략 가능"],
+          ["목적격", "whom / which / that", "주어 + 타동사 (목적어 없는 불완전한 문장)", "혼자 단독으로 생략 가능"],
+          ["소유격", "whose", "무관사 명사로 시작하는 완전한 문장", "whose 뒤 명사에는 관사를 붙이지 않음"]
+        ]},
+        {"type": "bullets", "items": [
+          "who, whom, which, that, whose 와 뒤 구조만 정확히 기억해도 문제를 풀 수 있다.",
+          "삽입절(I think, they believe 등)이 관계대명사 뒤에 끼어 있으면 목적격이 아니라 주격 관계대명사를 쓴다. 예: the candidate who we think is qualified (우리가 생각하기에 자격을 갖춘 지원자)"
+        ]}
+      ]
+    },
+    {
+      "heading": "명사절 접속사 복습: that / whether / if",
+      "blocks": [
+        {"type": "table", "headers": ["접속사", "뜻", "쓸 수 있는 자리", "주의"], "rows": [
+          ["that", "~라는 것", "주어 / 타동사의 목적어 / 보어", "전치사의 목적어 자리 불가\n타동사의 목적어 자리에서는 that 생략 가능"],
+          ["whether", "~인지 아닌지", "주어 / 타동사의 목적어 / 전치사의 목적어 / 보어 (전부 가능)", "or not 은 있어도 되고 없어도 됨\nwhether A or B (둘 중 선택) 최근 기출 정답"],
+          ["if", "~인지 아닌지", "타동사의 목적어만 가능", "if 주어 동사 or not 가능(or not 생략 가능)\nif or not 처럼 바로 붙이는 것은 불가"]
+        ]},
+        {"type": "bullets", "items": [
+          "in that 은 명사절 that 이 전치사 뒤에 온 것이 아니라 부사절 접속사(~라는 점에서)다. 헷갈리지 말 것.",
+          "동격의 that: the fact that(~라는 사실), the news that(~라는 소식), the rumor that(~라는 소문), the truth that, the idea that, the suggestion that.",
+          "whether 관련 표현은 직접 써 봐야 외워진다. 자기가 써야 자기 것이 된다."
+        ]},
+        {"type": "table", "headers": ["구분", "앞", "뒤", "예"], "rows": [
+          ["관계대명사 that", "명사(선행사)", "불완전한 문장", "the report that he wrote (그가 쓴 보고서)"],
+          ["동격의 that", "명사(fact, news, rumor, idea 등)", "완전한 문장", "the fact that he wrote the report (그가 그 보고서를 썼다는 사실)"]
+        ]}
+      ]
+    },
+    {
+      "heading": "마지막 점검: 끝까지 헷갈리는 짝 비교",
+      "blocks": [
+        {"type": "table", "headers": ["헷갈리는 짝", "A", "B", "구분 기준"], "rows": [
+          ["양보", "despite, in spite of (전치사)\nalthough, though (부사절 접속사)", "nevertheless, nonetheless, notwithstanding, even so (접속부사)", "해석은 같다. 뒤가 명사인지, 주어 동사인지, 마침표 + 콤마 구조인지로 구분"],
+          ["결과", "as a result of (전치사)", "as a result, therefore, consequently (접속부사)", "of 유무, 뒤에 명사가 오는지 콤마가 오는지"],
+          ["whether", "명사절: ~인지 아닌지", "부사절: ~이든 아니든 상관없이", "부사절 whether 는 or (not) 을 반드시 붙인다"],
+          ["if", "명사절: ~인지 아닌지 (타동사의 목적어 자리)", "부사절: 만약 ~라면 (조건)", "문장 맨 앞에 대문자 If 로 시작하면 부사절 접속사"],
+          ["that", "관계대명사 that + 불완전한 문장", "동격의 that + 완전한 문장", "둘 다 앞에 명사가 있으므로 뒤 문장의 완전 여부로 구분"],
+          ["그러나", "but (등위접속사)", "however (접속부사)", "절, but 절 / 문장. However, 문장."],
+          ["그래서·그러므로", "so (등위접속사)", "therefore (접속부사)", "절, so 절 / 문장. Therefore, 문장."]
+        ]},
+        {"type": "bullets", "items": [
+          "전접부 문제는 해석이 같은 보기들 사이에서 품사를 정확히 구분하면 끝난다.",
+          "명동형부와 전접부가 끝났고, 남은 범위는 to부정사, 동명사, 분사, 분사구문, 비교 구문이다."
+        ]}
+      ]
+    }
+  ]
+}

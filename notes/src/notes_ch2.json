@@ -1,0 +1,280 @@
+{
+  "chapter": "2) 수일치 · 능동/수동 · 시제",
+  "sections": [
+    {
+      "heading": "동사 파트 개요",
+      "blocks": [
+        {"type": "bullets", "items": [
+          "동사는 문법의 꽃: 동사 문제 자체가 아주 많이 나오는 것은 아니지만, 동사를 알아야 주어·목적어·보어 자리(명사/형용사)를 판단할 수 있어 다른 품사 문제에도 영향을 준다.",
+          "이 챕터에서 정리하는 것: 수(수일치) → 태(능동/수동) → 시제.",
+          "수일치 학습 순서: S 질량 보존의 법칙 → 주어와 동사 사이 거품 걷어내기 → 무조건 동사원형 → 무조건 단수 동사."
+        ]}
+      ]
+    },
+    {
+      "heading": "수일치 기본: S 질량 보존의 법칙",
+      "blocks": [
+        {"type": "para", "text": "수일치 = 단수 주어에는 단수 동사, 복수 주어에는 복수 동사. 단수/복수 용어가 헷갈리면 S가 어디에 붙었는지만 본다. 주어에 s가 있으면 동사에는 s를 쓰지 않고, 주어에 s가 없으면 동사에 s를 쓴다(둘 중 하나에만 s)."},
+        {"type": "table", "headers": ["동사 종류(현재시제)", "단수 주어 a boy (주어에 s 없음)", "복수 주어 boys (주어에 s 있음)"], "rows": [
+          ["be동사", "is", "are"],
+          ["do동사", "does", "do"],
+          ["have동사", "has", "have"],
+          ["일반동사 play", "plays", "play"]
+        ]},
+        {"type": "table", "headers": ["과거시제", "형태", "수일치 필요 여부"], "rows": [
+          ["be동사", "was(단수) / were(복수)", "필요 (법칙 그대로 적용)"],
+          ["do동사", "did", "불필요 (주어 무관)"],
+          ["have동사", "had", "불필요 (주어 무관)"],
+          ["일반동사", "동사 + ed", "불필요 (주어 무관)"]
+        ]},
+        {"type": "bullets", "items": [
+          "S 질량 보존의 법칙은 현재시제일 때만 적용된다. 과거시제는 be동사(was/were)만 신경 쓰면 된다.",
+          "단수냐 복수냐로 고민하지 말고, 주어 자리에 s가 있는지 없는지를 기준으로 잡고 푼다.",
+          "예: She plays. / He plays. (3인칭 단수 주어 → 동사에 s)"
+        ]}
+      ]
+    },
+    {
+      "heading": "주어와 동사 사이의 거품 4가지",
+      "blocks": [
+        {"type": "para", "text": "주어와 동사 사이에 수식어(거품)가 끼어들면 진짜 주어를 놓치기 쉽다. 거품을 걷어내고 실제 주어에 수일치시킨다. 대부분 진짜 주어는 맨 앞에 있다."},
+        {"type": "table", "headers": ["거품 종류", "알아보는 법", "예문 (괄호가 거품)", "정답 포인트"], "rows": [
+          ["1. 부사", "주로 -ly로 끝남", "He (usually) arrives at the office early.\n그는 보통 사무실에 일찍 도착한다.", "주어 He = 3인칭 단수 → arrives"],
+          ["2. 전치사구", "전치사 + 명사", "The managers (in the office) analyze the data.\n사무실의 관리자들이 데이터를 분석한다.", "office가 아니라 managers가 주어 → analyze"],
+          ["2. 전치사구", "전치사 + 명사", "The students (in the laboratory) have a lot of work.\n실험실의 학생들은 할 일이 많다.", "laboratory가 아니라 students가 주어 → have"],
+          ["3. 분사구 (p.p.)", "명사 뒤 p.p. + 전치사구/부사", "The seminar (held last month) was successful.\n지난달에 개최된 세미나는 성공적이었다.", "month가 아니라 seminar가 주어 → 단수 동사"],
+          ["3. 분사구 (-ing)", "명사 뒤 -ing + 목적어", "The participants (attending the job fair) were given brochures.\n취업 박람회에 참석하는 참가자들은 안내 책자를 받았다.", "fair가 아니라 participants가 주어 → were"],
+          ["4. 관계절", "who/which/that + 동사 ...", "The skills (that are required for the position) include communication.\n그 직책에 요구되는 기술에는 의사소통이 포함된다.", "주어 skills → s 없는 동사"],
+          ["4. 관계절", "who/which/that + 동사 ...", "The newly hired CEO, (who has managed several firms), has a clear vision.\n새로 고용된 CEO는 여러 회사를 경영해 왔으며 뚜렷한 비전이 있다.", "주어 CEO → s 있는 동사(has)"]
+        ]},
+        {"type": "bullets", "items": [
+          "전치사구부터 어려워진다: 빈칸 바로 앞 명사(전치사의 목적어)를 주어로 착각하지 말 것. 그래서 문장 구조 분석이 중요하다.",
+          "주어 뒤에 동사 + ed 형태가 나오면 두 가지 가능성: (1) 과거 동사 (2) p.p. 분사구.",
+          "과거 동사라면: 토익은 3형식 타동사가 대부분이므로 뒤에 명사 목적어가 있다.",
+          "p.p. 분사구라면: 뒤에 전치사구 같은 수식어가 오고, 본동사가 뒤에 따로 있다. 분사구는 뒤에서 앞의 주어를 수식한다.",
+          "고유명사 함정: 회사명·그룹명처럼 대문자로 시작하는 고유명사는 s로 끝나도 단수 취급. 예: Corner Industries regularly updates its website. (서태지와 아이들, 장기하와 얼굴들처럼 이름에 복수가 있어도 그룹 하나)"
+        ]},
+        {"type": "table", "headers": ["주격 관계대명사 수일치", "뒤에 오는 동사", "이유"], "rows": [
+          ["those who", "복수 동사", "선행사 those가 여러 명"],
+          ["anyone who", "단수 동사", "선행사 anyone(one)이 단수"]
+        ]},
+        {"type": "bullets", "items": [
+          "주격 관계대명사 뒤의 동사는 앞에 있는 선행사에 수일치시킨다. 이해해서 외워도 되고 those who 복수, anyone who 단수로 그냥 외워도 된다."
+        ]}
+      ]
+    },
+    {
+      "heading": "무조건 동사원형을 쓰는 자리",
+      "blocks": [
+        {"type": "table", "headers": ["자리", "규칙", "예문"], "rows": [
+          ["조동사 뒤", "will, can, may, must, should 등 + 동사원형", "The store will be closed tomorrow.\n그 가게는 내일 문을 닫을 것이다."],
+          ["Please 뒤 (명령문)", "Please + 동사원형", "Please confirm your reservation.\n예약을 확인해 주세요.\nPlease review the attached file.\n첨부 파일을 검토해 주세요."]
+        ]},
+        {"type": "bullets", "items": [
+          "쉬운데 잊을 만하면 계속 나오는 거저 주는 문제. 틀리면 감점이 크니 절대 틀리지 말 것.",
+          "be동사의 동사원형은 be. will 뒤에 is/are/was가 아니라 be를 고른다.",
+          "Please 뒤 보기에 confirms, confirmed, confirming 등이 섞여 있어도 아무것도 안 붙은 원형만 고르면 된다."
+        ]}
+      ]
+    },
+    {
+      "heading": "무조건 단수 동사를 쓰는 주어",
+      "blocks": [
+        {"type": "para", "text": "암기 구호: 단수 · 불가산 · to부정사 · 동명사 · that절 (이것이 주어면 무조건 단수 동사). 대문자 고유명사도 단수 취급."},
+        {"type": "table", "headers": ["주어 종류", "설명", "예문"], "rows": [
+          ["단수 명사", "당연히 단수 동사", "The manager has a meeting.\n그 관리자는 회의가 있다."],
+          ["고유명사", "대문자로 시작, s로 끝나도 단수", "Corner Industries updates its policy every year.\nCorner Industries는 매년 정책을 갱신한다."],
+          ["불가산 명사", "information, luggage, money, stationery 등 셀 수 없는 명사", "The information is useful.\n그 정보는 유용하다."],
+          ["to부정사구", "끝 단어가 복수 명사여도 단수", "To follow the company policies is essential.\n회사 정책을 따르는 것은 필수적이다."],
+          ["동명사구", "끝 단어가 복수 명사여도 단수 (행위 하나로 봄)", "Sharing regular updates enhances teamwork.\n정기적인 소식을 공유하는 것은 팀워크를 높인다."],
+          ["that절 (명사절)", "절 전체가 주어 하나", "That the company's profits exceeded expectations was surprising.\n회사의 수익이 기대치를 넘었다는 것은 놀라웠다."]
+        ]},
+        {"type": "bullets", "items": [
+          "함정: 빈칸 바로 앞 단어가 policies, updates, expectations처럼 복수여도 속지 말 것. 주어가 to부정사/동명사/that으로 시작했으면 무조건 단수 동사.",
+          "영어는 to부정사 주어를 머리가 크다고 해서 좋아하지 않는다. 가주어 it을 써서 It is essential to follow the company policies. 로 바꾸는 것을 선호하지만 규칙은 알아 둘 것.",
+          "수일치 총정리: (1) S 질량 보존의 법칙 (2) 거품 걷어내기: 부사, 전치사구, 분사구, 관계절 (3) 조동사·Please 뒤 동사원형 (4) 단수·불가산·to부정사·동명사·that절 주어는 단수 동사."
+        ]}
+      ]
+    },
+    {
+      "heading": "태: 능동/수동 형태 알아보는 법",
+      "blocks": [
+        {"type": "para", "text": "수동태 문제에 약한 이유는 동사 덩어리를 보는 법을 모르기 때문이다. 시제는 동사를 앞에서부터, 태는 동사의 끝에서부터 본다. 맨 끝이 p.p.이고 그 바로 앞에 be동사가 있으면 수동, 아니면 전부 능동. 시제는 12개지만 태는 능동/수동 2개뿐이다."},
+        {"type": "table", "headers": ["동사 형태", "시제 (앞에서부터)", "태 (끝에서부터)"], "rows": [
+          ["was watching", "과거진행", "능동 (끝이 p.p. 아님)"],
+          ["are being watered", "현재진행", "수동 (p.p. 앞에 being)"],
+          ["have been discussed", "현재완료", "수동 (p.p. 앞에 been)"],
+          ["will have been discussed", "미래완료", "수동 (p.p. 앞에 been)"],
+          ["will have been discussing", "미래완료(진행)", "능동 (be동사는 있지만 끝이 -ing)"]
+        ]},
+        {"type": "table", "headers": ["수동태의 be동사 모양", "예"], "rows": [
+          ["is / are / was / were + p.p.", "is sent, were shown"],
+          ["been + p.p.", "has been sent, will have been sent"],
+          ["being + p.p.", "is being sent"],
+          ["be + p.p. (조동사 뒤)", "must be submitted, will be reviewed"]
+        ]},
+        {"type": "bullets", "items": [
+          "be동사가 is/was/are든 been이든 being이든 상관없다. 무조건 p.p. 앞에 be 가 있는지만 본다.",
+          "보기 A~D에서 어느 것이 수동인지 바로 구분하지 못하면 이미 틀린 것. 이 구분이 수동태에서 가장 중요하다."
+        ]}
+      ]
+    },
+    {
+      "heading": "3형식 수동태와 해석 확인",
+      "blocks": [
+        {"type": "table", "headers": ["구분", "문장", "뜻"], "rows": [
+          ["능동 (주어 + 동사 + 목적어)", "Wesley Hayden sent a confirmation email.", "웨슬리 헤이든이 확인 이메일을 보냈다."],
+          ["수동 (목적어 → 주어, be p.p., by + 행위자)", "A confirmation email was sent by Wesley Hayden.", "확인 이메일이 웨슬리 헤이든에 의해 보내졌다."]
+        ]},
+        {"type": "bullets", "items": [
+          "수동태 = 목적어를 주어 자리로 보내고, 동사를 be p.p.로 바꾸는 것. 원래 주어는 by + 명사로 뒤에 온다.",
+          "be동사는 원래 시제(sent = 과거)와 새 주어의 수(a confirmation email = 단수)를 모두 맞춘다 → was.",
+          "3형식 수동태는 목적어가 주어로 빠져나갔으므로 be p.p. 뒤에 명사 목적어가 없고 전치사구/부사만 남는다. 그래서 뒤에 목적어 없으면 수동 이라는 요령이 생겼다.",
+          "토익 수동태 문제는 대부분 3형식이라 이 요령만으로도 웬만한 문제는 풀린다. 하지만 만점을 위해서는 반드시 해석으로 확인한다: 확인 이메일이 보냈다(X) → 보내졌다(O).",
+          "문제 예: Applications must be submitted by tomorrow. (지원서는 내일까지 제출되어야 한다.) 뒤에 목적어가 없고, 지원서는 스스로 제출하는 것이 아니라 제출되는 것 → 수동."
+        ]}
+      ]
+    },
+    {
+      "heading": "by 대신 다른 전치사를 쓰는 수동태 (암기)",
+      "blocks": [
+        {"type": "para", "text": "전치사 순서로 외우기: at - with - with - with - in - in - for - as - on - in"},
+        {"type": "table", "headers": ["표현", "전치사", "뜻"], "rows": [
+          ["be surprised at", "at", "~에 놀라다"],
+          ["be satisfied with", "with", "~에 만족하다"],
+          ["be filled with", "with", "~로 가득 차다"],
+          ["be equipped with", "with", "~을 갖추고 있다"],
+          ["be involved in", "in", "~에 관여하다, 참여하다 (단어 involved 안에 in이 들어 있다)"],
+          ["be interested in", "in", "~에 관심이 있다 (단어 interested 안에 in이 들어 있다)"],
+          ["be known for", "for", "~로(때문에) 유명하다: 유명한 이유\n예: BTS is known for its great music."],
+          ["be known as", "as", "~로서 알려져 있다: 신분·자격\n예: BTS is known as a singer group."],
+          ["be based on", "on", "~에 기초하다, 근거하다"],
+          ["be based in", "in", "~에 기반(본사)을 두다: 뒤에 지역명\n예: be based in New York"]
+        ]}
+      ]
+    },
+    {
+      "heading": "4형식 수동태: 수동태 뒤에도 명사가 올 수 있다",
+      "blocks": [
+        {"type": "table", "headers": ["구분", "문장", "포인트"], "rows": [
+          ["능동 (4형식)", "Ms. Brown showed her coworkers the new marketing strategy.\n브라운 씨는 동료들에게 새 마케팅 전략을 보여 주었다.", "her coworkers = 간접목적어\nthe new marketing strategy = 직접목적어"],
+          ["수동 1 (간접목적어가 주어)", "Her coworkers were shown the new marketing strategy.\n동료들은 새 마케팅 전략을 보게 되었다(보여졌다).", "직접목적어는 그대로 내려온다 → be p.p. 뒤에 명사가 남는다"],
+          ["수동 2 (직접목적어가 주어)", "The new marketing strategy was shown to her coworkers.\n새 마케팅 전략이 동료들에게 보여졌다.", "간접목적어는 전치사(to)를 받아서 내려온다 → 뒤에 전치사구"]
+        ]},
+        {"type": "bullets", "items": [
+          "4형식은 목적어가 2개라서 수동태가 2가지 나온다.",
+          "간접목적어가 주어로 간 수동태는 be p.p. 뒤에 명사(직접목적어)가 버젓이 남는다. 따라서 뒤에 명사가 있냐 없냐만으로 수동태 문제를 풀면 안 된다 (4형식과 5형식 때문).",
+          "수동태 문제의 궁극적 풀이법은 하나: 주어와 동사의 관계를 해석한다. 주어가 ~하다 면 능동, 주어가 ~되다/받다 면 수동.",
+          "문제 예: Our hotel guests are offered a complimentary breakfast. (우리 호텔 투숙객은 무료 조식을 제공받는다.) 뒤에 명사가 있어 문법적으로는 능동도 가능해 보이지만, 손님이 조식을 제공하는 것이 아니라 받는 것이므로 수동이 정답."
+        ]}
+      ]
+    },
+    {
+      "heading": "5형식 수동태",
+      "blocks": [
+        {"type": "table", "headers": ["구분", "문장", "포인트"], "rows": [
+          ["능동 (주어 + 동사 + 목적어 + 목적격 보어)", "The board of directors named Mr. Kim the HR manager.\n이사회는 김 씨를 인사부장으로 임명했다.", "목적어 = Mr. Kim\n목적격 보어 = the HR manager"],
+          ["수동", "Mr. Kim was named the HR manager.\n김 씨는 인사부장으로 임명되었다.", "목적격 보어는 그대로 내려온다 → be p.p. 뒤에 명사가 남는다"]
+        ]},
+        {"type": "bullets", "items": [
+          "5형식은 목적어가 하나뿐이므로 수동태도 하나만 나온다. 목적격 보어를 주어로 빼면 안 된다.",
+          "목적격 보어(명사, 형용사, to부정사)는 be p.p. 뒤에 그대로 남는다. 따라서 be p.p. 뒤에 명사처럼 생긴 것이 있어도 수동태일 수 있다.",
+          "문제 예: Thanks to his outstanding achievements, Mr. Smith was appointed chairman by the shareholders. (뛰어난 성과 덕분에 스미스 씨는 주주들에 의해 의장으로 임명되었다.)",
+          "보기 분석: appointed(과거, 능동) / was appointing(과거진행, 능동) / was appointed(수동) / will be appointing(미래진행, 능동). 본인이 임명하는 것이 아니라 주주들에 의해 임명되는 것 → was appointed."
+        ]}
+      ]
+    },
+    {
+      "heading": "목적격 보어로 to부정사를 쓰는 동사의 수동태 (암기)",
+      "blocks": [
+        {"type": "para", "text": "능동: 동사 + 목적어 + to부정사 → 수동: be p.p. + to부정사 (to부정사는 그대로 내려온다). 외워 두면 빈칸 앞뒤(be ___ to do)만 보고 1초 만에 p.p.를 고를 수 있다. 실제 시험에 이 형태가 매우 자주 나온다."},
+        {"type": "table", "headers": ["능동 (동사 + 목적어 + to do)", "수동 (be p.p. + to do)", "뜻"], "rows": [
+          ["ask 목적어 to do", "be asked to do", "~하도록 요청받다"],
+          ["advise 목적어 to do", "be advised to do", "~하도록 권고받다"],
+          ["allow 목적어 to do", "be allowed to do", "~하도록 허용되다"],
+          ["permit 목적어 to do", "be permitted to do", "~하도록 허가받다"],
+          ["encourage 목적어 to do", "be encouraged to do", "~하도록 권장받다"],
+          ["require 목적어 to do", "be required to do", "~하도록 요구되다"],
+          ["expect 목적어 to do", "be expected to do", "~할 것으로 예상되다"]
+        ]},
+        {"type": "bullets", "items": [
+          "여러 번 소리 내어 읽으며 외울 것."
+        ]}
+      ]
+    },
+    {
+      "heading": "시제 개요: 토익은 단서 싸움",
+      "blocks": [
+        {"type": "table", "headers": ["", "현재", "과거", "미래"], "rows": [
+          ["단순", "현재", "과거", "미래"],
+          ["진행", "현재진행", "과거진행", "미래진행"],
+          ["완료", "현재완료", "과거완료", "미래완료"],
+          ["완료진행", "현재완료진행", "과거완료진행", "미래완료진행"]
+        ]},
+        {"type": "bullets", "items": [
+          "영어의 시제는 12개지만 토익은 진행 시제를 거의 묻지 않는다(묻는다면 현재진행 정도). 단순 시제와 완료 시제만 공부해도 충분하다.",
+          "요즘은 시제만 단독으로 묻는 문제는 거의 나오지 않는다(수·태와 함께 묻는다).",
+          "토익 시제는 단서 싸움: 문장에 tomorrow가 보이면 미래, yesterday가 보이면 과거. 단서 표현만 알면 끝.",
+          "시제 단서는 주로 문장 끝부분에 있다. 시제 문제는 문장 끝까지 확인한다.",
+          "출제 빈도: 현재보다 현재완료가 압도적으로 많이 나온다. 미래완료는 거의 안 나온다."
+        ]}
+      ]
+    },
+    {
+      "heading": "시제별 단서 표현 (암기)",
+      "blocks": [
+        {"type": "table", "headers": ["시제", "형태", "단서 표현", "예문"], "rows": [
+          ["현재", "동사원형 / 동사 + (e)s", "every ~, always, usually, generally, frequently, sometimes\n(반복·빈번한 느낌)", "Passengers always need to fasten their seat belts.\n승객은 항상 안전벨트를 매야 한다.\nThe mayor organizes a meeting every month.\n시장은 매달 회의를 연다."],
+          ["현재완료", "have/has p.p.", "since + 과거 시점\nfor/over/in the last(past) + 기간\nlately, recently", "Mr. Kim has worked here for the last five years.\n김 씨는 지난 5년 동안 여기서 일해 왔다.\nOur business partners have recently communicated with us.\n협력사들이 최근 우리와 연락을 주고받았다."],
+          ["과거", "동사 + ed / 불규칙 과거형", "last week/month/year, ~ ago, yesterday, recently", "We went to New York for a business conference last week.\n우리는 지난주에 비즈니스 회의 때문에 뉴욕에 갔다.\nJames bought a new laptop recently.\n제임스는 최근에 새 노트북을 샀다."],
+          ["과거완료", "had p.p.", "After + 주어 + had p.p., 주어 + 과거\nBefore + 주어 + 과거, 주어 + had p.p.", "After she had finished her work, she went for a walk.\n그녀는 일을 끝낸 후 산책하러 갔다.\nBefore the concert started, the musicians had practiced for hours.\n콘서트가 시작하기 전에 연주자들은 몇 시간 동안 연습했다."],
+          ["미래", "will + 동사원형", "next ~, tomorrow, soon, shortly(곧)", "The meeting will begin shortly.\n회의가 곧 시작될 것이다.\nWe will visit the factory tomorrow.\n우리는 내일 공장을 방문할 것이다."],
+          ["미래완료", "will have p.p.", "by + 미래 시점 (by next month 등) + 기간(for ~)\nby the time + 주어 + 현재 동사", "Ms. Harper will have worked for 10 years as a manager by next year.\n하퍼 씨는 내년이면 매니저로 일한 지 10년이 된다.\nBy the time Mr. Smith finishes his degree, he will have prepared his first business for three years.\n스미스 씨가 학위를 마칠 때쯤이면 그는 첫 사업을 3년 동안 준비한 셈이 된다."]
+        ]},
+        {"type": "bullets", "items": [
+          "since는 현재완료의 대표 얼굴: 로고의 since 1999 처럼 과거부터 지금까지 쭉 이어진다는 뜻. 보이면 현재완료.",
+          "for the last three years = over the last ~ = over the past ~ = in the last ~ = in the past ~ : 모두 같은 표현(지난 ~동안)으로 현재완료 단서. the last 없이 for five years만 있어도 된다.",
+          "recently는 현재완료와 과거 둘 다 가능. 최근까지 쭉 이어지면 현재완료, 최근에 하고 끝난 일이면 과거. (예전에 가끔 출제된 헷갈리는 포인트)",
+          "recently는 have와 p.p. 사이에 끼어들 수 있다: have recently communicated.",
+          "과거완료(대과거): 과거의 기준 시점보다 더 이전에 일어난 일. 공식을 외우기보다 시간선 그림을 그려서 어느 일이 먼저인지 보면 바로 이해된다. 먼저 일어난 일이 had p.p.",
+          "Before the concert started: 콘서트 시작(과거)보다 더 이전부터 연습 → had practiced. After she had finished: 산책(과거)보다 일을 끝낸 것이 먼저 → had finished.",
+          "미래 단서만 있으면 will + 동사원형, 미래 단서에 기간이 같이 있으면 will have p.p. 기간(시간의 덩어리)이 있으면 완료 개념이 생긴다 (since 1999, for three weeks도 같은 원리).",
+          "by the time(~할 때쯤, when과 비슷) 뒤에는 미래 내용이어도 주어 + 현재 동사를 쓴다. 시간·조건의 부사절에서는 미래 시제 대신 현재 시제를 쓰는 규칙이 적용된 것 (자세한 이유는 부사절 접속사 파트에서 설명)."
+        ]}
+      ]
+    },
+    {
+      "heading": "동사 문제 풀이 순서: 자리 → 가짜 → 수 → 태 → 시제",
+      "blocks": [
+        {"type": "table", "headers": ["순서", "확인할 것", "요령"], "rows": [
+          ["1. 자리", "빈칸이 동사가 들어갈 자리인가", "주어 뒤 거품(전치사구 등)을 걷어내고 문장에 동사가 있는지 확인"],
+          ["2. 가짜", "가짜 동사(준동사) 소거", "to + 동사, 동사 + ing 단독 형태는 동사가 될 수 없으므로 버린다"],
+          ["3. 수", "수일치", "S 질량 보존의 법칙. 조동사가 있거나 과거 일반동사면 수일치 대상이 아님"],
+          ["4. 태", "능동/수동", "보기의 끝에서부터 be + p.p.인지 확인, 주어와 동사 관계를 해석(하다/되다)"],
+          ["5. 시제", "시제 단서", "문장 끝부분의 단서 표현 확인"]
+        ]},
+        {"type": "bullets", "items": [
+          "깔때기처럼 한 단계씩 보기를 지워 나간다. 태에서 수동이 정답이고 수동 보기가 하나뿐이면 거기서 끝, 여러 개 남으면 시제까지 간다.",
+          "시제는 앞에서부터, 태는 뒤에서부터 보는 시선 처리를 훈련할 것."
+        ]}
+      ]
+    },
+    {
+      "heading": "적용 연습 문제 풀이",
+      "blocks": [
+        {"type": "table", "headers": ["문제 (핵심 부분)", "풀이 과정", "정답 포인트"], "rows": [
+          ["1. Renewable energy sources ___ ...\n재생 에너지원은 ...", "동사 자리 확인 → -ing, to 붙은 가짜 동사 소거 → 주어 sources에 s가 있음", "수일치: s 없는 복수 동사가 정답"],
+          ["2. The revised policies ___ next month to boost productivity throughout our department.\n개정된 정책은 부서 전체의 생산성을 높이기 위해 다음 달에 시행될 것이다.", "가짜 동사 없음 → 보기에 조동사가 있어 수일치 문제 아님 → 태: 뒤에 명사 목적어 없음(시간 부사 + to부정사 부사적 용법), 정책은 스스로 시행하는 것이 아니라 시행되는 것", "수동태 보기가 하나뿐 → will be implemented"],
+          ["3. 동명사구 주어 + ___ ... since last year.", "주어가 -ing(동명사) → 단수 취급 → require, have been required 같은 복수 동사 소거 → since last year는 현재완료 단서", "단수 + 현재완료: has + p.p. 형태"],
+          ["4. The shopping mall in the heart of the city ___ since last year due to increased customer demand.\n도심에 있는 쇼핑몰은 고객 수요 증가로 작년부터 보수되어 왔다.", "보기: renovating(가짜) / will renovate(미래 능동) / has been renovated(현재완료 수동) / will have been renovated(미래완료 수동)\n전치사구 걷어내고 주어 mall 확인 → 가짜 소거 → 쇼핑몰은 보수되는 것이므로 능동 소거 → since last year = 현재완료", "has been renovated"],
+          ["5. Recommendation letters are ___ to support candidates' applications. Please submit them by the deadline.\n추천서는 지원자의 지원을 뒷받침하기 위해 요구됩니다. 마감일까지 제출해 주세요.", "be ___ to do 형태 → 암기한 be required to do 적용\n둘째 문장: Please 뒤 동사원형 submit도 확인", "required (be required to do)"],
+          ["7. The submitted entries for the wildlife-saving campaign ___ carefully for three weeks.\n야생동물 보호 캠페인에 제출된 출품작들은 3주 동안 꼼꼼히 검토되어 왔다.", "보기: reviewing(가짜) / have reviewed(현재완료 능동) / will be reviewed(미래 수동) / have been reviewed(현재완료 수동)\n가짜 소거 → 주어에 s 있고 보기에 s 붙은 동사 없어 수로는 못 품 → 뒤에 목적어 없고 출품작은 검토되는 것이므로 능동 소거 → for three weeks = 현재완료 단서", "have been reviewed"]
+        ]},
+        {"type": "bullets", "items": [
+          "5번처럼 be p.p. to do 형태는 실제 시험에 매우 자주 나오므로 목록을 외워 두면 해석 없이 빠르게 푼다.",
+          "이론이 어려웠다면 여러 번 반복해서 볼 것."
+        ]}
+      ]
+    }
+  ]
+}

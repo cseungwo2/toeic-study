@@ -1,0 +1,369 @@
+{
+  "chapter": "7) to부정사 · 동명사 · 분사 (준동사)",
+  "sections": [
+    {
+      "heading": "1. 준동사 개념 잡기",
+      "blocks": [
+        {"type": "para", "text": "준동사는 동사에 준하지만 진짜 동사(정동사)는 아닌 것. 정회원과 준회원의 관계처럼 생각한다. 모양이 동사에서 나온다: 동사 앞에 to를 붙이면 to부정사, -ing를 붙이면 동명사 또는 현재분사, 3단 변화의 마지막 p.p. 형태면 과거분사."},
+        {"type": "table", "headers": ["준동사", "형태", "문장에서 하는 역할", "기억할 점"], "rows": [
+          ["to부정사", "to + 동사원형", "명사 / 형용사 / 부사", "역할을 하나로 정할 수 없어서 부정사(不定詞). 부정하다의 부정이 아님"],
+          ["동명사", "동사 + -ing", "명사", "동사의 성격을 가진 명사"],
+          ["분사", "-ing (현재분사)\np.p. (과거분사)", "형용사", "순수 형용사(-able, -ous, -ful 등)와 달리 동사에서 파생된 형용사"]
+        ]},
+        {"type": "bullets", "items": [
+          "이 챕터에서 해결할 두 가지 궁금증: (1) 동명사와 명사의 차이 (2) 동명사 -ing와 현재분사 -ing의 차이",
+          "분사구문은 다음 챕터(분사구문 · 비교구문)에서 따로 다룬다"
+        ]}
+      ]
+    },
+    {
+      "heading": "2. to부정사의 명사 역할: 주어 · 목적어 · 보어와 가주어/진주어",
+      "blocks": [
+        {"type": "bullets", "items": [
+          "명사 역할 = 주어, 목적어, 보어 자리에 들어간다는 뜻",
+          "수일치: 주어 자리에 to부정사(또는 동명사)가 오면 동사는 무조건 단수 동사",
+          "to부정사 주어는 머리가 길어지는 것을 싫어해서 가주어 It을 앞에 두고 진주어(to부정사)를 뒤로 보낸다",
+          "기본 형태: It is + 형용사 + to 동사원형 (진주어 자리에 that절이 올 때도 있음)",
+          "형용사만 따로 외우지 말고 It is difficult to do 처럼 It is ~ to do 덩어리로 외운다",
+          "의미상의 주어: to부정사의 행위를 누가 하는지 밝힐 때 to부정사 앞에 for + 목적격을 넣는다"
+        ]},
+        {"type": "table", "headers": ["포인트", "예문", "뜻"], "rows": [
+          ["가주어 It ~ 진주어 to do", "It is difficult to resolve the issue.", "그 이슈를 해결하는 것은 어렵다. (진짜 주어는 to resolve the issue)"],
+          ["가주어 It ~ 진주어 to do", "It is easy to use the application.", "그 애플리케이션을 사용하는 것은 쉽다."],
+          ["의미상의 주어 for + 목적격", "It is important for me to check all the inventory precisely.", "내가 모든 재고를 정확하게 확인하는 것은 중요하다. (확인하는 주체 = 나)"]
+        ]}
+      ]
+    },
+    {
+      "heading": "3. to부정사를 목적어로 취하는 3형식 동사 (암기)",
+      "blocks": [
+        {"type": "table", "headers": ["동사 + to do", "뜻", "얼굴 그림 암기 위치"], "rows": [
+          ["aim to / hope to", "~하는 것을 목표로 하다 / ~하기를 바라다", "눈"],
+          ["need to", "~할 필요가 있다", "눈 위쪽"],
+          ["fail to", "~하지 못하다", "코"],
+          ["want to / wish to / would like to", "~하고 싶다", "입"],
+          ["plan to / promise to / pretend to", "~할 계획이다 / ~하기로 약속하다 / ~하는 척하다", "귀 쪽 (p로 시작)"],
+          ["desire to / decide to / determine to / demand to / decline to", "~하기를 열망하다 / 결정하다 / 결심하다 / 요구하다 / 거절하다", "귀 쪽 (d로 시작)"],
+          ["learn to / refuse to / manage to", "~하는 법을 배우다 / ~하기를 거부하다 / 가까스로 ~해내다", "머리카락"],
+          ["strive to / swear to / seek to", "~하려고 애쓰다 / ~하기로 맹세하다 / ~하려고 노력하다", "척추 (s로 시작)"],
+          ["care to / choose to", "~하고 싶어 하다 / ~하기로 선택하다", "추가로 나오면 얼굴에 직접 덧붙여 외우기"]
+        ]},
+        {"type": "bullets", "items": [
+          "동사만 외우지 말고 반드시 to를 붙여서 aim to, hope to, need to, fail to 식으로 입에 붙인다",
+          "암기 요령: 얼굴 그림을 그려 놓고 눈 · 코 · 입 · 귀 · 머리카락 · 척추 위치에 동사를 적은 뒤 계속 읽는다. 가리고도 바로 나올 때까지 반복",
+          "문제 유형: 이 동사들 뒤 빈칸에 to부정사 / 동명사 중 고르기 → 고민 없이 to부정사",
+          "출제 빈도: to부정사 vs 동명사를 직접 묻는 문제는 급격히 줄었다. 신토익으로 바뀌며 Part 5가 40문항에서 30문항으로 줄었고 그 안에서 차지하는 비중도 작다. 너무 힘 빼지 말 것",
+          "전체 원칙: to부정사 · 동명사 파트는 결국 암기 과목"
+        ]}
+      ]
+    },
+    {
+      "heading": "4. to부정사를 목적격 보어로 취하는 5형식 동사 (암기)",
+      "blocks": [
+        {"type": "para", "text": "구조: 동사 + 목적어 + to부정사(목적격 보어). 특수 5형식 동사라고 부른다. 암기 요령은 앞 글자를 딴 RICE PA(밥파, 라이스파) 또는 P를 앞으로 올린 PRICE A. 편한 방법으로 외우면 된다."},
+        {"type": "table", "headers": ["동사 + 목적어 + to do", "뜻", "수동태 be p.p. to do", "수동태 뜻"], "rows": [
+          ["require A to do", "A에게 ~하라고 요구하다", "be required to do", "~하도록 요구되다 (최빈출)"],
+          ["remind A to do", "A에게 ~하라고 상기시키다", "be reminded to do", "~하라고 안내받다 (최빈출)"],
+          ["invite A to do", "A에게 ~하도록 청하다", "be invited to do", "~하도록 요청받다 (빈출)"],
+          ["expect A to do", "A가 ~할 것으로 예상하다", "be expected to do", "~할 것으로 예상되다 (빈출)"],
+          ["enable A to do", "A가 ~할 수 있게 하다", "be enabled to do", "~할 수 있게 되다"],
+          ["encourage A to do", "A에게 ~하라고 권장하다", "be encouraged to do", "~하도록 권장되다"],
+          ["permit A to do", "A가 ~하는 것을 허가하다", "be permitted to do", "~하도록 허가받다"],
+          ["advise A to do", "A에게 ~하라고 권고하다", "be advised to do", "~하도록 권고되다"],
+          ["ask A to do", "A에게 ~해 달라고 요청하다", "be asked to do", "~하도록 요청받다"],
+          ["allow A to do", "A가 ~하는 것을 허용하다", "be allowed to do", "~하도록 허용되다"]
+        ]},
+        {"type": "bullets", "items": [
+          "예문: The company permits all employees to work from home. (회사는 모든 직원이 재택근무하는 것을 허가한다.) permit + 목적어 all employees + 목적격 보어 to work",
+          "기출 언급: to부정사는 잘 안 나온다고 했지만, 촬영 시점 가장 최근 시험에서 permit을 보고 to부정사를 유추해 고르는 문제가 출제됨. 고득점 목표라면 반드시 암기",
+          "능동(동사 + 목적어 + to do)보다 목적어를 주어로 뺀 수동태 be p.p. + to부정사 형태로 출제하는 것을 훨씬 좋아한다",
+          "be required to do, be reminded to do 를 입에 붙이고, 빈출 순서대로 우선 암기해서 해석에도 활용"
+        ]}
+      ]
+    },
+    {
+      "heading": "5. to부정사의 형용사 역할: 뒤에서 명사 수식",
+      "blocks": [
+        {"type": "bullets", "items": [
+          "형용사 역할 = 명사 수식. to부정사는 반드시 뒤에서 앞의 명사를 수식한다 (명사 + to do)",
+          "to부정사의 수식을 즐겨 받는 토익 빈출 명사가 정해져 있으니 명사 + to do 덩어리로 암기"
+        ]},
+        {"type": "table", "headers": ["명사 + to do", "뜻"], "rows": [
+          ["way to do", "~하는 방법"],
+          ["plan to do", "~할 계획 (동사 plan to 와 별개로 명사로도 쓰임)"],
+          ["ability to do", "~할 능력"],
+          ["chance to do / opportunity to do", "~할 기회"],
+          ["time to do", "~할 시간"],
+          ["need to do", "~할 필요"],
+          ["effort to do", "~하려는 노력"],
+          ["right to do", "~할 권리"],
+          ["decision to do", "~하겠다는 결정"],
+          ["intention to do", "~할 의도"],
+          ["authority to do", "~할 권한"]
+        ]},
+        {"type": "table", "headers": ["예문", "뜻"], "rows": [
+          ["a chance to win an exciting prize", "신나는 상을 받을 기회"],
+          ["a way to solve the problem", "문제를 해결할 방법"],
+          ["an effort to meet the deadline", "마감 기한을 맞추려는 노력"]
+        ]}
+      ]
+    },
+    {
+      "heading": "6. to부정사의 부사 역할: ~하기 위해서 (요즘 가장 많이 출제)",
+      "blocks": [
+        {"type": "bullets", "items": [
+          "별표. 예전에는 목적어 동사 암기가 핵심이었지만 요즘은 암기보다 부사적 용법(목적)으로 계속 출제된다",
+          "해석: ~하기 위해서 (목적)",
+          "부사 자리이므로 문장 앞(To do ~, 주어 + 동사)에도, 완전한 문장 뒤에도 올 수 있다",
+          "같은 뜻의 표현: in order to do, so as to do. 뒤에 동사원형이 왔는지 빠르게 확인하는 연습을 할 것",
+          "구분 포인트: in order to / so as to 는 전치사가 아니라 to부정사 표현. 같은 뜻의 부사절 접속사 so that / in order that 은 뒤에 주어 + 동사가 온다"
+        ]},
+        {"type": "table", "headers": ["표현", "뒤에 오는 것", "예문", "뜻"], "rows": [
+          ["To do ~ (문장 앞)", "동사원형", "To attend the annual workshop, employees need to register in advance.", "연례 워크숍에 참석하기 위해 직원들은 미리 등록해야 한다."],
+          ["to do ~ (문장 뒤)", "동사원형", "Employees always need to register in advance to attend the annual workshop.", "직원들은 연례 워크숍에 참석하기 위해 항상 미리 등록해야 한다."],
+          ["in order to do", "동사원형", "In order to increase sales, we implemented a new strategy.", "판매를 늘리기 위해 우리는 새 전략을 시행했다."],
+          ["so as to do", "동사원형", "The company invested in research so as to develop new products.", "회사는 신제품을 개발하기 위해 연구에 투자했다."],
+          ["so that / in order that", "주어 + 동사", "We implemented a new strategy so that we could increase sales.", "판매를 늘릴 수 있도록 새 전략을 시행했다."]
+        ]},
+        {"type": "para", "text": "to부정사 중간 정리: 명사 역할(주어 · 목적어 · 보어, 가주어/진주어, 3형식 동사 암기, 5형식 동사 암기) → 형용사 역할(뒤에서 명사 수식, way / plan / chance / effort 등) → 부사 역할(~하기 위해서, in order to / so as to, so that / in order that 과 구분)."}
+      ]
+    },
+    {
+      "heading": "7. 동명사의 명사 역할",
+      "blocks": [
+        {"type": "table", "headers": ["자리", "예문", "뜻"], "rows": [
+          ["주어", "Attending the annual workshop is mandatory.", "연례 워크숍에 참석하는 것은 의무다. (단수 동사 is)"],
+          ["타동사의 목적어", "Employees enjoy attending the annual workshop.", "직원들은 연례 워크숍에 참석하는 것을 즐긴다."],
+          ["전치사의 목적어", "Employees are interested in attending the annual workshop.", "직원들은 연례 워크숍 참석에 관심이 있다."],
+          ["보어 (be동사 뒤)", "The requirement is attending the annual workshop.", "요건은 연례 워크숍에 참석하는 것이다."]
+        ]},
+        {"type": "bullets", "items": [
+          "to부정사와 달리 목적어가 타동사의 목적어와 전치사의 목적어 두 가지로 나뉜다. 전치사 뒤에는 to부정사를 쓰지 않고 동명사를 쓴다",
+          "주어 자리의 동명사는 단수 취급",
+          "동명사 주어는 가주어/진주어로 바꾸지 않고 그대로 쓴다"
+        ]}
+      ]
+    },
+    {
+      "heading": "8. 동명사를 목적어로 취하는 3형식 동사 (암기)",
+      "blocks": [
+        {"type": "table", "headers": ["동사 + -ing", "뜻"], "rows": [
+          ["mind -ing", "~하는 것을 꺼리다"],
+          ["enjoy -ing", "~하는 것을 즐기다"],
+          ["give up -ing", "~하는 것을 포기하다"],
+          ["admit -ing", "~한 것을 인정하다"],
+          ["postpone -ing / put off -ing", "~하는 것을 미루다, 연기하다"],
+          ["practice -ing", "~하는 것을 연습하다"],
+          ["suggest -ing", "~할 것을 제안하다"],
+          ["finish -ing", "~하는 것을 끝내다"],
+          ["avoid -ing", "~하는 것을 피하다"],
+          ["deny -ing", "~한 것을 부인하다 (발음은 디나이)"],
+          ["consider -ing", "~하는 것을 고려하다"],
+          ["discontinue -ing / dislike -ing", "~하는 것을 중단하다 / 싫어하다 (부정적 의미 계열)"]
+        ]},
+        {"type": "bullets", "items": [
+          "암기 요령: 앞 글자를 따서 메가패스(M-E-G-A-P-S ...)로 이어 외운다. mind, enjoy, give up, admit, postpone, practice, suggest, finish, avoid, deny, consider",
+          "백지 테스트를 한두 번만 해도 외워진다",
+          "보조 그물(외운 게 생각 안 날 때): to부정사는 미래 지향적(plan, aim, hope, want, wish), 동명사는 과거 · 습관 · 지속적으로 해 온 일 또는 부정적인 느낌(avoid, give up, mind, dislike)",
+          "enjoy, practice 는 부정이 아니라 이미 해 본 경험 쪽으로 이해: 스키를 타 본 적이 있어야 즐긴다고 말할 수 있고, 해 본 적이 있어야 연습할 수 있다",
+          "그래도 논리보다 암기가 빠르다. mind 뒤, consider 뒤 빈칸은 논리가 아니라 암기로 -ing",
+          "consider 주의: 5형식으로 쓰이면 목적어 + 목적격 보어가 이어지지만, 3형식으로 쓰여 뒤에 to부정사 / 동명사를 고르라고 하면 무조건 -ing"
+        ]}
+      ]
+    },
+    {
+      "heading": "9. 동명사 관용 표현과 전치사 to + -ing (암기)",
+      "blocks": [
+        {"type": "table", "headers": ["표현", "뜻", "주의"], "rows": [
+          ["contribute to -ing", "~하는 데 공헌하다", "to는 전치사"],
+          ["look forward to -ing", "~하기를 학수고대하다", "to는 전치사"],
+          ["be committed to -ing / be dedicated to -ing / be devoted to -ing", "~하는 데 헌신하다, 전념하다", "to는 전치사. 맨날 나온다"],
+          ["object to -ing / be opposed to -ing", "~하는 것에 반대하다", "to는 전치사"],
+          ["be used to -ing", "~하는 데 익숙하다", "to는 전치사"],
+          ["have difficulty (in) -ing / have trouble (in) -ing / have a problem (in) -ing", "~하는 데 어려움을 겪다", "in은 있어도 되고 없어도 됨. problem 앞에는 a를 붙인다"],
+          ["go -ing", "~하러 가다", ""],
+          ["spend 시간/돈 (in) -ing", "~하는 데 시간/돈을 쓰다", ""],
+          ["be busy (in) -ing", "~하느라 바쁘다", ""],
+          ["feel like -ing", "~하고 싶다", ""],
+          ["be worth -ing", "~할 가치가 있다", ""],
+          ["It is no use -ing", "~해도 소용없다", ""]
+        ]},
+        {"type": "bullets", "items": [
+          "가장 짜증나는 포인트: 표현 속 to가 to부정사의 to인지 전치사 to인지 구분할 방법은 암기뿐이다. 외운 사람만 뒤에 -ing를 고를 수 있다",
+          "원어민은 습관으로 말하지만 우리는 외국인이라 암기로 해결해야 한다. 모든 관용 표현이 아니라 토익에 자주 나오는 것만 외우면 된다",
+          "중 · 고등학교 때부터 봐 온 표현들이므로 소리 내어 읽으며 암기. 독해에서 해석이 부드러워지는 효과도 있다"
+        ]}
+      ]
+    },
+    {
+      "heading": "10. 동명사 vs 명사 구분 기준",
+      "blocks": [
+        {"type": "table", "headers": ["기준", "동명사", "명사"], "rows": [
+          ["앞에 관사", "쓸 수 없다\nSwimming is fun. (수영하는 것은 재미있다) / the swimming 은 안 됨", "쓸 수 있다\nThose are part of the collections. (그것들은 소장품의 일부다)"],
+          ["뒤에 목적어", "타동사의 성격이 남아 있어 목적어를 가진다\nAttracting new customers is important. (새 고객을 끌어들이는 것은 중요하다)", "목적어를 갖지 않는다\n명사 + 명사는 목적어가 아니라 복합명사"],
+          ["수식어", "부사가 수식\nAccuracy is maintained by carefully reviewing the data. (데이터를 신중하게 검토함으로써 정확성이 유지된다)", "형용사가 수식\nThey achieved their goals with careful review. (신중한 검토로 목표를 달성했다)"]
+        ]},
+        {"type": "bullets", "items": [
+          "동명사는 -ing를 붙여도 본래 동사의 성격이 변하지 않는다. 타동사에서 온 동명사는 뒤에 목적어가 필요하다",
+          "동명사 주어 뒤 목적어가 복수(new customers)로 끝나도 동사는 무조건 단수",
+          "동명사 중간 정리: 주어 · 타동사의 목적어 · 전치사의 목적어 · 보어 자리 / 동명사 목적어 동사 암기 / 관용 표현 암기 / 명사와의 차이를 남에게 설명할 수 있을 정도로 정리"
+        ]}
+      ]
+    },
+    {
+      "heading": "11. 분사 기본: 현재분사(능동) vs 과거분사(수동), 전치 수식과 후치 수식",
+      "blocks": [
+        {"type": "table", "headers": ["분사", "형태", "토익 기준 의미"], "rows": [
+          ["현재분사", "-ing", "능동: ~하는"],
+          ["과거분사", "p.p.", "수동: ~된"]
+        ]},
+        {"type": "bullets", "items": [
+          "분사 = 형용사 = 명사 수식. 관사 + 형용사 + 명사 어순에서 형용사 자리에 분사가 들어갔을 뿐이니 긴장하지 말 것",
+          "기본 풀이법: 수식받는 명사를 주어로, 분사를 동사처럼 놓고 해석한다. 명사가 스스로 하면 -ing, 당하면 p.p.",
+          "전치 수식: 관사 + 분사 + 명사. 분사가 혼자일 때 앞에서 수식",
+          "후치 수식: 관사 + 명사 + 분사 + 딸린 식구(목적어, 전치사구 등). 분사 뒤에 단어가 하나라도 딸려 오면 몸이 무거워 명사 뒤로 간다",
+          "후치로 가는 이유: 딸린 식구까지 명사 앞에 두면 분사가 어디까지 수식하는지, 복합명사인지 알 수 없기 때문",
+          "분사는 보어 자리에도 쓴다 (주격 보어, 목적격 보어)"
+        ]},
+        {"type": "table", "headers": ["유형", "예문", "판단"], "rows": [
+          ["전치 / 능동", "a dancing girl (춤추는 소녀)", "소녀가 춤을 춘다 → -ing"],
+          ["전치 / 능동", "a sleeping man (자고 있는 남자)", "남자가 직접 잔다 → -ing"],
+          ["전치 / 수동", "the enclosed document (동봉된 문서)", "문서는 동봉된다 → p.p."],
+          ["전치 / 수동", "the assigned task (할당된 업무)", "업무는 할당된다 → p.p."],
+          ["후치 / 능동", "students studying TOEIC (토익을 공부하는 학생들)", "학생들이 능동적으로 공부한다 → -ing"],
+          ["후치 / 수동", "the song played by the musician (그 음악가에 의해 연주된 노래)", "노래는 연주된다 → p.p."],
+          ["주격 보어", "The result was disappointing. (결과는 실망스러웠다)", "보어 자리에 -ing"],
+          ["목적격 보어", "The seminar made the participants excited. (세미나는 참석자들을 신나게 만들었다)", "보어 자리에 p.p."]
+        ]}
+      ]
+    },
+    {
+      "heading": "12. 후치 수식 풀이 공식과 관계대명사 생략 원리",
+      "blocks": [
+        {"type": "table", "headers": ["분사 뒤에 딸려 온 것", "정답", "예문", "뜻"], "rows": [
+          ["명사(목적어)", "-ing", "a party inviting all executives", "모든 간부들을 초대하는 파티"],
+          ["전치사구(전명구)", "p.p.", "the policies revised by the expert", "전문가에 의해 개정된 정책"]
+        ]},
+        {"type": "bullets", "items": [
+          "공식: 명사 + 빈칸 + 명사(목적어) → -ing / 명사 + 빈칸 + 전치사구 → p.p. 고민하지 말고 공식으로 푼다",
+          "원리: 주격 관계대명사 + be동사는 함께 생략 가능하고, 그 결과 분사만 남는다. a party (which is) inviting all executives / the policies (which are) revised by the expert",
+          "원리까지 따지면 시간이 걸리므로 실전에서는 위 공식으로 빠르게 처리",
+          "이 공식은 타동사일 때 적용. 분사 문제의 80~90% 이상이 타동사로 출제되므로 이것만 알아도 대부분 풀린다"
+        ]}
+      ]
+    },
+    {
+      "heading": "13. 자동사 분사는 무조건 -ing",
+      "blocks": [
+        {"type": "table", "headers": ["자동사 현재분사", "뜻", "예"], "rows": [
+          ["rising", "오르는, 상승하는", "rising prices (오르는 물가)"],
+          ["remaining", "남아 있는", "the remaining work (남은 일)"],
+          ["growing", "증가하는", "growing demand (증가하는 수요)"],
+          ["existing", "기존의", "existing customers (기존 고객)"],
+          ["participating", "참가하는", "participating stores (참여 매장)"],
+          ["specializing", "전문으로 하는", "a firm specializing in tax law (세법을 전문으로 하는 회사)"]
+        ]},
+        {"type": "bullets", "items": [
+          "자동사(1형식, 2형식 동사)는 목적어가 없어서 애초에 수동태를 만들지 못한다. 따라서 p.p.가 나올 일이 없고 고민 없이 현재분사가 정답",
+          "전치 수식 예: growing demand. 수요는 그냥 증가하는 것이므로 grown 이 아니라 growing",
+          "가장 중요한 함정: 후치 수식에서 뒤에 전치사구가 왔다고 공식대로 p.p.를 고르면 안 된다. 자동사는 뒤에 전치사구가 와도 무조건 -ing (예: a firm specializing in ~, employees participating in ~)",
+          "동사가 1형식(자동사)인지 알면 바로 넘어갈 수 있다. 타동사 풀이법이 기본이고, 자동사는 -ing 라는 것을 추가로 가져간다"
+        ]}
+      ]
+    },
+    {
+      "heading": "14. 형태가 굳어진 분사 형용사 (100% 암기)",
+      "blocks": [
+        {"type": "para", "text": "능동/수동 개념이 적용되지 않고 형용사로 굳어진 것들. 공식으로 풀지 말고 외워서 해석으로 푼다. 모르고 시험장에 들어가면 안 된다."},
+        {"type": "table", "headers": ["-ing 로 굳어진 형용사", "뜻", "빈출 결합"], "rows": [
+          ["leading", "선도하는, 가장 중요한", "leading expert (선도적인 전문가), leading company, leading role"],
+          ["existing", "기존의, 현재 사용되는", "existing law (현행 법), existing system"],
+          ["lasting", "지속적인", "lasting impression (오래 남는 인상), lasting relationship"],
+          ["promising", "유망한", "promising engineers, promising candidate (최근 정답으로 출제)"],
+          ["demanding", "요구가 많은, 까다로운", "demanding job, demanding professor"],
+          ["missing", "행방불명된, 분실된", "missing luggage / baggage (분실 수하물)"],
+          ["emerging", "떠오르는, 신흥의", "emerging market, emerging industry (최근 정답으로 출제)"],
+          ["upcoming", "다가오는", "upcoming election, upcoming seminar, upcoming issue"],
+          ["rewarding", "보람 있는", "rewarding experience, rewarding career"]
+        ]},
+        {"type": "table", "headers": ["p.p. 로 굳어진 형용사", "뜻", "빈출 결합"], "rows": [
+          ["detailed", "상세한", "detailed instructions (상세한 지시 사항), detailed explanation"],
+          ["written", "서면으로 된", "written permission (서면 허가), written instructions, written test"],
+          ["designated", "지정된 (발음 데지그네이티드)", "designated parking area, designated site, designated date / time"],
+          ["skilled", "숙련된", "skilled worker, skilled accountant (숙련된 회계사)"],
+          ["distinguished", "저명한, 뛰어난", "distinguished writer, distinguished scholar"],
+          ["accomplished", "기량이 뛰어난", "accomplished candidate, accomplished artist"],
+          ["renowned", "명성 있는, 유명한", "renowned writer, renowned engineer"],
+          ["damaged", "하자가 생긴, 손상된", "damaged goods (파손 상품)"],
+          ["customized", "고객 맞춤의", "customized product, customized system"]
+        ]},
+        {"type": "bullets", "items": [
+          "missing luggage 주의: 수하물은 스스로 잃어버리는 것이 아니라 분실당하는 것이라 공식대로면 missed 여야 하지만, missing 이 굳어진 형용사이므로 missing 이 정답",
+          "-ing 로 끝나지만 명사인 단어도 따로 외운다: meeting, building, recycling 등",
+          "designated 는 디자인처럼 발음하지 말 것"
+        ]}
+      ]
+    },
+    {
+      "heading": "15. 감정 분사: -ing vs -ed",
+      "blocks": [
+        {"type": "table", "headers": ["-ing (감정을 유발)", "-ed (감정을 느낌)", "뜻"], "rows": [
+          ["pleasing", "pleased", "기쁘게 하는 / 기쁜"],
+          ["exciting", "excited", "신나게 하는 / 신난"],
+          ["satisfying", "satisfied", "만족스러운 / 만족한"],
+          ["disappointing", "disappointed", "실망스러운 / 실망한"],
+          ["interesting", "interested", "흥미로운 / 흥미를 느끼는"],
+          ["surprising", "surprised", "놀라운 / 놀란"]
+        ]},
+        {"type": "table", "headers": ["구분 기준", "정답", "예문", "뜻"], "rows": [
+          ["사물: 감정을 느끼지 못하고 유발한다", "-ing", "The result was disappointing.", "결과는 실망스러웠다."],
+          ["사람: 감정을 느낀다(당한다)", "p.p.", "May was satisfied with the result of the new project.", "메이는 새 프로젝트 결과에 만족했다."],
+          ["목적격 보어: 목적어를 보고 판단", "목적어가 사물이면 -ing", "People considered the workshop interesting.", "사람들은 그 워크숍이 흥미롭다고 생각했다."]
+        ]},
+        {"type": "bullets", "items": [
+          "주격 보어는 주어에 대한 보충 설명이므로 주어를 보고, 목적격 보어는 목적어를 보고 고른다",
+          "많이 틀리는 함정: People considered the workshop ___ 에서 주어 People 을 보고 p.p.를 고르면 오답. 목적어 the workshop 이 사물이므로 interesting",
+          "감정 분사는 출제가 많지 않다. 이 기준만 알면 충분"
+        ]}
+      ]
+    },
+    {
+      "heading": "16. 동명사 vs 현재분사 구분",
+      "blocks": [
+        {"type": "table", "headers": ["기준", "동명사", "현재분사"], "rows": [
+          ["자리 / 역할", "명사: 주어, 목적어, 보어 자리", "형용사: 명사를 앞(전치) 또는 뒤(후치)에서 수식, 보어 자리"],
+          ["앞에 관사", "쓸 수 없다", "쓸 수 있다 (관사 + 분사 + 명사 어순)"],
+          ["해석", "~하는 것", "~하는 (능동), 진행형에서는 ~하고 있는 중"]
+        ]},
+        {"type": "table", "headers": ["예문", "판정", "근거"], "rows": [
+          ["He suddenly started barking at us. (그가 갑자기 우리에게 짖기 시작했다)", "동명사", "목적어 자리, 관사 없음, 짖는 것을 로 해석"],
+          ["A barking dog seldom bites. (짖는 개는 좀처럼 물지 않는다)", "현재분사", "관사 + 분사 + 명사 어순으로 dog 을 수식"],
+          ["My hobby is playing the piano. (내 취미는 피아노를 치는 것이다)", "동명사", "2형식 be동사 뒤 보어. 취미 = 피아노 치는 것 (동격 성립)"],
+          ["Toby is playing the piano. (토비는 피아노를 치고 있다)", "현재분사", "토비 = 피아노 치는 것 이 성립하지 않음. is playing 전체가 현재진행 시제 동사"]
+        ]},
+        {"type": "bullets", "items": [
+          "가장 어려운 구분은 be동사 뒤 -ing: 주어 = -ing 내용(동격)이 성립하고 ~하는 것 으로 해석되면 동명사 보어(2형식), 아니면 be + -ing 현재진행의 현재분사",
+          "현재진행(be + -ing)과 수동태(be + p.p.)에 쓰이는 -ing 와 p.p. 가 바로 분사",
+          "핵심 판별 질문: ~하는 것 으로 해석되는가. 이 구분이 되어야 문장이 2형식인지 3형식인지 볼 힘이 생긴다"
+        ]}
+      ]
+    },
+    {
+      "heading": "17. 준동사 총정리 체크리스트",
+      "blocks": [
+        {"type": "bullets", "items": [
+          "to부정사: 명사 · 형용사 · 부사 역할. 3형식 동사(aim to, hope to, need to, fail to ...) 얼굴 그림으로 암기, 5형식 동사(RICE PA) 암기 + 수동태 be p.p. to do 가 특히 빈출",
+          "to부정사 형용사 역할: way to, plan to, effort to 등 명사 + to do 암기",
+          "to부정사에서 가장 많이 나오는 것: ~하기 위해서 (부사적 용법), in order to / so as to do, so that / in order that + 주어 + 동사 와 구분",
+          "동명사: 목적어 동사(메가패스) 암기, 관용 표현과 전치사 to + -ing 암기, 명사와의 차이(관사 · 목적어 · 부사 수식) 정리",
+          "분사: 전치 수식은 수식받는 명사를 주어로 보고 해석, 후치 수식은 뒤에 명사면 -ing / 전치사구면 p.p.",
+          "자동사는 무조건 -ing",
+          "굳어진 분사 형용사(leading, missing, detailed 등)는 전부 암기",
+          "감정 분사: 사물은 감정 유발 -ing, 사람은 감정을 느끼므로 p.p. 목적격 보어는 목적어를 보고 판단",
+          "동명사 vs 현재분사: ~하는 것 으로 해석되는지 확인",
+          "문제 풀이는 이 챕터에서 하지 않고, 다음 챕터에서 분사구문까지 배운 뒤 함께 푼다. 회독해서 내 것으로 만들 것"
+        ]}
+      ]
+    }
+  ]
+}
