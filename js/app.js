@@ -248,7 +248,8 @@
     q.opts.forEach(function (o, k) {
       var c = "ch" + en;
       if (show) { if (o.ok) c += " ok"; else if (k === a) c += " no"; } else if (k === a) c += " sel";
-      h += '<button class="' + c + '" data-k="' + k + '"' + (show ? " disabled" : "") + '><span class="bub">' + LET[k] + '</span><span>' + o.t + '</span></button>';
+      h += '<button class="' + c + '" data-k="' + k + '"' + (show ? " disabled" : "") + '><span class="bub">' + LET[k] + '</span><span>' + o.t + '</span>' +
+        (show && G[o.t.toLowerCase()] ? '<i class="gl">' + G[o.t.toLowerCase()] + '</i>' : '') + '</button>';
     });
     h += '</div>';
     if (show) {

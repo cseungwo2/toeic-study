@@ -234,3 +234,17 @@ var P=["Part 5·6 문법 (관계대명사 고르기)","Part 5·6 문법 (관계�
 "Part 5 전치사·동사 어휘","Part 5 어휘 / Part 7 보험 안내문","Part 5 어휘 / Part 7 보험 안내문","Part 5 어휘 / Part 7 기업 기사","Part 5 품사·어휘",
 "Part 5 어휘 / Part 3·4·7 운행·영업 재개 안내","Part 5 어휘",
 "Part 5 접속부사 (전치사·접속사와 구별)","Part 5 접속부사 (전치사·접속사와 구별)","Part 5 접속부사 (전치사·접속사와 구별)","Part 5 접속부사 (전치사·접속사와 구별)","Part 5 접속부사 (전치사·접속사와 구별)","Part 5 접속부사 (전치사·접속사와 구별)","Part 5 접속부사 (전치사·접속사와 구별)","Part 5 접속부사 (전치사·접속사와 구별)","Part 5 접속부사 (전치사·접속사와 구별)","Part 5 접속부사 (전치사·접속사와 구별)","Part 5 접속부사 (전치사·접속사와 구별)","Part 5 접속부사 (전치사·접속사와 구별)","Part 5 접속부사 (전치사·접속사와 구별)"];
+
+// 보기 풀이. 답을 고른 뒤 보기 오른쪽에 품사와 뜻을 붙인다. 열쇠는 소문자 보기.
+// 접부 접속부사, 부접 부사절 접속사, 전 전치사, 부 부사
+var G={
+"however":"접부. 그러나","nevertheless":"접부. 그럼에도 불구하고","therefore":"접부. 그러므로","thus":"접부. 따라서",
+"as a result":"접부. 그 결과","consequently":"접부. 그 결과","in addition":"접부. 게다가","moreover":"접부. 게다가","furthermore":"접부. 게다가",
+"otherwise":"접부. 그렇지 않으면","meanwhile":"접부. 그러는 동안","in the meantime":"접부. 그러는 동안","afterwards":"접부. 그 후에",
+"on the other hand":"접부. 반면에","in contrast":"접부. 그와는 반대로","likewise":"접부. 마찬가지로","similarly":"접부. 마찬가지로",
+"because":"부접. ~때문에","so that":"부접. ~하도록","although":"부접. 비록 ~이지만","even though":"부접. 비록 ~이지만",
+"unless":"부접. ~하지 않으면","while":"부접. ~하는 동안, ~인 반면","whereas":"부접. ~인 반면",
+"due to":"전. ~때문에","owing to":"전. ~때문에","because of":"전. ~때문에","as a result of":"전. ~의 결과로",
+"despite":"전. ~에도 불구하고","in spite of":"전. ~에도 불구하고","in addition to":"전. ~에 더하여","as well as":"전. ~뿐만 아니라",
+"along with":"전. ~와 함께","without":"전. ~없이","during":"전. ~동안","unlike":"전. ~와 달리",
+"besides":"전/접부. ~외에도, 게다가","also":"부. 또한"};
