@@ -1,7 +1,7 @@
 // 토익 Part 5 퀴즈 CBT — 홈 · 풀이 · 결과 · 오답노트 · 정리 노트
 (function () {
   "use strict";
-  var KEY = "toeic-study-v1";
+  var KEY = "toeic-study-v2";
   var LET = ["A", "B", "C", "D"];
   var app = document.getElementById("app");
   var prog = load();      // { 문제id: { n: 푼 횟수, ok: 마지막에 맞혔는지 } }
@@ -25,12 +25,26 @@
   function blank(s) { return s.replace("-------", '<span class="blank"></span>'); }
   function keyHtml(t) { return t.replace(/\(([^)]+)\)/, "<em>($1)</em>"); }
 
+  // 해설에 보기 뜻이 없으면 보기 풀이 사전(G)에서 찾아 붙인다
+  function glossLine(x) {
+    if (x[2].indexOf("보기 뜻") >= 0) return "";
+    var a = x[1].filter(function (o) { return G[o.toLowerCase()]; }).map(function (o) { return o + " " + G[o.toLowerCase()]; });
+    return a.length ? "<br><b>보기 뜻</b> " + a.join(" / ") : "";
+  }
+  // 참고 표(R)를 문제 옆에 띄울 HTML로
+  function refHtml(key) {
+    var r = R[key];
+    if (!r) return "";
+    return '<aside class="paper ref"><span class="lbl">' + r.h + '</span>' + (r.n ? '<p class="sub">' + r.n + '</p>' : '') + '<table>' +
+      r.rows.map(function (row) { return '<tr>' + row.map(function (c) { return '<td>' + c + '</td>'; }).join("") + '</tr>'; }).join("") + '</table></aside>';
+  }
+
   // 문제 은행을 한 줄로 편다: 항목마다 데일리 퀴즈 1개 + 토익형 예문
   var ALL = [];
   D.forEach(function (d, i) {
     if (d.q) ALL.push({ id: i + "q", quiz: true, cat: d.c, text: d.q, o: d.o, expl: d.e, key: d.t, part: P[i] });
     d.x.forEach(function (x, k) {
-      ALL.push({ id: i + "x" + k, quiz: false, cat: d.c, text: x[0], o: x[1], expl: x[2], key: d.t, part: P[i] });
+      ALL.push({ id: i + "x" + k, quiz: false, cat: d.c, text: x[0], o: x[1], expl: x[2] + glossLine(x), key: d.t, part: P[i], ref: d.r });
     });
   });
   var CATS = [];
@@ -189,7 +203,7 @@
       '<label><input type="radio" name="mode" value="exam"' + (pref.mode === "exam" ? " checked" : "") + '> 실전 (다 풀고 채점)</label>' +
       '<label><input type="checkbox" id="shuf"' + (pref.shuffle ? " checked" : "") + '> 문제 순서 섞기</label></div>' +
       '<div class="rows" style="margin-top:20px">' +
-      rowHtml("quiz", "데일리 퀴즈", "", setList("quiz")) +
+      (setList("quiz").length ? rowHtml("quiz", "데일리 퀴즈", "", setList("quiz")) : "") +
       rowHtml("ex", "토익형 예문", "", setList("ex")) +
       '<button class="row" data-set="rand"><span><b>랜덤 20문제</b></span><span></span><span class="num">20</span></button>' +
       '</div><h2>분류별 (퀴즈 + 예문)</h2><div class="rows">';
@@ -242,7 +256,8 @@
     var en = q.quiz ? "" : " en";
     var mood = show ? (a === q.right ? "happy" : "sad") : "idle";
     if (show && S.said !== q.id) { S.said = q.id; S.line = CHARA.say(theme, a === q.right); }
-    var h = '<div class="solve"><section class="paper has-pet">' + petHtml(mood, show && S.said === q.id ? S.line : "") + '<div class="bar">' +
+    var ref = S.mode === "study" && q.ref ? refHtml(q.ref) : "";
+    var h = '<div class="solve' + (ref ? " has-ref" : "") + '"><section class="paper has-pet">' + petHtml(mood, show && S.said === q.id ? S.line : "") + '<div class="bar">' +
       '<span class="lbl">' + (S.i + 1) + ' / ' + n + '</span></div>' +
       '<p class="qtext' + en + '">' + blank(q.text) + '</p><div class="choices">';
     q.opts.forEach(function (o, k) {
@@ -260,7 +275,7 @@
     h += '<div class="btns"><button class="btn" id="prev"' + (S.i ? "" : " disabled") + '>이전</button><span style="display:flex;gap:8px">' +
       '<button class="btn" id="quit">그만 풀기</button>' +
       (last ? '<button class="btn pri" id="fin">' + (S.mode === "exam" ? "제출하고 채점" : "결과 보기") + '</button>' : '<button class="btn pri" id="next">다음</button>') +
-      '</span></div></section>' +
+      '</span></div></section>' + ref +
       '<aside class="paper sheet"><span class="lbl">Answer sheet</span><div class="grid">';
     var ok = 0, no = 0, done = 0;
     S.list.forEach(function (x, k) {
