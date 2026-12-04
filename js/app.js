@@ -28,7 +28,7 @@
   // 문제 은행을 한 줄로 편다: 항목마다 데일리 퀴즈 1개 + 토익형 예문
   var ALL = [];
   D.forEach(function (d, i) {
-    ALL.push({ id: i + "q", quiz: true, cat: d.c, text: d.q, o: d.o, expl: d.e, key: d.t, part: P[i] });
+    if (d.q) ALL.push({ id: i + "q", quiz: true, cat: d.c, text: d.q, o: d.o, expl: d.e, key: d.t, part: P[i] });
     d.x.forEach(function (x, k) {
       ALL.push({ id: i + "x" + k, quiz: false, cat: d.c, text: x[0], o: x[1], expl: x[2], key: d.t, part: P[i] });
     });
